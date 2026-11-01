@@ -3,9 +3,9 @@ import IvfHero from "@/components/ivf/hero";
 import IvfContent from "@/components/ivf/content";
 
 export const metadata: Metadata = {
-    title: "Best IVF Treatment in Hyderabad | AMVI Hospitals",
+    title: "IVF Treatment in Hyderabad | AMVI Hospitals",
     description:
-        "Get the best IVF treatment in Hyderabad at AMVI Hospitals. Expert fertility specialists, advanced IVF lab and personalized care across Puppalaguda and Attapur.",
+        "IVF treatment in Hyderabad at AMVI Hospitals. Expert fertility specialists, advanced IVF lab and personalized care across Puppalaguda and Attapur.",
     alternates: { canonical: "/infertility/ivf" },
 };
 

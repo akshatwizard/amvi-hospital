@@ -5,7 +5,7 @@ import ObGynUltrasoundContent from "@/components/ob-gyn-ultrasound/content";
 export const metadata: Metadata = {
     title: "OB-GYN Ultrasound Scan in Hyderabad | AMVI Hospitals",
     description:
-        "Get the best obstetrics and gynecologic ultrasound in Hyderabad at AMVI Hospitals with advanced imaging, accurate diagnosis, and expert women's care.",
+        "Obstetric and gynaecological ultrasound in Hyderabad at AMVI Hospitals, with modern imaging and specialist women's care.",
     alternates: { canonical: "/maternity/ob-gyn-ultrasound" },
 };
 

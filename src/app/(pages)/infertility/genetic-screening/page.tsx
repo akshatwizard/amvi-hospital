@@ -5,7 +5,7 @@ import GeneticScreeningContent from "@/components/genetic-screening/content";
 export const metadata: Metadata = {
     title: "Preimplantation Genetic Screening | AMVI Hospitals",
     description:
-        "Advanced preimplantation genetic screening (PGS) at AMVI Hospitals, Hyderabad — helping identify chromosomally healthy embryos and improve IVF success rates.",
+        "Advanced preimplantation genetic screening (PGS) at AMVI Hospitals, Hyderabad — helping identify embryos with a normal number of chromosomes before transfer.",
     alternates: { canonical: "/infertility/genetic-screening" },
 };
 

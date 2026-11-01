@@ -5,7 +5,6 @@ import Highlights from "@/components/home/highlights";
 import AboutHospital from "@/components/home/about_hospital";
 import AboutDoctor from "@/components/home/about_doctor";
 import Awards from "@/components/home/awards";
-import Testimonials from "@/components/home/testimonials";
 import CareJourney from "@/components/home/care_journey";
 import Faq from "@/components/home/faq";
 import BeforeYouGo from "@/components/home/before_you_go";
@@ -26,7 +25,6 @@ export default function Home() {
       <Specialties />
       <CareJourney />
       <Highlights />
-      <Testimonials />
       <AboutHospital />
       <AboutDoctor />
       <Awards />
