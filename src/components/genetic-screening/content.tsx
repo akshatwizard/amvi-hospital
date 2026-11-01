@@ -13,6 +13,7 @@ import { infertilityConditionNav } from '@/constants/gynaecology-nav'
 import {
     pgsIntro, pgsBenefits, pgsConditions, pgsSteps, pgsAdvantages, pgsRisks,
 } from '@/constants/genetic-screening'
+import { reviewerCredentials } from '@/constants/reviewer'
 
 function CheckList({ items }: { items: string[] }) {
     return (
@@ -41,7 +42,7 @@ export default function GeneticScreeningContent() {
                             <p className='text-xs text-warm-slate'>
                                 Written &amp; medically reviewed by <span className='text-rose-700'>Dr. Shaivalini Kamarapu</span>
                                 <br />
-                                MBBS · MS (Obstetrics &amp; Gynaecology) · Fellowship in Reproductive Medicine · 20+ years of clinical experience
+                                {reviewerCredentials}
                             </p>
                         </Reveal>
                         <StaggerContainer className='grid grid-cols-3 gap-4 mt-6 pt-6 border-t border-rose-100 max-w-md'>

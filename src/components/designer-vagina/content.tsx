@@ -15,6 +15,7 @@ import {
     labiaplastyCombinedNote, labiaplastyLaserNote, hymenoplastyIntro, hymenoplastyTypes,
     designerVaginaReasons, designerVaginaBenefits, designerVaginaCostNote, designerVaginaQuickFacts,
 } from '@/constants/designer-vagina'
+import { reviewerCredentials } from '@/constants/reviewer'
 
 export default function DesignerVaginaContent() {
     return (
@@ -24,7 +25,7 @@ export default function DesignerVaginaContent() {
                     <p className='text-xs text-warm-slate'>
                         Written &amp; medically reviewed by <span className='text-rose-700'>Dr. Shaivalini Kamarapu</span>
                         <br />
-                        MBBS · MS (Obstetrics &amp; Gynaecology) · Fellowship in Reproductive Medicine · 20+ years of clinical experience
+                        {reviewerCredentials}
                     </p>
                 </Reveal>
 

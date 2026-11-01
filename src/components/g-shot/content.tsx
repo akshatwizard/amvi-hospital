@@ -14,6 +14,7 @@ import {
     gShotIntro, gShotAboutProcedure, gShotHowItWorks, gShotConcerns, gShotRecovery,
     gShotIdealCandidate, gShotNotRecommended, gShotSideEffects, gShotPros, gShotCons, gShotQuickFacts,
 } from '@/constants/g-shot'
+import { reviewerCredentials } from '@/constants/reviewer'
 
 export default function GShotContent() {
     return (
@@ -23,7 +24,7 @@ export default function GShotContent() {
                     <p className='text-xs text-warm-slate'>
                         Written &amp; medically reviewed by <span className='text-rose-700'>Dr. Shaivalini Kamarapu</span>
                         <br />
-                        MBBS · MS (Obstetrics &amp; Gynaecology) · Fellowship in Reproductive Medicine · 20+ years of clinical experience
+                        {reviewerCredentials}
                     </p>
                 </Reveal>
 

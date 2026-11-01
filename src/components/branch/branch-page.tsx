@@ -137,23 +137,6 @@ export default function BranchPage({ branch }: { branch: Branch }) {
                 </Wrapper>
             </Section>
 
-            {/* Testimonials */}
-            {branch.testimonials.length > 0 && (
-                <Section className='bg-rose-50/40'>
-                    <Wrapper className='gap-8!'>
-                        <h2 className='font-serif text-2xl md:text-3xl text-plum-ink'>What patients in {branch.name} say</h2>
-                        <ul className='grid md:grid-cols-2 lg:grid-cols-3 gap-4'>
-                            {branch.testimonials.map((t) => (
-                                <li key={t.name} className='flex flex-col gap-3 rounded-card border border-rose-100 bg-white p-5'>
-                                    <p className='text-sm text-warm-slate leading-relaxed'>&ldquo;{t.quote}&rdquo;</p>
-                                    <p className='text-sm text-plum-ink mt-auto'>{t.name}</p>
-                                </li>
-                            ))}
-                        </ul>
-                    </Wrapper>
-                </Section>
-            )}
-
             {/* Areas served */}
             {nearby.length > 0 && (
                 <Section className='bg-petal-white'>

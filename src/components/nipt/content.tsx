@@ -18,6 +18,7 @@ import {
     niptLimitations,
     niptUnavailable,
 } from "@/constants/nipt";
+import { reviewerCredentials } from '@/constants/reviewer'
 
 export default function NiptContent() {
     return (
@@ -38,9 +39,7 @@ export default function NiptContent() {
                                     Dr. Shaivalini Kamarapu
                                 </span>
                                 <br />
-                                MBBS · MS (Obstetrics &amp; Gynaecology) ·
-                                Fellowship in Reproductive Medicine · 20+ years
-                                of clinical experience
+                                {reviewerCredentials}
                             </p>
                         </Reveal>
 

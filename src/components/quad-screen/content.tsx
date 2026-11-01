@@ -17,6 +17,7 @@ import {
     quadScreenProcedure,
     quadScreenDetects,
 } from "@/constants/quad-screen"
+import { reviewerCredentials } from '@/constants/reviewer'
 
 export default function QuadScreenContent() {
     return (
@@ -38,9 +39,7 @@ export default function QuadScreenContent() {
                                     Dr. Shaivalini Kamarapu
                                 </span>
                                 <br />
-                                MBBS · MS (Obstetrics &amp; Gynaecology) ·
-                                Fellowship in Reproductive Medicine · 20+ years
-                                of clinical experience
+                                {reviewerCredentials}
                             </p>
                         </Reveal>
 

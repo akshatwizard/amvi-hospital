@@ -109,18 +109,6 @@ export default function LocationAreaContent({ area }: { area: LocationArea }) {
                 </Section>
             )}
 
-            <Section className='bg-petal-white'>
-                <Wrapper className='max-w-2xl'>
-                    <RevealText as="h2" text="What patients say" className='font-serif text-2xl md:text-3xl text-plum-ink mb-6' />
-                    <Reveal delay={0.1}>
-                        <div className='flex flex-col gap-4 p-6 rounded-card bg-rose-50/60 border border-rose-100'>
-                            <p className='text-sm md:text-base text-warm-slate leading-relaxed'>&ldquo;{area.testimonial.quote}&rdquo;</p>
-                            <p className='text-sm text-rose-700'>{area.testimonial.name}</p>
-                        </div>
-                    </Reveal>
-                </Wrapper>
-            </Section>
-
             <Section className='bg-rose-50/40'>
                 <Wrapper className='max-w-3xl'>
                     <RevealText as="h2" text={`FAQs for patients near ${area.name}`} className='font-serif text-2xl md:text-3xl text-plum-ink mb-8' />

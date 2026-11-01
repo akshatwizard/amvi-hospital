@@ -76,6 +76,7 @@ export default function DoctorCard({ doctor }: { doctor: Doctor }) {
                 </span>
                 <h3 className='font-serif text-xl text-plum-ink leading-tight mt-1'>{doctor.name}</h3>
                 <p className='text-sm text-rose-700 leading-snug line-clamp-2 min-h-[2.5rem]'>{doctor.designation}</p>
+                {doctor.registration && <p className='text-xs text-warm-slate'>{doctor.registration}</p>}
                 {/* Full bio stays in the page for search engines; it is shortened on screen. */}
                 <p className='text-sm text-warm-slate leading-relaxed line-clamp-3'>{doctor.bio}</p>
                 <div className='mt-auto pt-4 flex items-center justify-between gap-3'>
@@ -110,6 +111,7 @@ export default function DoctorCard({ doctor }: { doctor: Doctor }) {
                         </div>
                         <h3 id={titleId} className='font-serif text-2xl text-plum-ink leading-tight'>{doctor.name}</h3>
                         <p className='text-sm text-rose-700'>{doctor.designation}</p>
+                        {doctor.registration && <p className='text-xs text-warm-slate'>{doctor.registration}</p>}
                         <p className='text-sm md:text-base text-warm-slate leading-relaxed'>{doctor.bio}</p>
                         <Link
                             href="/contact"

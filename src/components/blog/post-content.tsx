@@ -9,6 +9,7 @@ import RevealText from '@/shared/reveal_text'
 import Reveal from '@/shared/reveal'
 import { blogs, Blog } from '@/constants/blogs'
 import FaqAccordion from '@/shared/faq-accordion'
+import { reviewerCredentials } from '@/constants/reviewer'
 
 export default function BlogPostContent({ blog }: { blog: Blog }) {
     // Only link to posts that are actually live; unpublished slugs return 404.
@@ -22,7 +23,7 @@ export default function BlogPostContent({ blog }: { blog: Blog }) {
                         <p className='text-xs text-warm-slate'>
                             Written &amp; medically reviewed by <span className='text-rose-700'>Dr. Shaivalini Kamarapu</span>
                             <br />
-                            MBBS · MS (Obstetrics &amp; Gynaecology) · Fellowship in Reproductive Medicine · 20+ years of clinical experience
+                            {reviewerCredentials}
                         </p>
                     </Reveal>
 

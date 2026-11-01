@@ -13,6 +13,7 @@ import {
     vaginalReconIntro, vaginalReconGraftOptions, vaginalReconAlsoHelpsWith, vaginalReconAdvantages,
     vaginalReconRejuvenationTypes, vaginalReconRecovery, vaginalReconBenefits, vaginalReconRisks, vaginalReconQuickFacts,
 } from '@/constants/vaginal-reconstruction'
+import { reviewerCredentials } from '@/constants/reviewer'
 
 export default function VaginalReconstructionContent() {
     return (
@@ -23,7 +24,7 @@ export default function VaginalReconstructionContent() {
                     <p className='text-xs text-warm-slate'>
                         Written &amp; medically reviewed by <span className='text-rose-700'>Dr. Shaivalini Kamarapu</span>
                         <br />
-                        MBBS · MS (Obstetrics &amp; Gynaecology) · Fellowship in Reproductive Medicine · 20+ years of clinical experience
+                        {reviewerCredentials}
                     </p>
                 </Reveal>
 

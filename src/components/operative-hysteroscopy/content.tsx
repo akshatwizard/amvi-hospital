@@ -13,6 +13,7 @@ import {
     hysteroscopyIntro, hysteroscopyIndications, hysteroscopyUses, hysteroscopyTechniques,
     hysteroscopyCommonEffects, hysteroscopyRisks, hysteroscopyWarningSigns,
 } from '@/constants/operative-hysteroscopy'
+import { reviewerCredentials } from '@/constants/reviewer'
 
 export default function OperativeHysteroscopyContent() {
     return (
@@ -25,7 +26,7 @@ export default function OperativeHysteroscopyContent() {
                         <p className='text-xs text-warm-slate max-w-sm'>
                             Written &amp; medically reviewed by <span className='text-rose-700'>Dr. Shaivalini Kamarapu</span>
                             <br />
-                            MBBS · MS (Obstetrics &amp; Gynaecology) · Fellowship in Reproductive Medicine · 20+ years of clinical experience
+                            {reviewerCredentials}
                         </p>
                     </Reveal>
                     <div className='flex gap-6'>

@@ -13,6 +13,7 @@ import {
     oShotIntro, oShotHowItWorks, oShotResults, oShotWhatToExpect,
     oShotComplications, oShotQuickFacts,
 } from '@/constants/o-shot'
+import { reviewerCredentials } from '@/constants/reviewer'
 
 export default function OShotContent() {
     return (
@@ -22,7 +23,7 @@ export default function OShotContent() {
                     <p className='text-xs text-warm-slate'>
                         Written &amp; medically reviewed by <span className='text-rose-700'>Dr. Shaivalini Kamarapu</span>
                         <br />
-                        MBBS · MS (Obstetrics &amp; Gynaecology) · Fellowship in Reproductive Medicine · 20+ years of clinical experience
+                        {reviewerCredentials}
                     </p>
                 </Reveal>
 

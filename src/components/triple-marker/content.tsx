@@ -20,6 +20,7 @@ import {
     tripleMarkerResultTypes,
     tripleMarkerDetects,
 } from "@/constants/triple-marker"
+import { reviewerCredentials } from '@/constants/reviewer'
 
 export default function TripleMarkerContent() {
     return (
@@ -41,9 +42,7 @@ export default function TripleMarkerContent() {
                                     Dr. Shaivalini Kamarapu
                                 </span>
                                 <br />
-                                MBBS · MS (Obstetrics &amp; Gynaecology) ·
-                                Fellowship in Reproductive Medicine · 20+ years
-                                of clinical experience
+                                {reviewerCredentials}
                             </p>
                         </Reveal>
 

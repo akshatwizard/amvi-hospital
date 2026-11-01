@@ -53,6 +53,7 @@ export default function LeadProfile() {
                         />
                         <Reveal delay={0.15}>
                             <p className='text-sm text-rose-700 mt-2'>{leadDoctor.designation}</p>
+                            {leadDoctor.registration && <p className='text-xs text-warm-slate mt-1'>{leadDoctor.registration}</p>}
                         </Reveal>
                         <Reveal delay={0.25}>
                             <p className='text-warm-slate mt-5 leading-relaxed'>{leadDoctor.bio}</p>

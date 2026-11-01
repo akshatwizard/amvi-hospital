@@ -14,6 +14,7 @@ import { gynaecologyConditionNav } from '@/constants/gynaecology-nav'
 import {
     contraceptionIntro, contraceptionHowItWorks, contraceptionBenefits, contraceptionMethods, contraceptionSurgical,
 } from '@/constants/contraception'
+import { reviewerCredentials } from '@/constants/reviewer'
 
 export default function ContraceptionContent() {
     return (
@@ -27,7 +28,7 @@ export default function ContraceptionContent() {
                             <p className='text-xs text-warm-slate'>
                                 Written &amp; medically reviewed by <span className='text-rose-700'>Dr. Shaivalini Kamarapu</span>
                                 <br />
-                                MBBS · MS (Obstetrics &amp; Gynaecology) · Fellowship in Reproductive Medicine · 20+ years of clinical experience
+                                {reviewerCredentials}
                             </p>
                         </Reveal>
                         <StaggerContainer className='grid grid-cols-3 gap-4 mt-6 pt-6 border-t border-rose-100 max-w-md'>

@@ -14,6 +14,7 @@ import {
     diagnosticLapIntro, diagnosticLapReasons, diagnosticLapPreOpTests, diagnosticLapAnesthesia,
     diagnosticLapSteps, diagnosticLapComplications, diagnosticLapConversionNote, diagnosticLapWarningSigns,
 } from '@/constants/diagnostic-laparoscopy'
+import { reviewerCredentials } from '@/constants/reviewer'
 
 export default function DiagnosticLaparoscopyContent() {
     return (
@@ -26,7 +27,7 @@ export default function DiagnosticLaparoscopyContent() {
                         <p className='text-xs text-warm-slate max-w-sm'>
                             Written &amp; medically reviewed by <span className='text-rose-700'>Dr. Shaivalini Kamarapu</span>
                             <br />
-                            MBBS · MS (Obstetrics &amp; Gynaecology) · Fellowship in Reproductive Medicine · 20+ years of clinical experience
+                            {reviewerCredentials}
                         </p>
                     </Reveal>
                     <div className='flex gap-6'>

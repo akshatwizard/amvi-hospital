@@ -14,6 +14,7 @@ import {
     tummyTuckResults, tummyTuckAdvantages, tummyTuckNotRecommended,
     tummyTuckRisksIntro, tummyTuckRisks, tummyTuckRisksOutro, tummyTuckQuickFacts,
 } from '@/constants/tummy-tuck'
+import { reviewerCredentials } from '@/constants/reviewer'
 
 export default function TummyTuckContent() {
     return (
@@ -23,7 +24,7 @@ export default function TummyTuckContent() {
                     <p className='text-xs text-warm-slate'>
                         Written &amp; medically reviewed by <span className='text-rose-700'>Dr. Shaivalini Kamarapu</span>
                         <br />
-                        MBBS · MS (Obstetrics &amp; Gynaecology) · Fellowship in Reproductive Medicine · 20+ years of clinical experience
+                        {reviewerCredentials}
                     </p>
                 </Reveal>
 

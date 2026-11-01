@@ -12,6 +12,7 @@ import IconItemGrid from '@/shared/icon-item-grid'
 import { stats } from '@/constants/stats'
 import { gynaecologyConditionNav } from '@/constants/gynaecology-nav'
 import { adenomyosisIntro, adenomyosisSymptoms, adenomyosisRiskFactors } from '@/constants/adenomyosis'
+import { reviewerCredentials } from '@/constants/reviewer'
 
 export default function AdenomyosisContent() {
     return (
@@ -25,7 +26,7 @@ export default function AdenomyosisContent() {
                             <p className='text-xs text-warm-slate'>
                                 Written &amp; medically reviewed by <span className='text-rose-700'>Dr. Shaivalini Kamarapu</span>
                                 <br />
-                                MBBS · MS (Obstetrics &amp; Gynaecology) · Fellowship in Reproductive Medicine · 20+ years of clinical experience
+                                {reviewerCredentials}
                             </p>
                         </Reveal>
                         <StaggerContainer className='grid grid-cols-3 gap-4 mt-6 pt-6 border-t border-rose-100 max-w-md'>

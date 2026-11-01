@@ -18,6 +18,7 @@ import {
     varicoceleIntro, varicoceleGrades, varicoceleSymptoms, varicoceleCauses,
     varicoceleDiagnosis, varicoceleTreatments, varicocelePrevention, varicoceleFaqs,
 } from '@/constants/varicocele'
+import { reviewerCredentials } from '@/constants/reviewer'
 
 const varicoceleComplications = [
     { title: "Male infertility", description: "The most common treatable cause of male infertility — enlarged veins can raise scrotal temperature, affecting sperm production, motility, and quality over time." },
@@ -36,7 +37,7 @@ export default function VaricoceleContent() {
                             <p className='text-xs text-warm-slate'>
                                 Written &amp; medically reviewed by <span className='text-rose-700'>Dr. Shaivalini Kamarapu</span>
                                 <br />
-                                MBBS · MS (Obstetrics &amp; Gynaecology) · Fellowship in Reproductive Medicine · 20+ years of clinical experience
+                                {reviewerCredentials}
                             </p>
                         </Reveal>
                         <StaggerContainer className='grid grid-cols-3 gap-4 mt-6 pt-6 border-t border-rose-100 max-w-md'>

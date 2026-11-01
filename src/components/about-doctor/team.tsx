@@ -14,6 +14,7 @@ const teamSchema = doctors.map((d) => ({
     "@id": `${SITE_URL}/about/doctors#${d.id}`,
     name: d.name,
     jobTitle: d.designation,
+    ...(d.registration ? { identifier: d.registration } : {}),
     description: d.bio,
     ...(d.image ? { image: `${SITE_URL}${d.image}` } : {}),
     worksFor: { "@id": `${SITE_URL}/#organization` },

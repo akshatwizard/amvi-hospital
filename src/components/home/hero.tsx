@@ -4,11 +4,9 @@ import { Phone, HeartHandshake } from 'lucide-react'
 import HeroBg from '@/shared/hero_bg'
 import RevealText from '@/shared/reveal_text'
 import Reveal from '@/shared/reveal'
-import { Star } from 'lucide-react'
+import { Clock } from 'lucide-react'
 
 export default function HomeHero() {
-    const initials = ["PS", "RK", "MN"]
-    const initialColors = ["bg-rose-600", "bg-rose-700", "bg-sage-500"]
     return (
         <HeroBg className='min-h-screen'>
             <div className='w-full h-full grid md:grid-cols-[1.2fr_1fr] grid-cols-1 items-center gap-12 md:gap-8'>
@@ -54,7 +52,7 @@ export default function HomeHero() {
 
                     <Reveal delay={0.5}>
                         <p className='text-xs text-warm-slate pt-4 border-t border-rose-100 max-w-md'>
-                            20+ years of experience · 20,000+ successful surgeries · 30,000+ happy families
+                            20+ years of experience · Two branches in Hyderabad · Open 24/7
                         </p>
                     </Reveal>
                 </div>
@@ -72,32 +70,16 @@ export default function HomeHero() {
                     </Reveal>
 
                     <Reveal delay={0.4} className='absolute md:bottom-4 -bottom-6 left-0 md:-left-8 bg-petal-white/20 backdrop-blur rounded-lg shadow-soft px-5 py-4 flex flex-col gap-3 w-74'>
-                        {/* Avatar stack + trust pill */}
-                        <div className='flex items-center gap-2'>
-                            <div className='flex -space-x-2 shrink-0'>
-                                {initials.map((initial, i) => (
-                                    <span
-                                        key={initial}
-                                        className={`lg:size-8 size-6 rounded-full lg:ring-2 ring-1 ring-petal-white flex items-center justify-center lg:text-[10px] text-[8px] font-medium text-petal-white ${initialColors[i]}`}
-                                    >
-                                        {initial}
-                                    </span>
-                                ))}
-                            </div>
-                            <span className='text-[11px] text-rose-700 bg-rose-50 rounded-full px-2.5 py-1'>+30k</span>
-                            <span className='ml-auto text-[11px] text-sage-600 bg-sage-50 rounded-full px-2.5 py-1'>Trusted</span>
+                        <div className='flex items-end justify-between'>
+                            <span className='font-serif lg:text-7xl text-5xl text-plum-ink leading-none'>24/7</span>
+                            <Clock size={20} className='text-rose-500 mb-1' aria-hidden="true" />
                         </div>
-
                         <p className='text-xs text-plum-ink leading-snug'>
-                            Compassionate care, trusted by families across Hyderabad.
+                            Round-the-clock care and support at both branches, for fertility, maternity and women's health.
                         </p>
-
-                        <div className='flex items-end justify-between pt-1 border-t border-rose-100'>
-                            <div className='flex items-start gap-1 pt-2'>
-                                <span className='font-serif lg:text-7xl text-5xl  text-plum-ink leading-none'>4.9</span>
-                                <Star size={18} className='text-rose-500 mb-0.5' fill="currentColor" />
-                            </div>
-                            <span className='text-[10px] text-warm-slate uppercase tracking-wide pt-2'>352 Google Reviews</span>
+                        <div className='flex items-center justify-between gap-2 pt-2 border-t border-rose-100 text-[10px] text-warm-slate uppercase tracking-wide'>
+                            <span>Puppalaguda</span>
+                            <span>Attapur</span>
                         </div>
                     </Reveal>
                 </div>

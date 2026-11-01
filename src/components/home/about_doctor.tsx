@@ -65,15 +65,14 @@ export default function AboutDoctor() {
                             <div className='flex flex-col gap-4 mt-6 max-w-xl'>
                                 <p className='text-warm-slate text-sm md:text-base leading-relaxed'>
                                     With more than two decades in women&apos;s health, reproductive medicine
-                                    and minimally invasive surgery, Dr. Shaivalini is recognised as one of
-                                    Hyderabad&apos;s leading robotic gynaecological surgeons, having performed
-                                    over 100 robotic procedures on the SSi Mantra system alongside 1,000+
-                                    complex gynaecological and laparoscopic surgeries.
+                                    and minimally invasive surgery, Dr. Shaivalini is trained in robotic
+                                    gynaecological surgery on the SSi Mantra system, as well as advanced
+                                    laparoscopic and hysteroscopic surgery.
                                 </p>
                                 <p className='text-warm-slate text-sm md:text-base leading-relaxed'>
                                     She founded AMVI Hospitals to bring accessible, evidence-based reproductive
-                                    care to families across Hyderabad, personally overseeing more than 1,000
-                                    IVF cycles and 5,000 deliveries over the course of her practice.
+                                    care to families across Hyderabad, with fertility, maternity and
+                                    gynaecology services under one roof.
                                 </p>
                             </div>
                         </Reveal>

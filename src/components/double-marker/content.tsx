@@ -21,6 +21,7 @@ import {
     doubleMarkerResultNote,
     doubleMarkerBenefits,
 } from "@/constants/double-marker"
+import { reviewerCredentials } from '@/constants/reviewer'
 
 export default function DoubleMarkerContent() {
     return (
@@ -42,9 +43,7 @@ export default function DoubleMarkerContent() {
                                     Dr. Shaivalini Kamarapu
                                 </span>
                                 <br />
-                                MBBS · MS (Obstetrics &amp; Gynaecology) ·
-                                Fellowship in Reproductive Medicine · 20+ years
-                                of clinical experience
+                                {reviewerCredentials}
                             </p>
                         </Reveal>
 

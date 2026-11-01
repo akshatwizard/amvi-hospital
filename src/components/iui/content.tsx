@@ -17,8 +17,9 @@ import {
     iuiBeneficiaryGroups, iuiFemaleProcess, iuiMaleProcess,
     iuiSemenWashingIntro, iuiSemenWashingSteps, iuiSemenWashingOutro,
     iuiInseminationProcess, iuiMedications, iuiEffectivenessIntro, iuiEffectivenessFactors,
-    iuiTestimonials, iuiFaqs,
+    iuiFaqs,
 } from '@/constants/iui'
+import { reviewerCredentials } from '@/constants/reviewer'
 
 function CheckList({ items }: { items: string[] }) {
     return (
@@ -48,7 +49,7 @@ export default function IuiContent() {
                             <p className='text-xs text-warm-slate'>
                                 Written &amp; medically reviewed by <span className='text-rose-700'>Dr. Shaivalini Kamarapu</span>
                                 <br />
-                                MBBS · MS (Obstetrics &amp; Gynaecology) · Fellowship in Reproductive Medicine · 20+ years of clinical experience
+                                {reviewerCredentials}
                             </p>
                         </Reveal>
                         <StaggerContainer className='grid grid-cols-3 gap-4 mt-6 pt-6 border-t border-rose-100 max-w-md'>
@@ -169,21 +170,6 @@ export default function IuiContent() {
                             <p className='text-sm md:text-base text-warm-slate leading-relaxed mb-8'>{iuiEffectivenessIntro}</p>
                         </Reveal>
                         <IconItemGrid items={iuiEffectivenessFactors} />
-                    </div>
-
-                    {/* Testimonials */}
-                    <div>
-                        <RevealText as="h2" text="Testimonials" className='font-serif text-2xl md:text-3xl text-plum-ink mb-8' />
-                        <StaggerContainer className='grid sm:grid-cols-2 gap-6'>
-                            {iuiTestimonials.map((t) => (
-                                <StaggerItem key={t.name}>
-                                    <div className='flex flex-col gap-4 p-6 rounded-card bg-rose-50/60 border border-rose-100 h-full'>
-                                        <p className='text-sm text-warm-slate leading-relaxed'>&ldquo;{t.quote}&rdquo;</p>
-                                        <p className='text-sm text-rose-700 mt-auto'>{t.name}</p>
-                                    </div>
-                                </StaggerItem>
-                            ))}
-                        </StaggerContainer>
                     </div>
 
                     {/* FAQ */}
