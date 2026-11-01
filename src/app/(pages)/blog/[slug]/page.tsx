@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import BlogPostHero from "@/components/blog/post-hero";
 import BlogPostContent from "@/components/blog/post-content";
 import { blogs, blogImage } from "@/constants/blogs";
+import { blogSeoTitles } from "@/constants/blog-seo-titles";
 import JsonLd from "@/shared/json-ld";
 import { SITE_URL } from "@/lib/site";
 
@@ -24,7 +25,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     if (!blog) return {};
 
     return {
-        title: `${blog.title} | AMVI Hospitals`,
+        // Short search title where the on-page title (from the old website) is long
+        title: `${blogSeoTitles[blog.slug] ?? blog.title} | AMVI Hospitals`,
         description: blog.excerpt,
         alternates: { canonical: `/blog/${blog.slug}` },
     };

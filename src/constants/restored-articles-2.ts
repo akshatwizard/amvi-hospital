@@ -4,18 +4,17 @@
 // affiliations) that the client has not yet confirmed.
 import type { Blog } from "./blogs"
 
-const PUBLISHED = "October 31, 2026"
 
 export const restoredArticles2: Blog[] = [
     {
         slug: "thyroid-problems-and-fertility",
-        title: "How Thyroid Problems Affect Fertility and Pregnancy",
+        title: "How Thyroid Problems Affect Fertility and Pregnancy — What Every Woman in Hyderabad Should Know",
         excerpt:
             "Thyroid disorders are among the most treatable causes of infertility and miscarriage, and among the most often missed. What every woman trying to conceive should know.",
         category: "Fertility",
-        date: PUBLISHED,
+        date: "May 20, 2026",
         readTime: "7 min read",
-        image: "",
+        image: "/images/blog/thyroid-problems-and-fertility.webp",
         published: true,
         sections: [
             {
@@ -128,13 +127,13 @@ export const restoredArticles2: Blog[] = [
     },
     {
         slug: "what-to-expect-after-ivf-embryo-transfer",
-        title: "What to Expect After IVF Embryo Transfer: A Day-by-Day Guide",
+        title: "What to Expect After IVF Embryo Transfer — A Day-by-Day Guide",
         excerpt:
             "The two-week wait after embryo transfer is the most anxious part of IVF. A calm, day-by-day guide to what is normal, what isn't, and when to test.",
         category: "Fertility",
-        date: PUBLISHED,
+        date: "April 22, 2026",
         readTime: "8 min read",
-        image: "",
+        image: "/images/blog/what-to-expect-after-ivf-embryo-transfer.webp",
         published: true,
         sections: [
             {
@@ -261,13 +260,13 @@ export const restoredArticles2: Blog[] = [
     },
     {
         slug: "ivf-cost-in-hyderabad",
-        title: "IVF Cost in Hyderabad: What's Included and What to Ask",
+        title: "IVF Cost in Hyderabad 2026 — Complete Breakdown & What to Expect",
         excerpt:
             "A clear breakdown of the typical cost of an IVF cycle in Hyderabad, what is and isn't included, and the questions to ask before you start.",
         category: "Fertility",
-        date: PUBLISHED,
+        date: "April 6, 2026",
         readTime: "7 min read",
-        image: "",
+        image: "/images/blog/ivf-cost-in-hyderabad.webp",
         published: true,
         sections: [
             {
@@ -373,11 +372,11 @@ export const restoredArticles2: Blog[] = [
     },
     {
         slug: "choosing-a-gynaecologist-hyderabad",
-        title: "Choosing a Gynaecologist in Hyderabad: What to Look For and When to Visit",
+        title: "Choosing a Gynaecologist in Hyderabad — What to Look For & When to Visit",
         excerpt:
             "The right gynaecologist listens, explains clearly and guides you without judgement. A practical checklist for choosing one, and the signs that mean you should book a visit.",
         category: "Women's Health",
-        date: PUBLISHED,
+        date: "April 22, 2026",
         readTime: "6 min read",
         image: "",
         published: true,
@@ -484,13 +483,13 @@ export const restoredArticles2: Blog[] = [
     },
     {
         slug: "amh-test-ovarian-reserve",
-        title: "AMH Test and Ovarian Reserve: What Your Results Really Mean",
+        title: "What Is AMH Testing and What Do Your Ovarian Reserve Results Really Mean?",
         excerpt:
             "Low, high or borderline AMH: what the number actually tells you about your egg reserve, what it doesn't, and how it guides fertility treatment.",
         category: "Fertility",
-        date: PUBLISHED,
+        date: "May 20, 2026",
         readTime: "7 min read",
-        image: "",
+        image: "/images/blog/amh-test-ovarian-reserve.webp",
         published: true,
         sections: [
             {

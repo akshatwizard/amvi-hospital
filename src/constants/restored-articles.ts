@@ -4,18 +4,17 @@
 // competitor comparisons and unverifiable "best/top" claims.
 import type { Blog } from "./blogs"
 
-const PUBLISHED = "October 31, 2026"
 
 export const restoredArticles: Blog[] = [
     {
         slug: "normal-delivery-vs-c-section",
-        title: "Normal Delivery vs C-Section: What's Best for You?",
+        title: "Normal Delivery vs C-Section — Which Is the Right Choice for You?",
         excerpt:
             "There is no single right answer — it depends on your health, your baby's health and your medical situation. A clear, honest comparison of both delivery methods by Dr. Shaivalini Kamarapu.",
         category: "Maternity",
-        date: "September 12, 2026",
+        date: "April 16, 2026",
         readTime: "8 min read",
-        image: "",
+        image: "/images/blog/normal-delivery-vs-c-section.webp",
         published: true,
         sections: [
             {
@@ -154,13 +153,13 @@ export const restoredArticles: Blog[] = [
     },
     {
         slug: "can-i-get-pregnant-with-pcos",
-        title: "Can I Get Pregnant With PCOS? A Complete Guide",
+        title: "Can I Get Pregnant With PCOS? — What Every Woman Should Know",
         excerpt:
             "Getting pregnant with PCOS is absolutely possible. The step-by-step treatment path — from lifestyle changes to ovulation induction, IUI and IVF — explained by the fertility team at AMVI Hospitals.",
         category: "Fertility",
-        date: PUBLISHED,
+        date: "April 17, 2026",
         readTime: "7 min read",
-        image: "",
+        image: "/images/blog/can-i-get-pregnant-with-pcos.webp",
         published: true,
         sections: [
             {
@@ -241,13 +240,13 @@ export const restoredArticles: Blog[] = [
     },
     {
         slug: "choosing-maternity-hospital-for-normal-delivery-hyderabad",
-        title: "Choosing a Maternity Hospital for Normal Delivery in Hyderabad",
+        title: "Maternity Care & Normal Delivery in Hyderabad — Choosing the Right Hospital",
         excerpt:
             "What to look for in a maternity hospital if you are hoping for a normal delivery — and how AMVI Hospitals supports mothers from pre-pregnancy counselling to postnatal care.",
         category: "Maternity",
-        date: PUBLISHED,
+        date: "November 17, 2025",
         readTime: "5 min read",
-        image: "",
+        image: "/images/blog/choosing-maternity-hospital-for-normal-delivery-hyderabad.webp",
         published: true,
         sections: [
             {
@@ -288,13 +287,13 @@ export const restoredArticles: Blog[] = [
     },
     {
         slug: "choosing-ivf-clinic-hyderabad",
-        title: "How to Choose an IVF Clinic in Hyderabad",
+        title: "IVF Clinic in Hyderabad — Fertility Specialists, Treatments & How to Choose",
         excerpt:
             "Experienced doctors, a good IVF laboratory, transparent costs and emotional support — what to look for in an IVF clinic, and the fertility treatments available at AMVI Hospitals.",
         category: "Fertility",
-        date: PUBLISHED,
+        date: "December 2, 2025",
         readTime: "6 min read",
-        image: "",
+        image: "/images/blog/choosing-ivf-clinic-hyderabad.webp",
         published: true,
         sections: [
             {
@@ -351,11 +350,11 @@ export const restoredArticles: Blog[] = [
     },
     {
         slug: "choosing-fertility-hospital-hyderabad",
-        title: "Choosing a Fertility Hospital in Hyderabad: A Checklist",
+        title: "Your Journey to Parenthood Begins Here: Choosing a Fertility Hospital in Hyderabad",
         excerpt:
             "Fertility treatment is more than IVF or IUI. A practical checklist for choosing a fertility doctor and hospital, and what to expect at each stage of treatment.",
         category: "Fertility",
-        date: PUBLISHED,
+        date: "November 24, 2025",
         readTime: "5 min read",
         image: "",
         published: true,

@@ -8,7 +8,7 @@ import { motion } from "motion/react"
 import { Section, Wrapper } from "@/shared/sections"
 import Reveal from "@/shared/reveal"
 import RevealText from "@/shared/reveal_text"
-import { blogs } from "@/constants/blogs"
+import { publishedBlogs } from "@/constants/blogs"
 
 export default function BlogList() {
     return (
@@ -42,7 +42,7 @@ export default function BlogList() {
 
                     {/* Blog Grid */}
                     <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-                        {blogs.filter((blog) => blog.published).map((blog, index) => (
+                        {publishedBlogs.map((blog, index) => (
                             <Reveal
                                 key={blog.slug}
                                 delay={index * 0.08}

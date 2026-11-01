@@ -4,18 +4,17 @@
 // names or unverifiable "best/top" claims.
 import type { Blog } from "./blogs"
 
-const PUBLISHED = "October 31, 2026"
 
 export const restoredArticles3: Blog[] = [
     {
         slug: "egg-freezing-in-hyderabad",
-        title: "Egg Freezing: Who Should Consider It, When, and What the Process Involves",
+        title: "Egg Freezing in Hyderabad — Who Should Consider It, When, and What the Process Involves",
         excerpt:
             "Freezing your eggs preserves the option of having a baby later, on your own timeline. Who it suits, the best age to do it, and each step of the process.",
         category: "Fertility",
-        date: PUBLISHED,
+        date: "May 18, 2026",
         readTime: "7 min read",
-        image: "",
+        image: "/images/blog/egg-freezing-in-hyderabad.webp",
         published: true,
         sections: [
             {
@@ -120,13 +119,13 @@ export const restoredArticles3: Blog[] = [
     },
     {
         slug: "male-infertility-causes-tests-treatment",
-        title: "Male Infertility: Why It Is More Common Than You Think, and What Can Be Done",
+        title: "Male Infertility in India — Why It Is More Common Than You Think and What Can Be Done",
         excerpt:
             "In nearly half of couples who can't conceive, the male partner is a cause or a contributing factor. The common causes, the tests, and the treatments that work.",
         category: "Fertility",
-        date: PUBLISHED,
+        date: "May 18, 2026",
         readTime: "7 min read",
-        image: "",
+        image: "/images/blog/male-infertility-causes-tests-treatment.webp",
         published: true,
         sections: [
             {
@@ -231,13 +230,13 @@ export const restoredArticles3: Blog[] = [
     },
     {
         slug: "how-icsi-helps-male-infertility",
-        title: "How ICSI Treatment Helps Couples with Male Infertility Conceive",
+        title: "Male Infertility — How ICSI Treatment Helps Couples Conceive",
         excerpt:
             "Even with a very low sperm count, or no sperm in the semen, ICSI makes fatherhood possible for many men. How it works, step by step.",
         category: "Fertility",
-        date: PUBLISHED,
+        date: "April 22, 2026",
         readTime: "7 min read",
-        image: "",
+        image: "/images/blog/how-icsi-helps-male-infertility.webp",
         published: true,
         sections: [
             {
@@ -338,11 +337,11 @@ export const restoredArticles3: Blog[] = [
     },
     {
         slug: "fibroid-treatment-options",
-        title: "Uterine Fibroid Treatment Options: A Patient's Guide",
+        title: "Advanced Fibroid Care in Hyderabad: Your Complete Guide to Treatment",
         excerpt:
             "Fibroids are very common, and many need no treatment. When they do, the options range from medicines to keyhole surgery that keeps the uterus. How to decide.",
         category: "Women's Health",
-        date: PUBLISHED,
+        date: "November 27, 2025",
         readTime: "6 min read",
         image: "",
         published: true,
@@ -430,11 +429,11 @@ export const restoredArticles3: Blog[] = [
     },
     {
         slug: "laparoscopic-surgery-for-women",
-        title: "Laparoscopic Surgery for Women: Procedures, Benefits and Recovery",
+        title: "Laparoscopic Surgery in Hyderabad — Procedures, Benefits & Recovery",
         excerpt:
             "Keyhole surgery has changed gynaecology, with smaller cuts, less pain and a faster recovery. Which conditions it treats, what to expect, and the questions women ask most.",
         category: "Women's Health",
-        date: PUBLISHED,
+        date: "November 19, 2025",
         readTime: "6 min read",
         image: "",
         published: true,
