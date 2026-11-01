@@ -34,7 +34,7 @@ export default function Reveal({
             className={className}
             initial="hidden"
             whileInView="visible"
-            viewport={{ once: true, amount: 0.2 }}
+            viewport={{ once: true, amount: "some", margin: "0px 0px -12% 0px" }}
             variants={variants(y, duration, delay, !!reduced)}
         >
             {children}

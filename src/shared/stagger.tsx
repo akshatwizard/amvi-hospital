@@ -31,7 +31,7 @@ export function StaggerContainer({
             className={className}
             initial="hidden"
             whileInView="visible"
-            viewport={{ once: true, amount: 0.1 }}
+            viewport={{ once: true, amount: "some", margin: "0px 0px -12% 0px" }}
             variants={containerVariants}
         >
             {children}
