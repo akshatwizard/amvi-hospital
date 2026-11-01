@@ -3,6 +3,7 @@ export const papWhoNeeds: string[] = [
     "More frequent testing may be needed if you're HIV-positive",
     "More frequent testing may be needed if you have a weakened immune system (chemotherapy, organ transplant)",
     "If you're over 30 with no history of abnormal results, testing every five years may be an option when combined with HPV screening",
+    "HPV (human papillomavirus), mainly types 16 and 18, causes most cervical cancers, so a positive HPV result usually means closer follow-up",
 ]
 
 export const papAbnormalLevels: string[] = [

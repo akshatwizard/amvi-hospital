@@ -8,6 +8,9 @@ const bookingAnswer =
     "Call our Puppalaguda branch on +91 91000 09669 or our Attapur branch on +91 80088 42200, or use the appointment form on our Contact page. Please bring any previous fertility reports and semen analysis results to your first visit."
 
 export const extraFaqs2: Record<string, FaqItem[]> = {
+    "/maternity/delivery/cesarean": [
+        { question: "Who performs a cesarean delivery?", answer: "A cesarean is performed by an obstetrician or gynaecologist experienced in C-sections, with an anaesthesiologist giving the spinal or epidural anaesthesia and monitoring you throughout. A paediatrician is usually present to check the baby straight after birth." },
+    ],
     "/infertility/male/erectile-dysfunction": [
         { question: "How can I book a consultation at AMVI Hospitals in Hyderabad?", answer: bookingAnswer },
     ],

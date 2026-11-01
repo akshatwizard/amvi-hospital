@@ -1,6 +1,7 @@
 "use client"
 
 import { AlertTriangle, PhoneCall } from 'lucide-react'
+import ExtraSections from '@/shared/extra-sections'
 import { Section, Wrapper } from '@/shared/sections'
 import { StaggerContainer, StaggerItem } from '@/shared/stagger'
 import RevealText from '@/shared/reveal_text'
@@ -140,6 +141,8 @@ export default function DiagnosticLaparoscopyContent() {
                         </StaggerContainer>
                     </div>
                 </Reveal>
+
+                <ExtraSections path="/laparoscopy/diagnostic-laparoscopy" />
             </Wrapper>
         </Section>
     )

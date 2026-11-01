@@ -8,6 +8,8 @@ import RevealText from '@/shared/reveal_text'
 import Reveal from '@/shared/reveal'
 import Counter from '@/shared/counter'
 import FaqAccordion from '@/shared/faq-accordion'
+import ExtraSections from '@/shared/extra-sections'
+import { extraSections } from '@/constants/extra-content'
 import { extraFaqs } from '@/constants/extra-content'
 import { stats } from '@/constants/stats'
 import { locations } from '@/constants/locations'
@@ -98,6 +100,14 @@ export default function LocationAreaContent({ area }: { area: LocationArea }) {
                     </div>
                 </Wrapper>
             </Section>
+
+            {extraSections(`/location/${area.slug}`).length > 0 && (
+                <Section className='bg-petal-white'>
+                    <Wrapper className='max-w-3xl flex flex-col gap-10'>
+                        <ExtraSections path={`/location/${area.slug}`} />
+                    </Wrapper>
+                </Section>
+            )}
 
             <Section className='bg-petal-white'>
                 <Wrapper className='max-w-2xl'>

@@ -1,6 +1,7 @@
 "use client"
 
 import { Check, AlertTriangle } from 'lucide-react'
+import ExtraSections from '@/shared/extra-sections'
 import { Section, Wrapper } from '@/shared/sections'
 import { StaggerContainer, StaggerItem } from '@/shared/stagger'
 import RevealText from '@/shared/reveal_text'
@@ -132,6 +133,8 @@ export default function LaparoscopicMyomectomyContent() {
                         <p className='text-sm text-warm-slate leading-relaxed'>{myomectomyRiskNote}</p>
                     </div>
                 </Reveal>
+
+                <ExtraSections path="/laparoscopy/myomectomy" />
 
                 <div>
                     <RevealText as="h2" text="Testimonials" className='font-serif text-2xl md:text-3xl text-plum-ink mb-8' />

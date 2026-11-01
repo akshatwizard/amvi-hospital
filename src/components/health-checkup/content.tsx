@@ -153,7 +153,11 @@ export default function HealthCheckupContent() {
                                 A DEXA scan is a low-dose X-ray test that measures bone density — how strong and
                                 thick your bones are. Bones naturally thin with age; when they thin more than
                                 normal, it's called osteopenia, which can progress to the more serious, brittle-bone
-                                condition osteoporosis if left unaddressed.
+                                condition osteoporosis if left unaddressed. Osteoporosis is most common in women
+                                over 65, and it makes fractures of the hip, spine and wrist more likely.
+                            </p>
+                            <p className='text-xs text-warm-slate leading-relaxed mt-3 max-w-2xl'>
+                                Also called: bone mineral density (BMD) test, DXA scan, dual-energy X-ray absorptiometry.
                             </p>
                         </Reveal>
 

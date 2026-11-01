@@ -6,6 +6,7 @@ import Reveal from '@/shared/reveal'
 import Counter from '@/shared/counter'
 import ConditionSidebar from '@/shared/condition-sidebar'
 import FaqAccordion from '@/shared/faq-accordion'
+import { extraFaqs } from '@/constants/extra-content'
 import { stats } from '@/constants/stats'
 import { maternityConditionNav } from '@/constants/maternity-nav'
 import {
@@ -157,7 +158,7 @@ export default function CesareanDeliveryContent() {
 
                     <div>
                         <RevealText as="h2" text="FAQs related to cesarean delivery" className='font-serif text-2xl md:text-3xl text-plum-ink mb-4' />
-                        <FaqAccordion items={cesareanFaqs} />
+                        <FaqAccordion items={[...cesareanFaqs, ...extraFaqs("/maternity/delivery/cesarean")]} />
                     </div>
                 </div>
             </Wrapper>

@@ -9,6 +9,7 @@ import Counter from '@/shared/counter'
 import ConditionSidebar from '@/shared/condition-sidebar'
 import IconItemGrid from '@/shared/icon-item-grid'
 import FaqAccordion from '@/shared/faq-accordion'
+import ExtraSections from '@/shared/extra-sections'
 import { extraFaqs } from '@/constants/extra-content'
 import { stats } from '@/constants/stats'
 import { infertilityConditionNav } from '@/constants/gynaecology-nav'
@@ -124,6 +125,8 @@ export default function AzoospermiaContent() {
                             <p className='text-sm text-warm-slate leading-relaxed'>{azooSuccessNote}</p>
                         </div>
                     </Reveal>
+
+                    <ExtraSections path="/infertility/male/azoospermia" />
 
                     <div>
                         <RevealText as="h2" text="FAQs related to azoospermia" className='font-serif text-2xl md:text-3xl text-plum-ink mb-4' />
