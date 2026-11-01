@@ -265,7 +265,7 @@ export const blogs: Blog[] = [
             {
                 heading: "A specialty, not an afterthought",
                 paragraphs: [
-                    "Cosmetic gynaecology often gets treated as a niche add-on to general gynaecology. At AMVI Hospitals, it's the opposite — a full specialty led by Dr. Shaivalini Kamarapu, one of the few gynaecologists in Telangana specifically certified in cosmetic gynaecology, with training under specialists in the USA, France, Poland and Morocco.",
+                    "Cosmetic gynaecology often gets treated as a niche add-on to general gynaecology. At AMVI Hospitals, it's the opposite — a full specialty led by Dr. Shaivalini Kamarapu, who is certified in cosmetic gynaecology, with training under specialists in the USA, France, Poland and Morocco.",
                 ],
             },
             {
@@ -277,7 +277,7 @@ export const blogs: Blog[] = [
             {
                 heading: "Why the surgeon's specific training matters",
                 paragraphs: [
-                    "General gynaecological training doesn't automatically include cosmetic gynaecology technique — it's a distinct skill set, closer to reconstructive surgery than routine gynaecology. Dr. Shaivalini is one of the few surgeons who exclusively performs both surgical and non-surgical vaginal laser procedures, which is part of why patients travel to AMVI specifically for this specialty rather than treating it as a side offering of a general practice.",
+                    "General gynaecological training doesn't automatically include cosmetic gynaecology technique — it's a distinct skill set, closer to reconstructive surgery than routine gynaecology. Dr. Shaivalini performs both surgical and non-surgical vaginal laser procedures, so it is run as a dedicated specialty rather than a side offering of general gynaecology.",
                 ],
             },
             {

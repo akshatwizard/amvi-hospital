@@ -4,7 +4,7 @@ import { NamedGroup, ComparisonTable, DiagnosisStep, IconItem, Testimonial, FaqI
 export const iuiIntro: string[] = [
     "Intrauterine Insemination (IUI) is a fertility treatment in which specially prepared, healthy sperm are placed directly into a woman's uterus at the time of ovulation, when the egg is released. The aim of this procedure is to increase the chances of pregnancy by bringing the sperm closer to the egg.",
     "In IUI, the sperm bypasses the cervix and is introduced straight into the uterus, reducing the distance it needs to travel. This helps the sperm reach the fallopian tubes more easily, where fertilization normally takes place, thereby improving the likelihood of successful conception.",
-    "AMVI Hospitals offers affordable IUI treatment in Hyderabad led by Dr. Shaivalini Kamarapu — a fertility specialist with over 20 years of experience. IUI is one of the most commonly recommended first-line fertility treatments, offering a less invasive and more affordable alternative to IVF for couples with mild infertility challenges. Our IUI programme is available at both our Puppalaguda and Attapur branches.",
+    "AMVI Hospitals offers IUI treatment in Hyderabad led by Dr. Shaivalini Kamarapu — a fertility specialist with over 20 years of experience. IUI is one of the most commonly recommended first-line fertility treatments, offering a less invasive and more affordable alternative to IVF for couples with mild infertility challenges. Our IUI programme is available at both our Puppalaguda and Attapur branches.",
 ]
 
 export const iuiVsIvfTable: ComparisonTable = {

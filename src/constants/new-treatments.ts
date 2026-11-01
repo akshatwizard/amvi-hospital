@@ -158,7 +158,7 @@ export const roboticSurgery: TreatmentContent = {
         { name: "Laparoscopic hysterectomy", href: "/laparoscopy/hysterectomy" },
         { name: "Laparoscopic myomectomy", href: "/laparoscopy/myomectomy" },
         { name: "Pelvic reconstruction", href: "/gynaecology/uro/pelvic-reconstruction" },
-        { name: "Certificates & awards", href: "/certificates" },
+        { name: "Certificates & training", href: "/certificates" },
     ],
 }
 

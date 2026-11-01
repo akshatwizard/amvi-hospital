@@ -12,6 +12,12 @@ export interface Doctor {
     image?: string
     bio: string
     speciality?: DoctorSpeciality
+    /**
+     * Medical council registration, e.g. "TSMC Reg. No. 12345" or "NMR ID ...".
+     * Required by the NMC Guidelines on Ethical Advertising (6 Oct 2026) wherever
+     * a doctor is named. Shown on the website automatically once filled in.
+     */
+    registration?: string
 }
 
 

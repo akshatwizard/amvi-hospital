@@ -166,7 +166,7 @@ export const restoredArticles: Blog[] = [
             {
                 heading: "Getting pregnant with PCOS is possible",
                 paragraphs: [
-                    "PCOS is the most common cause of ovulation-related infertility — and also one of the most treatable. Many women with PCOS go on to have healthy pregnancies. At AMVI Hospitals, Hyderabad, we have helped hundreds of couples with PCOS become parents. Here is what you need to know.",
+                    "PCOS is the most common cause of ovulation-related infertility — and also one of the most treatable. Many women with PCOS go on to have healthy pregnancies. Here is what you need to know.",
                 ],
             },
             {

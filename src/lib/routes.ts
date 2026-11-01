@@ -76,7 +76,6 @@ export const staticRoutes: string[] = [
     "/patient-guide",
     "/reviews",
     "/video-gallery",
-    "/video-testimonials",
     "/image-gallery",
     "/pediatrics",
     "/privacy-policy",

@@ -65,7 +65,7 @@ export const normalDeliveryRisks: string[] = [
 export const normalDeliveryFaqs: FaqItem[] = [
     { question: "Who can perform a normal delivery?", answer: "An experienced, skilled gynaecologist or obstetrician." },
     { question: "How long does normal delivery take?", answer: "Roughly eight hours on average, though this varies significantly from woman to woman — some take less time, others more." },
-    { question: "What is the success rate of normal delivery?", answer: "Generally cited around 80–90%, though individual outcomes depend on the mother and baby's specific circumstances." },
+    { question: "What is the success rate of normal delivery?", answer: "Most women with a healthy, low-risk pregnancy can have a normal delivery, though individual outcomes depend on the mother and baby's specific circumstances." },
     { question: "Is normal delivery painful?", answer: "Yes — it involves real pain, pressure, and physical stress, though pain relief options can help manage it." },
     { question: "What happens if normal delivery isn't possible?", answer: "Your doctor will move to a C-section if a safe vaginal delivery isn't achievable." },
 ]

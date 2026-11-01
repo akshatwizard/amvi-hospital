@@ -1,9 +1,9 @@
 import { AboutPillar } from "@/types/about"
 
 export const credentials = [
-    { value: 1000, suffix: "+", label: "Surgeries performed" },
-    { value: 100, suffix: "+", label: "Robotic procedures" },
-    { value: 5000, suffix: "+", label: "Deliveries" },
+    { value: 20, suffix: "+", label: "Years of experience" },
+    { value: 2, suffix: "", label: "AMVI branches" },
+    { value: 3, suffix: "", label: "Professional memberships" },
 ]
 
 export const expertise_areas = [

@@ -2,7 +2,7 @@ import { Microscope, Syringe, HeartPulse, HeartHandshake, Activity, ShieldAlert,
 import { IconItem, NamedGroup, ComparisonTable, DiagnosisStep, FaqItem } from "@/types/condition-page"
 
 export const icsiIntro: string =
-    "ICSI (Intracytoplasmic Sperm Injection) is an advanced fertility treatment offered at AMVI Hospitals, Hyderabad, specifically designed for couples facing severe male infertility. In ICSI, a single healthy sperm is directly injected into a mature egg under high-powered microscopy — bypassing all natural fertilization barriers. This procedure has helped over 1,000 couples at AMVI Hospitals achieve successful pregnancies, including many where conventional IVF had not been possible due to male factor issues."
+    "ICSI (Intracytoplasmic Sperm Injection) is an advanced fertility treatment offered at AMVI Hospitals, Hyderabad, specifically designed for couples facing severe male infertility. In ICSI, a single healthy sperm is directly injected into a mature egg under high-powered microscopy — bypassing all natural fertilization barriers. It is often recommended where conventional IVF is unlikely to work because of a male factor."
 
 export const icsiConditionsIntro: string =
     "ICSI is the primary treatment recommended when male infertility is the main barrier to conception. Conditions we treat with ICSI include:"

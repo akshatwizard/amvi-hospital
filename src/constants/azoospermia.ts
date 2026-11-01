@@ -48,7 +48,7 @@ export const azooTreatments: IconItem[] = [
 ]
 
 export const azooSuccessNote: string =
-    "Published research on ICSI using surgically retrieved testicular sperm reports pregnancy success rates in the range of roughly 55–60% per treatment cycle when healthy eggs are available — comparable to results seen with ejaculated sperm in many cases. Actual outcomes vary based on the woman's age, egg quality, embryo development, and the couple's overall fertility health, and any centre-specific results should be discussed directly with your treating team."
+    "When sperm can be retrieved from the testicle and healthy eggs are available, fertilisation with ICSI often works about as well as with ejaculated sperm. Actual outcomes vary based on the woman's age, egg quality, embryo development, and the couple's overall fertility health, and any centre-specific results should be discussed directly with your treating team."
 
 export const azooFaqs: FaqItem[] = [
     { question: "Can azoospermia be confirmed without visiting a hospital?", answer: "No — it can only be diagnosed through laboratory testing of semen samples. Home testing methods can't accurately detect a complete absence of sperm." },

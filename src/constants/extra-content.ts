@@ -114,10 +114,10 @@ export const extraContent: Record<string, { sections?: ExtraSection[]; faqs?: Fa
             {
                 "heading": "Your specialist: Dr. Shaivalini Kamarapu",
                 "bullets": [
-                    "Dr. Shaivalini Kamarapu is a highly experienced endometriosis and infertility specialist at AMVI Hospital, Hyderabad, with over 20 years of expertise in women's reproductive health and advanced gynaecological care.",
+                    "Dr. Shaivalini Kamarapu is an experienced endometriosis and infertility specialist at AMVI Hospital, Hyderabad, with over 20 years of expertise in women's reproductive health and advanced gynaecological care.",
                     "She specialises in the diagnosis and treatment of endometriosis, providing personalised, evidence-based care for women with chronic pelvic pain, painful menstruation, painful intercourse, and endometriosis-related infertility.",
                     "Her clinical expertise includes early detection of endometriosis, detailed pelvic ultrasound assessment, accurate staging of the disease, and comprehensive fertility evaluation to determine the impact on reproductive potential.",
-                    "Dr. Kamarapu is highly skilled in laparoscopic surgery for endometriosis, including excision of endometriotic lesions, removal of ovarian chocolate cysts, and release of pelvic adhesions to restore normal pelvic anatomy.",
+                    "Dr. Kamarapu performs laparoscopic surgery for endometriosis, including excision of endometriotic lesions, removal of ovarian chocolate cysts, and release of pelvic adhesions to restore normal pelvic anatomy.",
                     "She has extensive experience managing complex and recurrent endometriosis cases, including deep infiltrating endometriosis, infertility associated with endometriosis, and patients with previous surgical or IVF failures.",
                     "Known for her ethical, patient-centred approach, she offers transparent counselling, realistic expectations, and customised treatment plans that may include medical therapy, laparoscopic surgery, or assisted reproductive techniques such as IVF.",
                     "In addition to her role at AMVI Hospital, Dr. Shaivalini Kamarapu is also a Consultant at Rainbow Hospitals, Apollo Hospitals, and Ankura Hospitals, making her a trusted specialist for endometriosis treatment in Hyderabad."
@@ -155,7 +155,7 @@ export const extraContent: Record<string, { sections?: ExtraSection[]; faqs?: Fa
             },
             {
                 "question": "Why choose AMVI Hospital for endometriosis treatment in Hyderabad?",
-                "answer": "AMVI Hospital is considered one of the best hospitals in Hyderabad for endometriosis care due to its experienced specialists, advanced laparoscopy, fertility-focused treatment strategies, and comprehensive services at Attapur and Puppalaguda."
+                "answer": "AMVI Hospitals offers endometriosis care at its Attapur and Puppalaguda branches, including laparoscopic surgery, fertility-focused treatment planning and long-term follow-up under one roof."
             },
             {
                 "question": "Is laparoscopy the only treatment for endometriosis?",
@@ -277,10 +277,10 @@ export const extraContent: Record<string, { sections?: ExtraSection[]; faqs?: Fa
             {
                 "heading": "Your specialist: Dr. Shaivalini Kamarapu",
                 "bullets": [
-                    "Dr. Shaivalini Kamarapu is a highly experienced uterine fibroids and infertility specialist at AMVI Hospital, Hyderabad, with over 20 years of expertise in women's reproductive health and advanced gynaecological care.",
+                    "Dr. Shaivalini Kamarapu is an experienced uterine fibroids and infertility specialist at AMVI Hospital, Hyderabad, with over 20 years of expertise in women's reproductive health and advanced gynaecological care.",
                     "She specialises in the diagnosis and comprehensive management of uterine fibroids, offering personalised, evidence-based treatment for women experiencing heavy menstrual bleeding, pelvic pain, pressure symptoms, recurrent pregnancy loss, and fibroid-related infertility.",
                     "Her clinical expertise includes early detection of fibroids, advanced pelvic ultrasound evaluation, precise mapping of fibroid size and location, and detailed fertility assessment to understand the impact of fibroids on reproductive outcomes.",
-                    "Dr. Kamarapu is highly skilled in minimally invasive fibroid surgeries, including laparoscopic and hysteroscopic myomectomy, focusing on uterus- and fertility-preserving techniques whenever possible.",
+                    "Dr. Kamarapu performs minimally invasive fibroid surgeries, including laparoscopic and hysteroscopic myomectomy, focusing on uterus- and fertility-preserving techniques whenever possible.",
                     "She has extensive experience managing complex and recurrent fibroid cases, including large fibroids, multiple fibroids, fibroids affecting fertility or pregnancy outcomes, and patients with previous surgical or IVF failures.",
                     "Known for her ethical and patient-centred approach, she provides transparent counselling, realistic expectations, and customised treatment plans that may include medical therapy, minimally invasive surgery, or assisted reproductive techniques such as IVF when indicated.",
                     "In addition to her role at AMVI Hospital, Dr. Shaivalini Kamarapu also serves as a Consultant at Rainbow Hospitals, Apollo Hospitals, and Ankura Hospitals, making her a trusted and sought-after specialist for uterine fibroid treatment in Hyderabad."
@@ -391,7 +391,7 @@ export const extraContent: Record<string, { sections?: ExtraSection[]; faqs?: Fa
             {
                 "heading": "Your specialist: Dr. Shaivalini Kamarapu",
                 "bullets": [
-                    "Dr. Shaivalini Kamarapu is a highly experienced infertility specialist at AMVI Hospital, Hyderabad, with over 20 years of expertise in male and female reproductive health.",
+                    "Dr. Shaivalini Kamarapu is an experienced infertility specialist at AMVI Hospital, Hyderabad, with over 20 years of expertise in male and female reproductive health.",
                     "She specialises in the diagnosis and treatment of varicocele-related male infertility, offering personalised, evidence-based care for men with low sperm count, poor sperm motility, and abnormal semen parameters.",
                     "Her clinical expertise includes comprehensive male infertility evaluation, hormonal profiling, advanced semen analysis, and interpretation of scrotal Doppler ultrasound for accurate varicocele diagnosis and grading.",
                     "Dr. Kamarapu has extensive experience managing complex fertility cases, including varicocele associated with azoospermia, repeated IVF failures, and unexplained male infertility.",
@@ -543,7 +543,7 @@ export const extraContent: Record<string, { sections?: ExtraSection[]; faqs?: Fa
             {
                 "heading": "Your specialist: Dr. Shaivalini Kamarapu",
                 "bullets": [
-                    "Dr Shaivalini Kamarapu is a highly experienced IVF and infertility specialist with over 20 years of expertise in women's reproductive health.",
+                    "Dr Shaivalini Kamarapu is an experienced IVF and infertility specialist with over 20 years of expertise in women's reproductive health.",
                     "She specialises in the diagnosis and treatment of female and male infertility, offering personalised IVF and assisted reproductive solutions.",
                     "Her clinical expertise includes IVF, IUI, ovulation induction, fertility preservation, PCOS-related infertility, and unexplained infertility.",
                     "She has extensive experience managing advanced fertility cases, including low ovarian reserve, recurrent IVF failure, and age-related infertility.",
@@ -602,16 +602,16 @@ export const extraContent: Record<string, { sections?: ExtraSection[]; faqs?: Fa
             {
                 "heading": "20+ years of clinical experience in Hyderabad",
                 "paragraphs": [
-                    "Dr. Shaivalini Kamarapu has been practising in Hyderabad for over two decades, building one of the city's most trusted fertility and maternity practices. She founded AMVI Hospitals with a vision to provide world-class reproductive healthcare accessible to families across Hyderabad — from Puppalaguda and Gachibowli in the west to Attapur and Rajendranagar in the south.",
-                    "Over the course of her career, Dr. Shaivalini has personally supervised over 1,000 successful IVF cycles, handled more than 5,000 deliveries, and treated thousands of women with PCOS, endometriosis and other complex gynaecological conditions. Her patient-first approach, combined with evidence-based medicine and the latest reproductive technologies, is at the heart of care at AMVI Hospitals."
+                    "Dr. Shaivalini Kamarapu has been practising in Hyderabad for over two decades. She founded AMVI Hospitals to make reproductive healthcare accessible to families across Hyderabad, from Puppalaguda and Gachibowli in the west to Attapur and Rajendranagar in the south.",
+                    "Her clinical work covers IVF and fertility treatment, pregnancy care and delivery, and the management of PCOS, endometriosis and other gynaecological conditions, with a patient-first, evidence-based approach."
                 ]
             },
             {
                 "heading": "Robotic and advanced laparoscopic surgery",
                 "paragraphs": [
-                    "Recognized as one of the leading Robotic Gynecological Surgeons in Hyderabad, she has successfully performed more than 100 robotic gynecological procedures using the advanced SSi Mantra Surgical Robotic System at Jade Hospital. Her expertise includes the treatment of complex gynecological conditions such as severe endometriosis, large and multiple fibroids, ovarian cysts, and hysterectomies for benign gynecological disorders.",
-                    "Throughout her distinguished career, Dr. Shaivalini has completed over 1,000 complex gynecological, cosmetic, laparoscopic, and robotic surgeries with exceptional clinical outcomes. Her advanced surgical skills enable greater precision, enhanced safety, minimal scarring, reduced hospital stays, and faster recovery for patients.",
-                    "She is associated with some of Hyderabad's most prestigious healthcare institutions, including Apollo Hospitals, Ankura Hospitals, and Rainbow Hospitals, where she provides comprehensive, patient-centered care using the latest surgical and fertility treatment technologies. Her commitment to excellence, compassionate approach, and consistent results have earned her recognition as one of Hyderabad's most trusted consultants in gynecology and reproductive health."
+                    "She is trained in robotic gynaecological surgery using the SSi Mantra Surgical Robotic System. Her expertise includes the treatment of complex gynecological conditions such as severe endometriosis, large and multiple fibroids, ovarian cysts, and hysterectomies for benign gynecological disorders.",
+                    "Minimally invasive and robotic techniques can offer greater precision, smaller scars, shorter hospital stays and faster recovery compared with open surgery, though the right approach depends on each patient's condition.",
+                    "She is also associated with Apollo Hospitals, Ankura Hospitals and Rainbow Hospitals."
                 ]
             }
         ]
@@ -620,7 +620,7 @@ export const extraContent: Record<string, { sections?: ExtraSection[]; faqs?: Fa
         "faqs": [
             {
                 "question": "Is there an IVF centre near Narsingi at AMVI Hospitals?",
-                "answer": "Yes. AMVI Hospitals' Puppalaguda clinic is located on the Narsingi-Puppalaguda Main Road — making it one of the closest IVF and fertility centres for patients from Narsingi, Tellapur, Gopanpally, and Nanakramguda. We offer a complete range of IVF, IUI, ICSI, and fertility services. Call +91-9100009669 to book a consultation."
+                "answer": "Yes. AMVI Hospitals' Puppalaguda clinic is located on the Narsingi-Puppalaguda Main Road, within easy reach for patients from Narsingi, Tellapur, Gopanpally, and Nanakramguda. We offer a complete range of IVF, IUI, ICSI, and fertility services. Call +91-9100009669 to book a consultation."
             },
             {
                 "question": "What fertility treatments are available near Narsingi at AMVI?",
@@ -652,7 +652,7 @@ export const extraContent: Record<string, { sections?: ExtraSection[]; faqs?: Fa
         "faqs": [
             {
                 "question": "Is there an IVF clinic near Rajendranagar at AMVI Hospitals?",
-                "answer": "Yes. AMVI Hospitals' Attapur clinic is located on Rajendra Nagar Road — making it the closest and most convenient IVF and fertility clinic for patients from Rajendranagar, Bandlaguda, Mir Alam, and Kishanbagh. We offer a complete range of IVF, IUI, ICSI, fertility, and women's health services. Call +91-80088 42200 to book your consultation."
+                "answer": "Yes. AMVI Hospitals' Attapur clinic is located on Rajendra Nagar Road, within easy reach for patients from Rajendranagar, Bandlaguda, Mir Alam, and Kishanbagh. We offer a complete range of IVF, IUI, ICSI, fertility, and women's health services. Call +91-80088 42200 to book your consultation."
             },
             {
                 "question": "What fertility treatments are available near Rajendranagar at AMVI Hospitals?",

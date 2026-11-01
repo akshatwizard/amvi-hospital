@@ -66,7 +66,7 @@ export const hrpDiagnosisTests: string[] = [
 ]
 
 export const hrpTreatmentIntro: string =
-    "Depending on the risk factors you are diagnosed with, high-risk pregnancy treatment will be prescribed. AMVI Hospital is equipped with state-of-the-art infrastructure and a highly skilled, experienced team of professionals to provide the best possible care for every type of high-risk pregnancy situation. Common methods of treatment include:"
+    "Depending on the risk factors you are diagnosed with, high-risk pregnancy treatment will be prescribed. AMVI Hospitals has the facilities and an experienced team to monitor and manage high-risk pregnancies. Common methods of treatment include:"
 
 export const hrpTreatments: DiagnosisStep[] = [
     { title: "Gestational Diabetes", description: "This condition can increase the risk of complications in pregnancy. However, you can have a healthy pregnancy and birth by following a diet and treatment plan prescribed by a doctor." },

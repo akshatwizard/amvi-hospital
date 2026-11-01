@@ -43,20 +43,12 @@ export const videoGroups: { heading: string; videos: Video[] }[] = [
     {
         heading: "Life at AMVI",
         videos: [
-            { id: "p1o5K7CowoU", title: "Dr. Shaivalini honoured with the APJ Kalam Excellency Award 2024" },
             { id: "vyH6DroHDJQ", title: "Doctors' Day 2026 at AMVI Hospitals" },
             { id: "46Woo8nQfG8", title: "Celebrating our staff's baby shower (Seemantham)" },
         ],
     },
 ]
 
-// Patient stories (shown on the Video Testimonials page)
-export const testimonialVideos: Video[] = [
-    { id: "lJBBniNgvXg", title: "IVF success after 4 years of marriage" },
-    { id: "cwr4jQ1Pedg", title: "A patient's inspiring story" },
-    { id: "eqZY6x_PaPA", title: "A beautiful normal delivery birth story", language: "Telugu" },
-    { id: "WUDEfbCZVSQ", title: "The biggest gift: an emotional baby handover", language: "Telugu" },
-]
 
 export type GalleryPhoto = { src: string; alt: string; caption: string }
 

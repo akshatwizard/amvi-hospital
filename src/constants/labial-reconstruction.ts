@@ -50,11 +50,10 @@ export const labiaplastySideEffects: string[] = [
 ]
 
 export const labiaplastyResults: string =
-    "Labiaplasty typically results in shorter labia that no longer extend past the hair-bearing labia majora, and most patients who experienced discomfort from tugging or twisting find real relief afterward. Published research on the procedure generally reports high patient satisfaction — often cited above 90% — though individual results and satisfaction naturally vary."
+    "Labiaplasty typically results in shorter labia that no longer extend past the hair-bearing labia majora, and most patients who experienced discomfort from tugging or twisting find real relief afterward. Published research on the procedure generally reports high patient satisfaction — though individual results and satisfaction naturally vary."
 
 export const labiaplastyQuickFacts = [
     { label: "Back to work", value: "3–5 days" },
     { label: "Avoid intercourse", value: "6 weeks" },
-    { label: "Reported satisfaction", value: "90%+" },
     { label: "Technique", value: "Laser-assisted" },
 ]

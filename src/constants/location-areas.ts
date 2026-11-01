@@ -242,7 +242,7 @@ export const locationAreas: LocationArea[] = [
         slug: "manikonda",
         name: "Manikonda",
         nearestBranch: "Puppalaguda",
-        intro: "AMVI Hospitals' Puppalaguda branch sits right at the edge of Manikonda, making it one of the closest full-service women's hospitals for local families. From routine gynaecology to advanced IVF, Dr. Shaivalini Kamarapu treats patients from Manikonda across every specialty AMVI offers.",
+        intro: "AMVI Hospitals' Puppalaguda branch sits right at the edge of Manikonda, a short trip for local families. From routine gynaecology to advanced IVF, Dr. Shaivalini Kamarapu treats patients from Manikonda across every specialty AMVI offers.",
         nearbyLocalities: ["Narsingi", "Puppalaguda", "Gachibowli"],
         highlightServices: ["Gynaecology", "Advanced IVF Treatment", "Laparoscopic Surgery", "Cosmetic Gynaecology"],
         testimonial: {

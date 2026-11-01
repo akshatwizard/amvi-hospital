@@ -81,7 +81,7 @@ export const cesareanRisks: string[] = [
 export const cesareanFaqs: FaqItem[] = [
     { question: "Is cesarean delivery a major or minor surgery?", answer: "It's considered major surgery, since it involves general or regional anaesthesia and an incision through both the abdominal wall and the uterus." },
     { question: "How long does a cesarean delivery take?", answer: "Roughly 45 minutes to an hour, though it can take longer depending on the patient's specific condition." },
-    { question: "What is the success rate of cesarean delivery?", answer: "Generally cited around 80–90%, similar to normal delivery, though outcomes depend on individual circumstances." },
+    { question: "What is the success rate of cesarean delivery?", answer: "Cesarean delivery is a common and generally safe operation, though outcomes depend on individual circumstances." },
     { question: "Is cesarean delivery painful?", answer: "Every surgery involves some discomfort, but you won't feel pain during the procedure itself thanks to spinal or epidural anaesthesia." },
     { question: "Are there any long-term effects of cesarean delivery?", answer: "Some studies note benefits like reduced urinary discomfort and a lower risk of pelvic organ prolapse compared to vaginal delivery, alongside the risks discussed above." },
     { question: "Can a past cesarean delivery be detected later?", answer: "Yes — it can usually be identified through a visual exam of the abdominal area and, if needed, imaging tests." },

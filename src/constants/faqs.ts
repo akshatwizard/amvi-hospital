@@ -53,6 +53,6 @@ export const faqs = [
     },
     {
         question: "How do I book an appointment?",
-        answer: "Call the Puppalaguda branch or the Attapur branch directly, Monday to Saturday between 10am and 6pm. First-time visitors can book a free 15-minute initial assessment.",
+        answer: "Call the Puppalaguda branch or the Attapur branch directly, Monday to Saturday between 10am and 6pm.",
     },
 ]

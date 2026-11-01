@@ -4,7 +4,7 @@ import { IconItem, ProcessStep, Testimonial, FaqItem } from "@/types/condition-p
 export const ivfIntro: string[] = [
     "In Vitro Fertilization (IVF) is an advanced assisted reproductive treatment that helps couples conceive when natural pregnancy is not possible. In this procedure, a woman's eggs are collected and fertilized with sperm in a specialized laboratory. The resulting embryos are then transferred into the uterus to achieve pregnancy.",
     "IVF stands for fertilization that occurs outside the body, which is why it is commonly known as the test tube baby procedure. This treatment allows doctors to closely monitor embryo development and place healthy embryos directly into the uterus, improving the chances of a successful pregnancy.",
-    "AMVI Hospitals, Hyderabad, offers advanced IVF treatment led by Dr. Shaivalini Kamarapu — a fertility specialist with over 20 years of experience and 1,000+ successful IVF cycles. Our two branches in Puppalaguda and Attapur provide world-class reproductive care combining the latest technology with personalized, compassionate support for every couple on their fertility journey.",
+    "AMVI Hospitals, Hyderabad, offers advanced IVF treatment led by Dr. Shaivalini Kamarapu — a fertility specialist with over 20 years of experience. Our two branches in Puppalaguda and Attapur combine modern laboratory facilities with personalised, compassionate support for every couple on their fertility journey.",
 ]
 
 export const ivfAdvantages: IconItem[] = [
@@ -95,8 +95,8 @@ export const ivfProcess: ProcessStep[] = [
 ]
 
 export const ivfSuccessRates: string[] = [
-    "At AMVI Hospitals, Dr. Shaivalini Kamarapu has completed over 1,000 successful IVF cycles with pregnancy rates among the highest in Hyderabad. Success rates vary based on age, embryo quality and individual case factors — our team provides a personalised assessment at your first consultation.",
-    "For women under 35, IVF success rates at AMVI Hospitals average 45–55% per cycle. For women aged 35–40, rates range from 30–40% per cycle. We recommend a complete fertility evaluation before beginning treatment to determine your personalised success outlook.",
+    "The chance of pregnancy with IVF depends on several factors: the woman's age, ovarian reserve (AMH and antral follicle count), egg and sperm quality, embryo development, the health of the uterus, and any underlying conditions such as endometriosis or fibroids.",
+    "Age is the single biggest factor, because egg quality declines with age, especially after 35. Rather than quoting a general figure, your doctor will explain your realistic chances after a complete fertility evaluation of both partners.",
 ]
 
 export const ivfCost: string[] = [

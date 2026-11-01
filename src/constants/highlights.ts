@@ -1,11 +1,11 @@
-import { UserRound, Stethoscope, Users, Armchair, Video, Flower2, Layers, Sparkles, HeartPulse } from "lucide-react"
+import { UserRound, Building2, Clock, Armchair, Video, Flower2, Layers, Sparkles, HeartPulse } from "lucide-react"
 import { Highlight } from "@/types/highlight"
 
 export const highlights: Highlight[] = [
     { kind: "stat", icon: UserRound, value: 20, suffix: "+", label: "Years of Experience" },
-    { kind: "stat", icon: Stethoscope, value: 20000, suffix: "+", label: "Successful Surgeries" },
-    { kind: "stat", icon: Users, value: 30000, suffix: "+", label: "Happy Families" },
-    { kind: "stat", icon: Layers, value: 8, suffix: "+", label: "Specialties offered" },
+    { kind: "stat", icon: Building2, value: 2, suffix: "", label: "Branches in Hyderabad" },
+    { kind: "stat", icon: Clock, value: 24, suffix: "/7", label: "Care at both branches" },
+    { kind: "stat", icon: Layers, value: 10, suffix: "", label: "Specialities under one roof" },
     {
         kind: "reason",
         icon: HeartPulse,

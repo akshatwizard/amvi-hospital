@@ -75,7 +75,7 @@ export const pcosTreatments: TreatmentOption[] = [
     {
         title: "Oral Medications for Ovulation Induction",
         description: "Oral fertility medicines are commonly used when lifestyle changes alone do not restore ovulation.",
-        stats: ["Induces ovulation in approximately 70–80% of women with PCOS", "50–60% pregnancy success rate with regular monitoring", "Safe, effective, and widely used as first-line fertility treatment"],
+        stats: ["Induces ovulation in approximately 70–80% of women with PCOS", "Safe, effective, and widely used as first-line fertility treatment"],
     },
     {
         title: "Injectable Hormonal Treatment for Egg Growth",
@@ -85,7 +85,7 @@ export const pcosTreatments: TreatmentOption[] = [
     {
         title: "IUI (Intrauterine Insemination)",
         description: "IUI involves placing the partner's prepared semen directly into the uterus at the time of ovulation, often combined with ovulation induction for better results.",
-        stats: ["Improves chances of conception in selected PCOS cases", "Average success rate: 12–16% per cycle", "Usually up to 3–4 cycles are recommended"],
+        stats: ["Improves chances of conception in selected PCOS cases", "Usually up to 3–4 cycles are recommended"],
     },
     {
         title: "IVF / ICSI for PCOS",

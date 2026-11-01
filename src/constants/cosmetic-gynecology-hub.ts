@@ -3,8 +3,8 @@ import { Condition } from "@/types/condition"
 import { IconItem, FaqItem } from "@/types/condition-page"
 
 export const cosmeticGynecologyIntro: string[] = [
-    "Cosmetic gynaecology covers reconstructive and aesthetic procedures for intimate wellness — addressing changes from childbirth, ageing, or simply how a woman feels in her own body. At AMVI Hospitals, every consultation is private, judgement-free, and led by Dr. Shaivalini Kamarapu, one of the few gynaecologists in Telangana certified specifically in cosmetic gynaecology.",
-    "Dr. Shaivalini trained under specialists in the USA, France, Poland and Morocco, and is one of the few surgeons who exclusively performs both surgical and non-surgical vaginal laser procedures. Whether your goal is comfort, function, or confidence, treatment is planned around your concerns — not a standard package.",
+    "Cosmetic gynaecology covers reconstructive and aesthetic procedures for intimate wellness — addressing changes from childbirth, ageing, or simply how a woman feels in her own body. At AMVI Hospitals, every consultation is private, judgement-free, and led by Dr. Shaivalini Kamarapu, who is certified in cosmetic gynaecology.",
+    "Dr. Shaivalini trained under specialists in the USA, France, Poland and Morocco, and performs both surgical and non-surgical vaginal laser procedures. Whether your goal is comfort, function, or confidence, treatment is planned around your concerns — not a standard package.",
 ]
 
 export const cosmeticGynecologyProcedures: Condition[] = [

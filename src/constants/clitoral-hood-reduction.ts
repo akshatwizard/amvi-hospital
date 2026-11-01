@@ -22,7 +22,7 @@ export const clitoralHoodRecovery: string =
     "Following a clitoral hood reduction, it is normal for patients to experience some mild swelling, discomfort, or bruising. It is recommended to take 2–3 days off from your daily routine including work and exercise. Resume normal activity as tolerated, however refrain from sexual activity for 1 month. Overall recovery is primarily determined by the accompanying labiaplasty."
 
 export const clitoralHoodResults: string =
-    "In some patients with a heavy clitoral hood, a labiaplasty without a clitoral hood reduction can result in a top-heavy look. A clitoral hood reduction can lend balance to a labiaplasty in such patients. Clitoral hood reduction is generally performed with labiaplasty, which has a high satisfaction rate of over 90 percent."
+    "In some patients with a heavy clitoral hood, a labiaplasty without a clitoral hood reduction can result in a top-heavy look. A clitoral hood reduction can lend balance to a labiaplasty in such patients. Clitoral hood reduction is generally performed together with labiaplasty."
 
 export const clitoralHoodIdealCandidate: string =
     "The ideal candidate for a clitoral hood reduction has difficulty stimulating the clitoris or is unhappy with the appearance of the clitoris."
@@ -54,5 +54,4 @@ export const clitoralHoodQuickFacts: QuickFact[] = [
     { label: "Anesthesia", value: "Local with sedation, or general" },
     { label: "Downtime", value: "2–3 days" },
     { label: "Sexual activity", value: "Avoid for 1 month" },
-    { label: "Satisfaction rate", value: "90%+ (with labiaplasty)" },
 ]

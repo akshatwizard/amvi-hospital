@@ -1,17 +1,22 @@
+// Doctor directory. Factual details only (NMC ethical advertising guidelines, 6 Oct 2026).
 import { LeadDoctor, Doctor } from "@/types/doctor"
 
 export const leadDoctor: LeadDoctor = {
     id: "dr-shaivalini",
     name: "Dr. Shaivalini Kamarapu",
     designation: "Senior Cosmetic Gynaecologist, Fertility Specialist & Robotic Surgeon",
-    tagline: "Hyderabad's Trusted IVF Specialist & Gynaecologist",
+    tagline: "IVF Specialist & Gynaecologist, Hyderabad",
     experience: "20+",
     image: "/images/doctor/dr-shaivalini.png",
-    bio: "Dr. Shaivalini Kamarapu is a renowned Senior Cosmetic Gynaecologist, Fertility Specialist, and Advanced Laparoscopic & Robotic Surgeon in Hyderabad, with over 20 years of experience in women's health, reproductive medicine and minimally invasive surgery. Recognised as one of the leading robotic gynaecological surgeons in Hyderabad, she has performed more than 100 robotic procedures using the SSi Mantra Surgical Robotic System, alongside over 1,000 complex gynaecological, cosmetic, laparoscopic and robotic surgeries. She is associated with some of Hyderabad's most prestigious healthcare institutions, including Apollo Hospitals, Ankura Hospitals and Rainbow Hospitals, and founded AMVI Hospitals to bring accessible, evidence-based reproductive care to families across the city.",
+    // NMC guidelines (6 Oct 2026): add the medical council registration, e.g.
+    // registration: "TSMC Reg. No. 12345",
+    // It then appears on her profile and in the "medically reviewed by" line on every
+    // treatment page. Add the same field to each doctor below.
+    bio: "Dr. Shaivalini Kamarapu is a Senior Cosmetic Gynaecologist, Fertility Specialist, and Advanced Laparoscopic & Robotic Surgeon in Hyderabad, with over 20 years of experience in women's health, reproductive medicine and minimally invasive surgery. She is trained in robotic gynaecological surgery on the SSi Mantra Surgical Robotic System, in addition to laparoscopic, hysteroscopic and cosmetic gynaecological surgery. She is associated with Apollo Hospitals, Ankura Hospitals and Rainbow Hospitals, and founded AMVI Hospitals to bring accessible, evidence-based reproductive care to families across the city.",
     achievements: [
         "20+ years of experience across advanced laparoscopic surgery and infertility treatments, including IVF, ICSI, IUI and TESA.",
         "Skilled in laparoscopic and hysteroscopic procedures — diagnostic and operative hysteroscopy, tubal recanalization, ovarian cystectomy, laparoscopic myomectomy and total laparoscopic hysterectomy.",
-        "One of the few gynaecologists certified in cosmetic gynaecology, trained under specialists from the USA, France, Poland, India and Morocco.",
+        "Certified in cosmetic gynaecology, with training under specialists from the USA, France, Poland, India and Morocco.",
         "Exclusively specialises in vaginal laser surgery, including vaginoplasty, labiaplasty, hymenoplasty and laser vaginal rejuvenation.",
         "Visiting Assistant Professor at RVM Medical College, and previously served at a government hospital in Warangal.",
         "Active in clinical research, with national and international publications and conference faculty appearances.",
@@ -24,9 +29,9 @@ export const leadDoctor: LeadDoctor = {
         "Normal & Painless Delivery", "Laparoscopic Surgery", "Women's Health & Gynaecology",
     ],
     stats: [
-        { label: "Surgeries performed", value: 1000, suffix: "+" },
-        { label: "Robotic procedures", value: 100, suffix: "+" },
-        { label: "Deliveries", value: 5000, suffix: "+" },
+        { label: "Years of experience", value: 20, suffix: "+" },
+        { label: "AMVI branches", value: 2, suffix: "" },
+        { label: "Professional memberships", value: 3, suffix: "" },
     ],
 }
 
@@ -47,7 +52,7 @@ export const doctors: Doctor[] = [
         image: "/images/doctor/dr-ganesh.webp",
         designation: "MBBS, MD (Paediatrics), DCH — Senior Consultant Paediatrician",
         experience: "25+",
-        bio: "A senior consultant paediatrician with more than 25 years of experience. He graduated from Kakatiya Medical College and completed his DCH and MD at Gandhi Medical College, Hyderabad. His expertise covers infant growth and development, nutrition counselling, newborn care, paediatric infections, vaccination and behavioural disorders, and he is highly experienced in caring for preterm and extremely preterm babies and performing therapeutic interventions.",
+        bio: "A senior consultant paediatrician with more than 25 years of experience. He graduated from Kakatiya Medical College and completed his DCH and MD at Gandhi Medical College, Hyderabad. His expertise covers infant growth and development, nutrition counselling, newborn care, paediatric infections, vaccination and behavioural disorders, and he is experienced in caring for preterm and extremely preterm babies and performing therapeutic interventions.",
     },
     {
         id: "dr-sumanth",

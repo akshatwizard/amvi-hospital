@@ -9,7 +9,7 @@ export const navItems: MenuItem[] = [
         sub_menu: [
             { name: "About AMVI Hospital", href: "/about" },
             { name: "About Our Doctors", href: "/about/doctors" },
-            { name: "Certificates & Awards", href: "/certificates" },
+            { name: "Certificates & training", href: "/certificates" },
             { name: "Contact Us", href: "/contact" },
         ],
     },
@@ -200,7 +200,6 @@ export const navItems: MenuItem[] = [
             { name: "Preparing for your visit", href: "/patient-guide" },
             { name: "Reviews", href: "/reviews" },
             { name: "Video gallery", href: "/video-gallery" },
-            { name: "Video testimonials", href: "/video-testimonials" },
             { name: "Image gallery", href: "/image-gallery" },
             { name: "Blogs", href: "/blog" },
         ],
