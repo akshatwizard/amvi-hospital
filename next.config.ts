@@ -12,6 +12,8 @@ import type { NextConfig } from "next";
  * the right. Old paths are written without the trailing slash.
  */
 const legacyRedirects: Record<string, string> = {
+  // Patient-testimonial videos removed for the NMC ethical advertising guidelines (Oct 2026)
+  "/video-testimonials": "/video-gallery",
   // --- Confirmed old URLs still ranking in Google (Ubersuggest, Oct 2026) ---
   "/3d-4d-ultrasound": "/maternity/3d-4d-ultrasound",
   "/triple-marker-test": "/maternity/screening/triple-marker",
