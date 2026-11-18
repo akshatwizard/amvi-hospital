@@ -10,8 +10,8 @@ export default function ProlapseHero() {
                 { label: "Urogynecology" },
                 { label: "Prolapse" },
             ]}
-            image="/images/hero/prolapse-hero.png"
-            imageAlt="Prolapse consultation at AMVI Hospital"
+            image="/images/gallery/operation-theatre-2.webp"
+            imageAlt="Operation theatre at AMVI Hospitals"
         />
     )
 }

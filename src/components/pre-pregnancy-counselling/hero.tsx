@@ -10,8 +10,8 @@ export default function PrePregnancyCounsellingHero() {
                 { label: "Maternity" },
                 { label: "Pre-Pregnancy Counselling" },
             ]}
-            image="/images/hero/pre-pregnancy-counselling-hero.png"
-            imageAlt="Pre-pregnancy counselling consultation at AMVI Hospital"
+            image="/images/gallery/private-patient-room.webp"
+            imageAlt="Private patient room at AMVI Hospitals"
         />
     )
 }

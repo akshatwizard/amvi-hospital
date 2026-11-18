@@ -10,8 +10,8 @@ export default function EndometrialCancerHero() {
                 { label: "Gynecologic Cancers" },
                 { label: "Endometrial Cancer" },
             ]}
-            image="/images/hero/endometrial-cancer-hero.png"
-            imageAlt="Endometrial cancer consultation at AMVI Hospital"
+            image="/images/gallery/operation-theatre-3.webp"
+            imageAlt="Operation theatre at AMVI Hospitals"
         />
     )
 }

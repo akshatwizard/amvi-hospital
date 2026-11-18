@@ -10,8 +10,8 @@ export default function ClitoralHoodReductionHero() {
                 { label: "Cosmetic Gynecology" },
                 { label: "Clitoral Hood Reduction" },
             ]}
-            image="/images/hero/clitoral-hood-reduction-hero.png"
-            imageAlt="Clitoral hood reduction consultation at AMVI Hospital"
+            image="/images/gallery/private-patient-room.webp"
+            imageAlt="Private patient room at AMVI Hospitals"
         />
     )
 }

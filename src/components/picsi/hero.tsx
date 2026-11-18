@@ -10,8 +10,8 @@ export default function PicsiHero() {
                 { label: "Infertility" },
                 { label: "PICSI" },
             ]}
-            image="/images/hero/picsi-hero.png"
-            imageAlt="PICSI sperm selection procedure at AMVI Hospital"
+            image="/images/gallery/ivf-lab-laminar-flow-workstation.webp"
+            imageAlt="IVF laboratory laminar flow workstation at AMVI Hospitals"
         />
     )
 }

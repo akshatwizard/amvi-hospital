@@ -10,8 +10,8 @@ export default function InfertilityAssessmentHero() {
                 { label: "Infertility" },
                 { label: "Infertility Assessment" },
             ]}
-            image="/images/hero/assessment-hero.png"
-            imageAlt="Infertility assessment consultation at AMVI Hospital"
+            image="/images/gallery/laboratory-analysers.webp"
+            imageAlt="Laboratory analysers at AMVI Hospitals"
         />
     )
 }

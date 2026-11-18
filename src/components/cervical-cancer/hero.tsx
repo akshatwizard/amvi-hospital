@@ -10,8 +10,8 @@ export default function CervicalCancerHero() {
                 { label: "Gynecologic Cancers" },
                 { label: "Cervical Cancer" },
             ]}
-            image="/images/hero/cervical-cancer-hero.png"
-            imageAlt="Cervical cancer consultation at AMVI Hospital"
+            image="/images/gallery/operation-theatre-1.webp"
+            imageAlt="Operation theatre at AMVI Hospitals"
         />
     )
 }

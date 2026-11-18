@@ -10,8 +10,8 @@ export default function UterineFibroidsHero() {
                 { label: "Gynaecology", href: "/gynaecology" },
                 { label: "Uterine Fibroids" },
             ]}
-            image="/images/hero/uterine-fibroids-hero.png"
-            imageAlt="Uterine fibroids consultation at AMVI Hospital"
+            image="/images/gallery/laparoscopic-surgery-theatre.webp"
+            imageAlt="Laparoscopic surgery theatre at AMVI Hospitals"
         />
     )
 }

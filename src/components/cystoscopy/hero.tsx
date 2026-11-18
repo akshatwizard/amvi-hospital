@@ -10,8 +10,8 @@ export default function CystoscopyHero() {
                 { label: "Urogynecology" },
                 { label: "Cystoscopy" },
             ]}
-            image="/images/hero/cystoscopy-hero.png"
-            imageAlt="Cystoscopy consultation at AMVI Hospital"
+            image="/images/gallery/operation-theatre-3.webp"
+            imageAlt="Operation theatre at AMVI Hospitals"
         />
     )
 }

@@ -11,8 +11,8 @@ export default function NiptHero() {
                 { label: "Chromosome Test" },
                 { label: "NIPT" },
             ]}
-            image="/images/hero/nipt-hero.png"
-            imageAlt="Non-invasive prenatal testing at AMVI Hospital"
+            image="/images/gallery/laboratory-analysers.webp"
+            imageAlt="Laboratory analysers at AMVI Hospitals"
         />
     );
 }

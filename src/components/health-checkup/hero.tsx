@@ -10,8 +10,8 @@ export default function HealthCheckupHero() {
                 { label: "Gynaecology", href: "/gynaecology" },
                 { label: "Health Checkup" },
             ]}
-            image="/images/hero/health-checkup-hero.png"
-            imageAlt="Preventive health checkup at AMVI Hospital"
+            image="/images/gallery/laboratory-analysers.webp"
+            imageAlt="Laboratory analysers at AMVI Hospitals"
         />
     )
 }

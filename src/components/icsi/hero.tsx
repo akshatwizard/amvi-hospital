@@ -10,8 +10,8 @@ export default function IcsiHero() {
                 { label: "Infertility" },
                 { label: "ICSI" },
             ]}
-            image="/images/hero/icsi-hero.png"
-            imageAlt="ICSI consultation at AMVI Hospital"
+            image="/images/gallery/ivf-lab-laminar-flow-workstation.webp"
+            imageAlt="IVF laboratory laminar flow workstation at AMVI Hospitals"
         />
     )
 }

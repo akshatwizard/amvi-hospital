@@ -10,8 +10,8 @@ export default function UltrasoundHero() {
                 { label: "Maternity" },
                 { label: "3D/4D Ultrasound" },
             ]}
-            image="/images/hero/3d-4d-ultrasound-hero.png"
-            imageAlt="3D/4D ultrasound scan at AMVI Hospital"
+            image="/images/gallery/ultrasound-scan-room.webp"
+            imageAlt="Ultrasound scan room at AMVI Hospitals"
         />
     )
 }

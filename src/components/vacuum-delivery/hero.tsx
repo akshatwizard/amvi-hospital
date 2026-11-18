@@ -10,8 +10,8 @@ export default function VacuumDeliveryHero() {
                 { label: "Maternity" },
                 { label: "Vacuum Delivery" },
             ]}
-            image="/images/hero/vacuum-hero.png"
-            imageAlt="Vacuum delivery care at AMVI Hospital"
+            image="/images/gallery/recovery-ward.webp"
+            imageAlt="Recovery ward at AMVI Hospitals"
         />
     )
 }

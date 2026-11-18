@@ -10,8 +10,8 @@ export const gynaeCancersHub: HubContent = {
         "Found early, many of these cancers can be treated successfully. Cervical cancer, one of the most common cancers in Indian women, can often be prevented with HPV vaccination and regular screening, which picks up cell changes years before cancer develops. Others, like ovarian cancer, cause only vague symptoms at first, so it is important not to ignore symptoms that keep coming back.",
         "At AMVI Hospitals, the focus is on prevention, screening and early diagnosis, with treatment planned around the type and stage of the cancer and your overall health. Each page below explains the symptoms, risk factors, tests and treatment options for one type of cancer.",
     ],
-    image: "/images/hero/cervical-cancer-hero.png",
-    imageAlt: "Gynaecological cancer consultation at AMVI Hospitals, Hyderabad",
+    image: "/images/gallery/operation-theatre-1.webp",
+    imageAlt: "Operation theatre at AMVI Hospitals, Hyderabad",
     conditionsHeading: "Types of cancer we diagnose and treat",
     conditions: [
         {

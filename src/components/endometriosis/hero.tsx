@@ -10,8 +10,8 @@ export default function EndometriosisHero() {
                 { label: "Gynaecology", href: "/gynaecology" },
                 { label: "Endometriosis" },
             ]}
-            image="/images/hero/endometriosis-hero.png"
-            imageAlt="Endometriosis consultation at AMVI Hospital"
+            image="/images/gallery/laparoscopic-surgery-theatre.webp"
+            imageAlt="Laparoscopic surgery theatre at AMVI Hospitals"
         />
     )
 }

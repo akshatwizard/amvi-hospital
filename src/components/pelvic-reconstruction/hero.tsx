@@ -10,8 +10,8 @@ export default function PelvicReconstructionHero() {
                 { label: "Urogynecology" },
                 { label: "Pelvic Reconstruction" },
             ]}
-            image="/images/hero/pelvic-reconstruction-hero.png"
-            imageAlt="Pelvic reconstruction consultation at AMVI Hospital"
+            image="/images/gallery/operation-theatre-1.webp"
+            imageAlt="Operation theatre at AMVI Hospitals"
         />
     )
 }

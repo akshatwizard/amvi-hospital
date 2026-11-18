@@ -10,8 +10,8 @@ export default function UrinaryIncontinenceHero() {
                 { label: "Urogynecology" },
                 { label: "Urinary Incontinence" },
             ]}
-            image="/images/hero/urinary-incontinence-hero.png"
-            imageAlt="Urinary incontinence consultation at AMVI Hospital"
+            image="/images/gallery/private-patient-room.webp"
+            imageAlt="Private patient room at AMVI Hospitals"
         />
     )
 }

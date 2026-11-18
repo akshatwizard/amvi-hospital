@@ -10,8 +10,8 @@ export default function OShotHero() {
                 { label: "Cosmetic Gynecology" },
                 { label: "O-Shot" },
             ]}
-            image="/images/hero/o-shot-hero.png"
-            imageAlt="O-Shot consultation at AMVI Hospital"
+            image="/images/gallery/recovery-ward.webp"
+            imageAlt="Recovery ward at AMVI Hospitals"
         />
     )
 }

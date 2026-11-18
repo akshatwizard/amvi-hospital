@@ -11,8 +11,8 @@ export default function QuadScreenHero() {
                 { label: "Chromosome Test" },
                 { label: "Quad Screen" },
             ]}
-            image="/images/hero/quad-screen-hero.png"
-            imageAlt="Quad screen prenatal genetic screening at AMVI Hospital"
+            image="/images/gallery/laboratory-analysers.webp"
+            imageAlt="Laboratory analysers at AMVI Hospitals"
         />
     )
 }

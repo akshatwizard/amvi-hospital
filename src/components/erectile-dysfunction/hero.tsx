@@ -10,8 +10,8 @@ export default function ErectileDysfunctionHero() {
                 { label: "Infertility" },
                 { label: "Erectile Dysfunction" },
             ]}
-            image="/images/hero/erectile-dysfunction-hero.png"
-            imageAlt="Men's health consultation at AMVI Hospital"
+            image="/images/gallery/private-patient-room.webp"
+            imageAlt="Private patient room at AMVI Hospitals"
         />
     )
 }

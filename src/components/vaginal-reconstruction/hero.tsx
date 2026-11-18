@@ -10,8 +10,8 @@ export default function VaginalReconstructionHero() {
                 { label: "Cosmetic Gynecology" },
                 { label: "Vaginal Reconstruction" },
             ]}
-            image="/images/hero/vaginal-reconstruction-hero.png"
-            imageAlt="Vaginal reconstruction consultation at AMVI Hospital"
+            image="/images/gallery/operation-theatre-1.webp"
+            imageAlt="Operation theatre at AMVI Hospitals"
         />
     )
 }

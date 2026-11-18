@@ -48,8 +48,8 @@ export default function GynaecologyOverview() {
 
                     <Reveal delay={0.15} className='relative w-full aspect-4/3 rounded-card overflow-hidden'>
                         <Image
-                            src="/images/gynaecology/pcod-overview.jpeg"
-                            alt="Laparoscopic myomectomy procedure at AMVI Hospital"
+                            src="/images/gallery/ultrasound-scan-room.webp"
+                            alt="Ultrasound scan room at AMVI Hospitals"
                             fill
                             sizes="(min-width: 768px) 480px, 90vw"
                             className='object-cover'

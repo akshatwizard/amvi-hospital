@@ -167,8 +167,8 @@ export const pgt: TreatmentContent = {
     eyebrow: "Infertility",
     title: "PGT — Preimplantation Genetic Testing of Embryos",
     description: "Testing IVF embryos for chromosomal and genetic problems before transfer, to lower the risk of miscarriage and of passing on a known genetic condition.",
-    heroImage: "/images/hero/genetic-screening-hero.png",
-    heroImageAlt: "Genetic testing consultation at AMVI Hospitals",
+    heroImage: "/images/gallery/laboratory-analysers.webp",
+    heroImageAlt: "Laboratory analysers at AMVI Hospitals",
     breadcrumbs: [{ label: "Home", href: "/" }, { label: "Infertility", href: "/infertility" }, { label: "PGT" }],
     reviewedBy: REVIEWED,
     sections: [

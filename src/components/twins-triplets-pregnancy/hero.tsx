@@ -10,8 +10,8 @@ export default function TwinsTripletsHero() {
                 { label: "Maternity" },
                 { label: "Twins / Triplet Pregnancy" },
             ]}
-            image="/images/hero/twins-triplets-hero.png"
-            imageAlt="Twins or triplets pregnancy care at AMVI Hospital"
+            image="/images/gallery/patient-room-bed.webp"
+            imageAlt="Patient room at AMVI Hospitals"
         />
     )
 }

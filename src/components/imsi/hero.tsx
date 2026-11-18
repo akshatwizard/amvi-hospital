@@ -10,8 +10,8 @@ export default function ImsiHero() {
                 { label: "Infertility" },
                 { label: "IMSI" },
             ]}
-            image="/images/hero/imsi-hero.png"
-            imageAlt="IMSI consultation at AMVI Hospital"
+            image="/images/gallery/andrology-lab-centrifuge-microscope.webp"
+            imageAlt="Andrology laboratory with centrifuge and microscope at AMVI Hospitals"
         />
     )
 }

@@ -10,8 +10,8 @@ export default function AsthenospermiaHero() {
                 { label: "Infertility" },
                 { label: "Asthenospermia" },
             ]}
-            image="/images/hero/asthenospermia-hero.png"
-            imageAlt="Sperm motility consultation at AMVI Hospital"
+            image="/images/gallery/andrology-lab-centrifuge-microscope.webp"
+            imageAlt="Andrology laboratory with centrifuge and microscope at AMVI Hospitals"
         />
     )
 }

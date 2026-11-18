@@ -10,8 +10,8 @@ export default function IvfHero() {
                 { label: "Infertility" },
                 { label: "IVF" },
             ]}
-            image="/images/hero/ivf-hero.png"
-            imageAlt="IVF consultation at AMVI Hospital"
+            image="/images/gallery/ivf-lab-laminar-flow-workstation.webp"
+            imageAlt="IVF laboratory laminar flow workstation at AMVI Hospitals"
         />
     )
 }

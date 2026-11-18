@@ -10,8 +10,8 @@ export default function LabialReconstructionHero() {
                 { label: "Cosmetic Gynecology" },
                 { label: "Labial Reconstruction" },
             ]}
-            image="/images/hero/labial-reconstruction-hero.png"
-            imageAlt="Labial reconstruction consultation at AMVI Hospital"
+            image="/images/gallery/operation-theatre-2.webp"
+            imageAlt="Operation theatre at AMVI Hospitals"
         />
     )
 }

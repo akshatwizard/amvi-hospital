@@ -10,8 +10,8 @@ export default function GeneticScreeningHero() {
                 { label: "Infertility" },
                 { label: "Genetic Screening" },
             ]}
-            image="/images/hero/genetic-screening-hero.png"
-            imageAlt="Genetic screening consultation at AMVI Hospital"
+            image="/images/gallery/laboratory-analysers.webp"
+            imageAlt="Laboratory analysers at AMVI Hospitals"
         />
     )
 }

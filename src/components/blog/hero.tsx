@@ -9,8 +9,8 @@ export default function BlogHero() {
                 { label: "Home", href: "/" },
                 { label: "Blog" },
             ]}
-            image="/images/hero/blog-hero.png"
-            imageAlt="AMVI Hospitals health and wellness blogs"
+            image="/images/gallery/waiting-area.webp"
+            imageAlt="Waiting area at AMVI Hospitals"
         />
     )
 }

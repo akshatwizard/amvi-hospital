@@ -10,8 +10,8 @@ export default function CesareanDeliveryHero() {
                 { label: "Maternity" },
                 { label: "Cesarean Delivery" },
             ]}
-            image="/images/hero/cesarean-hero.png"
-            imageAlt="Cesarean delivery care at AMVI Hospital"
+            image="/images/gallery/operation-theatre-1.webp"
+            imageAlt="Operation theatre at AMVI Hospitals"
         />
     )
 }

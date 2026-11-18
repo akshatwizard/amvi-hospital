@@ -11,8 +11,8 @@ export default function DoubleMarkerHero() {
                 { label: "Chromosome Test" },
                 { label: "Double Marker Test" },
             ]}
-            image="/images/hero/double-marker-hero.png"
-            imageAlt="Double Marker Test at AMVI Hospital"
+            image="/images/gallery/laboratory-analysers.webp"
+            imageAlt="Laboratory analysers at AMVI Hospitals"
         />
     )
 }

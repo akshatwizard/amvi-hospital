@@ -23,31 +23,31 @@ export const laparoscopyProcedures: Condition[] = [
     {
         name: "Laparoscopic Hysterectomy",
         description: "Minimally invasive removal of the uterus for fibroids, heavy bleeding, or other benign gynaecological conditions.",
-        image: "/images/hero/laparoscopic-hysterectomy-hero.png",
+        image: "/images/gallery/laparoscopic-surgery-theatre.webp",
         href: "/laparoscopy/hysterectomy",
     },
     {
         name: "Laparoscopic Myomectomy",
         description: "Removal of uterine fibroids while preserving the uterus — a key option for women who want to protect future fertility.",
-        image: "/images/hero/laparoscopic-myomectomy-hero.png",
+        image: "/images/gallery/operation-theatre-1.webp",
         href: "/laparoscopy/myomectomy",
     },
     {
         name: "Operative Hysteroscopy",
         description: "A camera-guided procedure to diagnose and treat conditions inside the uterine cavity, such as polyps or fibroids.",
-        image: "/images/hero/operative-hysteroscopy-hero.png",
+        image: "/images/gallery/operation-theatre-3.webp",
         href: "/laparoscopy/operative-hysteroscopy",
     },
     {
         name: "Diagnostic Laparoscopy",
         description: "A precise, minimally invasive way to investigate unexplained pelvic pain or infertility when other tests haven't found a cause.",
-        image: "/images/hero/diagnostic-laparoscopy-hero.png",
+        image: "/images/gallery/operation-theatre-2.webp",
         href: "/laparoscopy/diagnostic-laparoscopy",
     },
     {
         name: "Tubal Recanalization",
         description: "Microsurgical reconnection of the fallopian tubes for women who've had tubal ligation and now wish to conceive naturally.",
-        image: "/images/hero/tubal-recanalization-hero.png",
+        image: "/images/gallery/laparoscopic-surgery-theatre.webp",
         href: "/laparoscopy/tubal-recanalization",
     },
 ]

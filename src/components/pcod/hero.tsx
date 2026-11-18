@@ -10,8 +10,8 @@ export default function PcodHero() {
                 { label: "Gynaecology", href: "/gynaecology" },
                 { label: "PCOD" },
             ]}
-            image="/images/hero/pcod-hero.png"
-            imageAlt="PCOD consultation at AMVI Hospital"
+            image="/images/gallery/ultrasound-scan-room.webp"
+            imageAlt="Ultrasound scan room at AMVI Hospitals"
         />
     )
 }

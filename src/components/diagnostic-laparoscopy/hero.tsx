@@ -10,8 +10,8 @@ export default function DiagnosticLaparoscopyHero() {
                 { label: "Laparoscopic Surgery" },
                 { label: "Diagnostic Laparoscopy" },
             ]}
-            image="/images/hero/diagnostic-laparoscopy-hero.png"
-            imageAlt="Diagnostic laparoscopy procedure at AMVI Hospital"
+            image="/images/gallery/operation-theatre-2.webp"
+            imageAlt="Operation theatre at AMVI Hospitals"
         />
     )
 }

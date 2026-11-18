@@ -10,8 +10,8 @@ export default function MenstrualProblemsHero() {
                 { label: "Gynaecology", href: "/gynaecology" },
                 { label: "Menstrual Problems" },
             ]}
-            image="/images/hero/menstrual-problems-hero.png"
-            imageAlt="Menstrual health consultation at AMVI Hospital"
+            image="/images/gallery/private-patient-room.webp"
+            imageAlt="Private patient room at AMVI Hospitals"
         />
     )
 }

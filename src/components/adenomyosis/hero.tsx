@@ -10,8 +10,8 @@ export default function AdenomyosisHero() {
                 { label: "Gynaecology", href: "/gynaecology" },
                 { label: "Adenomyosis" },
             ]}
-            image="/images/hero/adenomyosis-hero.png"
-            imageAlt="Adenomyosis consultation at AMVI Hospital"
+            image="/images/gallery/ultrasound-scan-room.webp"
+            imageAlt="Ultrasound scan room at AMVI Hospitals"
         />
     )
 }

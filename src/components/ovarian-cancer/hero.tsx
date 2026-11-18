@@ -10,8 +10,8 @@ export default function OvarianCancerHero() {
                 { label: "Gynecologic Cancers" },
                 { label: "Ovarian Cancer" },
             ]}
-            image="/images/hero/ovarian-cancer-hero.png"
-            imageAlt="Ovarian cancer consultation at AMVI Hospital"
+            image="/images/gallery/laparoscopic-surgery-theatre.webp"
+            imageAlt="Laparoscopic surgery theatre at AMVI Hospitals"
         />
     )
 }

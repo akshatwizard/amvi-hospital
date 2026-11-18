@@ -14,7 +14,7 @@ export const restoredArticles3: Blog[] = [
         category: "Fertility",
         date: "May 18, 2026",
         readTime: "7 min read",
-        image: "/images/blog/egg-freezing-in-hyderabad.webp",
+        image: "/images/gallery/ivf-lab-laminar-flow-workstation.webp",
         published: true,
         sections: [
             {
@@ -125,7 +125,7 @@ export const restoredArticles3: Blog[] = [
         category: "Fertility",
         date: "May 18, 2026",
         readTime: "7 min read",
-        image: "/images/blog/male-infertility-causes-tests-treatment.webp",
+        image: "/images/infertility/oligospermia-overview.png",
         published: true,
         sections: [
             {
@@ -236,7 +236,7 @@ export const restoredArticles3: Blog[] = [
         category: "Fertility",
         date: "April 22, 2026",
         readTime: "7 min read",
-        image: "/images/blog/how-icsi-helps-male-infertility.webp",
+        image: "/images/infertility/genetic-screening-overview.png",
         published: true,
         sections: [
             {

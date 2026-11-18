@@ -10,8 +10,8 @@ export default function VaricoceleHero() {
                 { label: "Infertility" },
                 { label: "Varicocele" },
             ]}
-            image="/images/hero/varicocele-hero.png"
-            imageAlt="Varicocele consultation at AMVI Hospital"
+            image="/images/gallery/operation-theatre-2.webp"
+            imageAlt="Operation theatre at AMVI Hospitals"
         />
     )
 }

@@ -10,8 +10,8 @@ export default function OvulationInductionHero() {
                 { label: "Infertility" },
                 { label: "Ovulation Induction" },
             ]}
-            image="/images/hero/ovulation-induction-hero.png"
-            imageAlt="Ovulation induction consultation at AMVI Hospital"
+            image="/images/gallery/ultrasound-scan-room.webp"
+            imageAlt="Ultrasound scan room at AMVI Hospitals"
         />
     )
 }

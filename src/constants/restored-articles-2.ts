@@ -14,7 +14,7 @@ export const restoredArticles2: Blog[] = [
         category: "Fertility",
         date: "May 20, 2026",
         readTime: "7 min read",
-        image: "/images/blog/thyroid-problems-and-fertility.webp",
+        image: "/images/gynaecology/endocrine-disorders-overview.jpeg",
         published: true,
         sections: [
             {
@@ -133,7 +133,7 @@ export const restoredArticles2: Blog[] = [
         category: "Fertility",
         date: "April 22, 2026",
         readTime: "8 min read",
-        image: "/images/blog/what-to-expect-after-ivf-embryo-transfer.webp",
+        image: "/images/infertility/follicular-monitoring-overview.png",
         published: true,
         sections: [
             {
@@ -266,7 +266,7 @@ export const restoredArticles2: Blog[] = [
         category: "Fertility",
         date: "April 6, 2026",
         readTime: "7 min read",
-        image: "/images/blog/ivf-cost-in-hyderabad.webp",
+        image: "/images/gallery/reception-waiting-area-pharmacy.webp",
         published: true,
         sections: [
             {
@@ -489,7 +489,7 @@ export const restoredArticles2: Blog[] = [
         category: "Fertility",
         date: "May 20, 2026",
         readTime: "7 min read",
-        image: "/images/blog/amh-test-ovarian-reserve.webp",
+        image: "/images/gynaecology/low-amh-overview.jpeg",
         published: true,
         sections: [
             {

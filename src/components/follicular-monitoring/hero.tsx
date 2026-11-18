@@ -10,8 +10,8 @@ export default function FollicularMonitoringHero() {
                 { label: "Infertility" },
                 { label: "Follicular Monitoring" },
             ]}
-            image="/images/hero/follicular-monitoring-hero.png"
-            imageAlt="Follicular monitoring ultrasound at AMVI Hospital"
+            image="/images/gallery/ultrasound-scan-room.webp"
+            imageAlt="Ultrasound scan room at AMVI Hospitals"
         />
     )
 }

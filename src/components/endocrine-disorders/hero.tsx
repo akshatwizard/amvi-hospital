@@ -10,8 +10,8 @@ export default function EndocrineDisordersHero() {
                 { label: "Gynaecology", href: "/gynaecology" },
                 { label: "Endocrine Disorders" },
             ]}
-            image="/images/hero/endocrine-disorders-hero.png"
-            imageAlt="Hormonal imbalance consultation at AMVI Hospital"
+            image="/images/gallery/laboratory-analysers.webp"
+            imageAlt="Laboratory analysers at AMVI Hospitals"
         />
     )
 }

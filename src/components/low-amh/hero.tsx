@@ -10,8 +10,8 @@ export default function LowAmhHero() {
                 { label: "Gynaecology", href: "/gynaecology" },
                 { label: "Low AMH" },
             ]}
-            image="/images/hero/low-amh-hero.png"
-            imageAlt="Low AMH and fertility consultation at AMVI Hospital"
+            image="/images/gallery/laboratory-analysers.webp"
+            imageAlt="Laboratory analysers at AMVI Hospitals"
         />
     )
 }

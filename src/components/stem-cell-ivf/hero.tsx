@@ -10,8 +10,8 @@ export default function StemCellIvfHero() {
                 { label: "Infertility" },
                 { label: "Stem Cell IVF" },
             ]}
-            image="/images/hero/stem-cell-ivf-hero.png"
-            imageAlt="Stem cell IVF consultation at AMVI Hospital"
+            image="/images/gallery/ivf-lab-laminar-flow-workstation.webp"
+            imageAlt="IVF laboratory laminar flow workstation at AMVI Hospitals"
         />
     )
 }

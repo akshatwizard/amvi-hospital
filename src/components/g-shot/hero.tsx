@@ -10,8 +10,8 @@ export default function GShotHero() {
                 { label: "Cosmetic Gynecology" },
                 { label: "G-Shot" },
             ]}
-            image="/images/hero/g-shot-hero.png"
-            imageAlt="G-Shot consultation at AMVI Hospital"
+            image="/images/gallery/ward-beds.webp"
+            imageAlt="Ward at AMVI Hospitals"
         />
     )
 }

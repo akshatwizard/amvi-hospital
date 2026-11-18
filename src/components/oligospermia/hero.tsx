@@ -10,8 +10,8 @@ export default function OligospermiaHero() {
                 { label: "Infertility" },
                 { label: "Oligospermia" },
             ]}
-            image="/images/hero/oligospermia-hero.png"
-            imageAlt="Male fertility consultation at AMVI Hospital"
+            image="/images/gallery/andrology-lab-centrifuge-microscope.webp"
+            imageAlt="Andrology laboratory with centrifuge and microscope at AMVI Hospitals"
         />
     )
 }

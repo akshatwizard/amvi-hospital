@@ -10,8 +10,8 @@ export default function HymenoplastyHero() {
                 { label: "Cosmetic Gynecology" },
                 { label: "Hymenoplasty" },
             ]}
-            image="/images/hero/hymenoplasty-hero.png"
-            imageAlt="Hymenoplasty consultation at AMVI Hospital"
+            image="/images/gallery/operation-theatre-3.webp"
+            imageAlt="Operation theatre at AMVI Hospitals"
         />
     )
 }

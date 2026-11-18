@@ -10,8 +10,8 @@ export default function BreastCancerHero() {
                 { label: "Gynecologic Cancers" },
                 { label: "Breast Cancer" },
             ]}
-            image="/images/hero/breast-cancer-hero.png"
-            imageAlt="Breast cancer consultation at AMVI Hospital"
+            image="/images/gallery/operation-theatre-2.webp"
+            imageAlt="Operation theatre at AMVI Hospitals"
         />
     )
 }

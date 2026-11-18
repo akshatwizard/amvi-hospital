@@ -10,8 +10,8 @@ export default function DesignerVaginaHero() {
                 { label: "Cosmetic Gynecology" },
                 { label: "Designer Vagina" },
             ]}
-            image="/images/hero/designer-vagina-hero.png"
-            imageAlt="Designer vagina consultation at AMVI Hospital"
+            image="/images/gallery/patient-room-bed.webp"
+            imageAlt="Patient room at AMVI Hospitals"
         />
     )
 }

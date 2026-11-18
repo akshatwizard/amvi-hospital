@@ -10,8 +10,8 @@ export default function VulvarCancerHero() {
                 { label: "Gynecologic Cancers" },
                 { label: "Vulvar Cancer" },
             ]}
-            image="/images/hero/vulvar-cancer-hero.png"
-            imageAlt="Vulvar cancer consultation at AMVI Hospital"
+            image="/images/gallery/operation-theatre-2.webp"
+            imageAlt="Operation theatre at AMVI Hospitals"
         />
     )
 }

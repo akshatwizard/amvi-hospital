@@ -60,7 +60,7 @@ export default function HomeHero() {
                 <div className='relative w-full h-full flex items-center justify-center'>
                     <Reveal delay={0.2} y={40} className='relative w-full'>
                         <Image
-                            src="/images/hero/home-hero.png"
+                            src="/images/gallery/reception-waiting-area-pharmacy.webp"
                             alt="Fertility consultation at AMVI Hospitals, Hyderabad"
                             width={1080}
                             height={1080}

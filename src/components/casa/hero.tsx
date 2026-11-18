@@ -10,8 +10,8 @@ export default function CasaHero() {
                 { label: "Infertility" },
                 { label: "CASA" },
             ]}
-            image="/images/hero/casa-hero.png"
-            imageAlt="Computer assisted semen analysis lab at AMVI Hospital"
+            image="/images/gallery/andrology-lab-centrifuge-microscope.webp"
+            imageAlt="Andrology laboratory with centrifuge and microscope at AMVI Hospitals"
         />
     )
 }

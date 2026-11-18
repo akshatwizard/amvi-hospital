@@ -10,8 +10,8 @@ export default function ObGynUltrasoundHero() {
                 { label: "Maternity" },
                 { label: "OB/GYN Ultrasound" },
             ]}
-            image="/images/hero/ob-gyn-ultrasound-hero.png"
-            imageAlt="OB-GYN ultrasound at AMVI Hospital"
+            image="/images/gallery/ultrasound-scan-room.webp"
+            imageAlt="Ultrasound scan room at AMVI Hospitals"
         />
     )
 }

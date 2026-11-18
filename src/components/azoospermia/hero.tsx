@@ -10,8 +10,8 @@ export default function AzoospermiaHero() {
                 { label: "Infertility" },
                 { label: "Azoospermia" },
             ]}
-            image="/images/hero/azoospermia-hero.png"
-            imageAlt="Male fertility consultation at AMVI Hospital"
+            image="/images/gallery/andrology-lab-centrifuge-microscope.webp"
+            imageAlt="Andrology laboratory with centrifuge and microscope at AMVI Hospitals"
         />
     )
 }

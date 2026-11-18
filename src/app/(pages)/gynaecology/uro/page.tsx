@@ -23,8 +23,8 @@ export default function UrogynecologyPage() {
                     { label: "Urogynecology" },
                 ]}
                 cta={{ label: "Book a consultation", href: "/contact" }}
-                image="/images/hero/pelvic-reconstruction-hero.png"
-                imageAlt="Pelvic floor care at AMVI Hospitals, Hyderabad"
+                image="/images/gallery/operation-theatre-1.webp"
+                imageAlt="Operation theatre at AMVI Hospitals"
             />
             <UrogynecologyHub />
             <ContactBanner />

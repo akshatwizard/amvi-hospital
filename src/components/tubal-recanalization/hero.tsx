@@ -10,8 +10,8 @@ export default function TubalRecanalizationHero() {
                 { label: "Laparoscopic Surgery" },
                 { label: "Tubal Recanalization" },
             ]}
-            image="/images/hero/tubal-recanalization-hero.png"
-            imageAlt="Tubal recanalization consultation at AMVI Hospital"
+            image="/images/gallery/laparoscopic-surgery-theatre.webp"
+            imageAlt="Laparoscopic surgery theatre at AMVI Hospitals"
         />
     )
 }

@@ -10,8 +10,8 @@ export default function LaparoscopicHysterectomyHero() {
                 { label: "Laparoscopic Surgery" },
                 { label: "Hysterectomy" },
             ]}
-            image="/images/hero/laparoscopic-hysterectomy-hero.png"
-            imageAlt="Laparoscopic hysterectomy surgery at AMVI Hospital"
+            image="/images/gallery/laparoscopic-surgery-theatre.webp"
+            imageAlt="Laparoscopic surgery theatre at AMVI Hospitals"
         />
     )
 }

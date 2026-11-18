@@ -10,8 +10,8 @@ export default function LaparoscopicMyomectomyHero() {
                 { label: "Laparoscopic Surgery" },
                 { label: "Myomectomy" },
             ]}
-            image="/images/hero/laparoscopic-myomectomy-hero.png"
-            imageAlt="Laparoscopic myomectomy surgery at AMVI Hospital"
+            image="/images/gallery/operation-theatre-1.webp"
+            imageAlt="Operation theatre at AMVI Hospitals"
         />
     )
 }

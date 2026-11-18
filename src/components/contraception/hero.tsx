@@ -10,8 +10,8 @@ export default function ContraceptionHero() {
                 { label: "Gynaecology", href: "/gynaecology" },
                 { label: "Contraception" },
             ]}
-            image="/images/hero/contraception-hero.png"
-            imageAlt="Contraception consultation at AMVI Hospital"
+            image="/images/gallery/private-patient-room.webp"
+            imageAlt="Private patient room at AMVI Hospitals"
         />
     )
 }

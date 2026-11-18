@@ -11,8 +11,8 @@ export default function TripleMarkerHero() {
                 { label: "Chromosome Test" },
                 { label: "Triple Marker Test" },
             ]}
-            image="/images/hero/triple-marker-hero.png"
-            imageAlt="Triple Marker Test at AMVI Hospital"
+            image="/images/gallery/laboratory-analysers.webp"
+            imageAlt="Laboratory analysers at AMVI Hospitals"
         />
     )
 }

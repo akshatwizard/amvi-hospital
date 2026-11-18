@@ -11,8 +11,8 @@ export default function AmniocentesisHero() {
                 { label: "Chromosome Test" },
                 { label: "Amniocentesis" },
             ]}
-            image="/images/hero/amniocentesis-hero.png"
-            imageAlt="Amniocentesis test at AMVI Hospital"
+            image="/images/gallery/ultrasound-scan-room.webp"
+            imageAlt="Ultrasound scan room at AMVI Hospitals"
         />
     )
 }

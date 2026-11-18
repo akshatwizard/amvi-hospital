@@ -8,7 +8,7 @@ export default function AboutDoctorHero() {
             title={leadDoctor.name}
             description={leadDoctor.tagline}
             breadcrumbs={[{ label: "Home", href: "/" }, { label: "About Our Doctors" }]}
-            image={"/images/hero/doctor-hero.png"}
+            image={"/images/gallery/reception-waiting-area-pharmacy.webp"}
             imageAlt={leadDoctor.name}
         />
     )

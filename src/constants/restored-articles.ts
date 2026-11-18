@@ -14,7 +14,7 @@ export const restoredArticles: Blog[] = [
         category: "Maternity",
         date: "April 16, 2026",
         readTime: "8 min read",
-        image: "/images/blog/normal-delivery-vs-c-section.webp",
+        image: "/images/gallery/operation-theatre-1.webp",
         published: true,
         sections: [
             {
@@ -159,7 +159,7 @@ export const restoredArticles: Blog[] = [
         category: "Fertility",
         date: "April 17, 2026",
         readTime: "7 min read",
-        image: "/images/blog/can-i-get-pregnant-with-pcos.webp",
+        image: "/images/gynaecology/pcoc.jpeg",
         published: true,
         sections: [
             {
@@ -246,7 +246,7 @@ export const restoredArticles: Blog[] = [
         category: "Maternity",
         date: "November 17, 2025",
         readTime: "5 min read",
-        image: "/images/blog/choosing-maternity-hospital-for-normal-delivery-hyderabad.webp",
+        image: "/images/gallery/newborn-radiant-warmer.webp",
         published: true,
         sections: [
             {

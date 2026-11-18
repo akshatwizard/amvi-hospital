@@ -4,7 +4,7 @@ import PageHero from "@/shared/page-hero";
 import LocationAreaContent from "@/components/location-area/content";
 import { locationAreas } from "@/constants/location-areas";
 // Area pages share the hospital team photo (no area-specific photos exist).
-const DEFAULT_HERO_IMAGE = "/images/hero/contact-hero.png"
+const DEFAULT_HERO_IMAGE = "/images/gallery/waiting-area.webp"
 type Props = {
     params: Promise<{ area: string }>;
 };

@@ -10,8 +10,8 @@ export default function TummyTuckHero() {
                 { label: "Cosmetic Gynecology" },
                 { label: "Tummy Tuck" },
             ]}
-            image="/images/hero/tummy-tuck-hero.png"
-            imageAlt="Tummy tuck consultation at AMVI Hospital"
+            image="/images/gallery/waiting-area.webp"
+            imageAlt="Waiting area at AMVI Hospitals"
         />
     )
 }

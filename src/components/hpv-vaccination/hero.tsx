@@ -10,8 +10,8 @@ export default function HpvVaccinationHero() {
                 { label: "Gynaecology", href: "/gynaecology" },
                 { label: "HPV Vaccination" },
             ]}
-            image="/images/hero/hpv-vaccination-hero.png"
-            imageAlt="HPV vaccination consultation at AMVI Hospital"
+            image="/images/gallery/private-patient-room.webp"
+            imageAlt="Private patient room at AMVI Hospitals"
         />
     )
 }

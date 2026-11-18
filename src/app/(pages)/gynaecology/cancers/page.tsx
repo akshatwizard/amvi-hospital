@@ -24,8 +24,8 @@ export default function GynaeCancersPage() {
                     { label: "Cancers" },
                 ]}
                 cta={{ label: "Book a consultation", href: "/contact" }}
-                image="/images/hero/ovarian-cancer-hero.png"
-                imageAlt="Women's cancer care at AMVI Hospitals, Hyderabad"
+                image="/images/gallery/laparoscopic-surgery-theatre.webp"
+                imageAlt="Laparoscopic surgery theatre at AMVI Hospitals"
             />
             <ConditionHub content={gynaeCancersHub} />
             <ContactBanner />
