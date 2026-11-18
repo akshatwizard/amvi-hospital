@@ -53,8 +53,6 @@ export const videoGroups: { heading: string; videos: Video[] }[] = [
 export type GalleryPhoto = { src: string; alt: string; caption: string }
 
 export const galleryPhotos: GalleryPhoto[] = [
-    { src: "/images/gallery/reception-waiting-area-pharmacy.webp", alt: "Reception and waiting area with in-house pharmacy at AMVI Hospitals", caption: "Reception, waiting area and in-house pharmacy" },
-    { src: "/images/gallery/waiting-area.webp", alt: "Patient waiting area at AMVI Hospitals", caption: "Patient waiting area" },
     { src: "/images/gallery/ultrasound-scan-room.webp", alt: "Ultrasound scanning room at AMVI Hospitals", caption: "Ultrasound and scanning room" },
     { src: "/images/gallery/ivf-lab-laminar-flow-workstation.webp", alt: "Laminar flow workstation in the laboratory at AMVI Hospitals", caption: "Laboratory workstation" },
     { src: "/images/gallery/andrology-lab-centrifuge-microscope.webp", alt: "Microscope and centrifuge in the laboratory at AMVI Hospitals", caption: "Laboratory microscope and centrifuge" },

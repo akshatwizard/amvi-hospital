@@ -57,14 +57,14 @@ export default function Highlights() {
                         </StaggerContainer>
                     </div>
 
-                    {/* Right: sticky image — placeholder until real photo is provided */}
+                    {/* Right: sticky image — real AMVI photo (replace with the photo-shoot image when available) */}
                     <div className='lg:sticky lg:top-24 lg:self-start'>
                         <div className='relative w-full aspect-9/8 rounded-card overflow-hidden'>
                             <Image
-                                src="/images/doctor-consultation.jpg"
-                                alt="Doctor providing professional maternity care to a patient"
+                                src="/images/gallery/laparoscopic-surgery-theatre.webp"
+                                alt="Surgical team in the laparoscopic theatre at AMVI Hospitals"
                                 fill
-                                className="object-cover"
+                                className="object-cover object-[center_75%]"
                                 sizes="(max-width: 1024px) 100vw, 50vw"
                             />
                         </div>

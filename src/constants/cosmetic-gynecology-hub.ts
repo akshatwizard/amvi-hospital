@@ -59,7 +59,7 @@ export const cosmeticGynecologyProcedures: Condition[] = [
     {
         name: "Tummy Tuck",
         description: "Abdominal contouring that's often combined with other cosmetic gynaecology procedures for a fuller result.",
-        image: "/images/gallery/waiting-area.webp",
+        image: "/images/blog/what-is-monsplasty.webp",
         href: "/cosmetic-gynecology/tummy-tuck",
     },
 ]

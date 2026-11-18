@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     siteName: SITE_NAME,
     locale: "en_IN",
     type: "website",
-    images: [{ url: "/images/gallery/reception-waiting-area-pharmacy.webp", alt: "AMVI Hospitals, Hyderabad" }],
+    images: [{ url: "/images/hero/home-hero.png", alt: "AMVI Hospitals, Hyderabad" }],
   },
   twitter: { card: "summary_large_image" },
 };

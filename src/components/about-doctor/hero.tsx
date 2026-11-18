@@ -8,8 +8,8 @@ export default function AboutDoctorHero() {
             title={leadDoctor.name}
             description={leadDoctor.tagline}
             breadcrumbs={[{ label: "Home", href: "/" }, { label: "About Our Doctors" }]}
-            image={"/images/gallery/reception-waiting-area-pharmacy.webp"}
-            imageAlt={leadDoctor.name}
+            image={"/images/gallery/laparoscopic-surgery-theatre.webp"}
+            imageAlt="Surgical team in the laparoscopic theatre at AMVI Hospitals"
         />
     )
 }

@@ -9,8 +9,8 @@ export default function BlogHero() {
                 { label: "Home", href: "/" },
                 { label: "Blog" },
             ]}
-            image="/images/gallery/waiting-area.webp"
-            imageAlt="Waiting area at AMVI Hospitals"
+            image="/images/blog/vaginal-delivery-natural-birth-guide.webp"
+            imageAlt="Mother holding her baby"
         />
     )
 }

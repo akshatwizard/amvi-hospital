@@ -266,7 +266,7 @@ export const restoredArticles2: Blog[] = [
         category: "Fertility",
         date: "April 6, 2026",
         readTime: "7 min read",
-        image: "/images/gallery/reception-waiting-area-pharmacy.webp",
+        image: "/images/infertility/ivf-failure-overview.png",
         published: true,
         sections: [
             {

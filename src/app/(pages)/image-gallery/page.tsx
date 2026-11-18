@@ -8,7 +8,7 @@ import { galleryPhotos } from "@/constants/media";
 export const metadata: Metadata = {
     title: "Image Gallery | Hospital Facilities | AMVI Hospitals Hyderabad",
     description:
-        "Take a look inside AMVI Hospitals, Hyderabad: reception, ultrasound room, laboratory, operation theatres, newborn care, private rooms and recovery ward.",
+        "Take a look inside AMVI Hospitals, Hyderabad: ultrasound room, IVF and andrology laboratories, operation theatres, newborn care, private rooms and recovery ward.",
     alternates: { canonical: "/image-gallery" },
 };
 
@@ -18,10 +18,10 @@ export default function ImageGalleryPage() {
             <PageHero
                 eyebrow="Patient Guide"
                 title="Image Gallery"
-                description="A look inside AMVI Hospitals: our reception, scanning room, laboratory, operation theatres, newborn care and patient rooms."
+                description="A look inside AMVI Hospitals: our scanning room, laboratories, operation theatres, newborn care and patient rooms."
                 breadcrumbs={[{ label: "Home", href: "/" }, { label: "Patient Guide", href: "/patient-guide" }, { label: "Image Gallery" }]}
-                image="/images/gallery/reception-waiting-area-pharmacy.webp"
-                imageAlt="Reception and waiting area at AMVI Hospitals"
+                image="/images/gallery/laparoscopic-surgery-theatre.webp"
+                imageAlt="Surgical team in the laparoscopic theatre at AMVI Hospitals"
             />
             <Section className='bg-petal-white'>
                 <Wrapper>

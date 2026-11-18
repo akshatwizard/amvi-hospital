@@ -6,8 +6,8 @@ export default function GynaecologyHero() {
             eyebrow="Gynaecology"
             title="Gynaecology Services — Comprehensive Women's Health Care"
             breadcrumbs={[{ label: "Home", href: "/" }, { label: "Gynaecology Services" }]}
-            image="/images/gallery/reception-waiting-area-pharmacy.webp"
-            imageAlt="Reception and waiting area at AMVI Hospitals"
+            image="/images/gynaecology/endocrine-disorders-overview.jpeg"
+            imageAlt="Gynaecologist explaining a scan and an anatomy model to a patient"
         />
     )
 }

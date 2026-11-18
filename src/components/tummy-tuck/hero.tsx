@@ -10,8 +10,8 @@ export default function TummyTuckHero() {
                 { label: "Cosmetic Gynecology" },
                 { label: "Tummy Tuck" },
             ]}
-            image="/images/gallery/waiting-area.webp"
-            imageAlt="Waiting area at AMVI Hospitals"
+            image="/images/blog/what-is-monsplasty.webp"
+            imageAlt="Surgeon marking the abdomen before body-contouring surgery"
         />
     )
 }
