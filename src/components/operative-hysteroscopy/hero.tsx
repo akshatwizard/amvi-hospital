@@ -10,7 +10,7 @@ export default function OperativeHysteroscopyHero() {
                 { label: "Laparoscopic Surgery" },
                 { label: "Operative Hysteroscopy" },
             ]}
-            image="/images/gallery/operation-theatre-3.webp"
+            image="/images/gallery/operation-theatre-surgical-lights.webp"
             imageAlt="Operation theatre at AMVI Hospitals"
         />
     )

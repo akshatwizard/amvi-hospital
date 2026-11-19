@@ -17,7 +17,7 @@ export const maternityServices: Condition[] = [
     {
         name: "High-Risk Pregnancy Care",
         description: "Close monitoring and specialist management for pregnancies complicated by conditions like gestational diabetes, hypertension, or a history of pregnancy loss.",
-        image: "/images/gallery/ward-beds.webp",
+        image: "/images/gallery/private-room-with-tv.webp",
         href: "/maternity/high-risk-pregnancy",
     },
     {
@@ -29,19 +29,19 @@ export const maternityServices: Condition[] = [
     {
         name: "Twins / Triplet Pregnancy",
         description: "Specialised antenatal care for multiple pregnancies, which carry different risks and need closer, more frequent monitoring.",
-        image: "/images/gallery/patient-room-bed.webp",
+        image: "/images/gallery/patient-room-with-sofa.webp",
         href: "/maternity/twins-triplets",
     },
     {
         name: "Normal & Painless Delivery",
         description: "Vaginal delivery supported by epidural pain relief where wanted, with a full antenatal team present through labour.",
-        image: "/images/gallery/newborn-radiant-warmer.webp",
+        image: "/images/gallery/labour-delivery-room.webp",
         href: "/maternity/delivery/normal",
     },
     {
         name: "Cesarean Delivery",
         description: "Planned or emergency cesarean section, performed with modern surgical protocols for a safer, faster recovery.",
-        image: "/images/gallery/operation-theatre-1.webp",
+        image: "/images/gallery/operation-theatre-anaesthesia-workstation.webp",
         href: "/maternity/delivery/cesarean",
     },
     {

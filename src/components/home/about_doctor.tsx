@@ -18,8 +18,8 @@ export default function AboutDoctor() {
                         <Reveal y={40}>
                             <div className='relative w-full aspect-4/5 rounded-card overflow-hidden'>
                                 <Image
-                                    src="/images/doctor/dr-shaivalini.png"
-                                    alt="Dr. Shaivalini Kamarapu, Senior Cosmetic Gynaecologist at AMVI Hospital"
+                                    src="/images/doctor/dr-shaivalini-kamarapu.webp"
+                                    alt="Dr. Shaivalini Kamarapu, gynaecologist and fertility specialist at AMVI Hospitals"
                                     fill
                                     className='object-cover'
                                     sizes="(max-width: 768px) 100vw, 40vw"

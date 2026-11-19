@@ -53,7 +53,7 @@ export const branches: Record<Branch["slug"], Branch> = {
         heading: "Fertility & Maternity Centre in Attapur, Hyderabad",
         tagline: "Comprehensive women's health, fertility, gynaecology and maternity care at AMVI Hospital, Attapur.",
         intro: [
-            "AMVI Hospital is a trusted women's and fertility care hospital in Attapur, Hyderabad, providing comprehensive gynaecology, maternity and reproductive healthcare with a patient-centred approach and modern medical facilities.",
+            "AMVI Hospital is a women's and fertility care hospital in Attapur, Hyderabad, providing comprehensive gynaecology, maternity and reproductive healthcare with a patient-centred approach and modern medical facilities.",
             "We offer advanced IVF treatment, male and female infertility care, pregnancy and maternity services, high-risk pregnancy management, laparoscopic procedures, fertility preservation and specialised women's healthcare, with personalised treatment plans for safe and effective outcomes.",
         ],
         servedAreasText: "Our Attapur branch serves patients from Mehdipatnam, Rajendranagar, Tolichowki, Bandlaguda, Puppalaguda and the surrounding areas.",
@@ -99,7 +99,7 @@ export const branches: Record<Branch["slug"], Branch> = {
         heading: "Women's Maternity & Fertility Hospital in Puppalaguda, Hyderabad",
         tagline: "Comprehensive women's health, fertility, gynaecology and maternity care at AMVI Hospital, Puppalaguda.",
         intro: [
-            "AMVI Hospital is a trusted women's and fertility care hospital in Puppalaguda, Hyderabad, offering comprehensive gynaecology, maternity and reproductive healthcare with a patient-focused approach and modern medical facilities.",
+            "AMVI Hospital is a women's and fertility care hospital in Puppalaguda, Hyderabad, offering comprehensive gynaecology, maternity and reproductive healthcare with a patient-focused approach and modern medical facilities.",
             "We provide advanced IVF treatment, male and female infertility care, pregnancy and maternity services, high-risk pregnancy management, laparoscopic procedures, fertility preservation and specialised women's healthcare, with personalised treatment plans for safe and effective outcomes.",
         ],
         servedAreasText: "Our Puppalaguda branch serves patients from Manikonda, Narsingi, Khajaguda, Gachibowli, the Financial District and nearby areas.",
@@ -115,7 +115,7 @@ export const branches: Record<Branch["slug"], Branch> = {
             "Access to advanced fertility and reproductive treatments",
             "An ethical, patient-first approach to healthcare",
         ],
-        helpOutro: "Our specialists at AMVI Hospital, Puppalaguda walk alongside women and couples at every step, providing expert care, reassurance and trusted guidance.",
+        helpOutro: "Our specialists at AMVI Hospital, Puppalaguda walk alongside women and couples at every step, providing careful treatment, reassurance and clear guidance.",
         personalised: "Our approach is rooted in the understanding that every woman is unique and heals differently, which is why we focus on personalised specialty care for women. We offer infertility treatment, gynaecological oncology, gynaecological endoscopy, urogynaecology and maternity care, supported by modern facilities and advanced medical equipment under one roof.",
         doctorTitle: "Consultant Gynaecologist, Laparoscopic and Cosmetic Surgeon in Puppalaguda",
         doctor: [

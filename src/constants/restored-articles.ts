@@ -14,7 +14,7 @@ export const restoredArticles: Blog[] = [
         category: "Maternity",
         date: "April 16, 2026",
         readTime: "8 min read",
-        image: "/images/gallery/operation-theatre-1.webp",
+        image: "/images/gallery/labour-delivery-room.webp",
         published: true,
         sections: [
             {
@@ -246,7 +246,7 @@ export const restoredArticles: Blog[] = [
         category: "Maternity",
         date: "November 17, 2025",
         readTime: "5 min read",
-        image: "/images/gallery/newborn-radiant-warmer.webp",
+        image: "/images/gallery/labour-delivery-room-2.webp",
         published: true,
         sections: [
             {
@@ -356,7 +356,7 @@ export const restoredArticles: Blog[] = [
         category: "Fertility",
         date: "November 24, 2025",
         readTime: "5 min read",
-        image: "",
+        image: "/images/gallery/amvi-fertility-reception.webp",
         published: true,
         sections: [
             {

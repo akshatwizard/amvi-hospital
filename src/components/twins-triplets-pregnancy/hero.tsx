@@ -10,8 +10,8 @@ export default function TwinsTripletsHero() {
                 { label: "Maternity" },
                 { label: "Twins / Triplet Pregnancy" },
             ]}
-            image="/images/gallery/patient-room-bed.webp"
-            imageAlt="Patient room at AMVI Hospitals"
+            image="/images/gallery/patient-room-with-sofa.webp"
+            imageAlt="Patient room with a sofa for family at AMVI Hospitals"
         />
     )
 }

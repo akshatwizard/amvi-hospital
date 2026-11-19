@@ -28,7 +28,7 @@ export default function Footer() {
                     <div className='flex flex-col gap-4'>
                         <p className='font-serif text-2xl text-petal-white'>AMVI Hospitals</p>
                         <p className='text-sm text-rose-100/60 leading-relaxed max-w-xs'>
-                            Hyderabad&apos;s trusted IVF, fertility and maternity hospital — complete,
+                            IVF, fertility and maternity hospital in Hyderabad — complete,
                             personalised care for women through every stage of life.
                         </p>
                         {socials.length > 0 && (

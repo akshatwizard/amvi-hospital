@@ -10,8 +10,8 @@ export default function CesareanDeliveryHero() {
                 { label: "Maternity" },
                 { label: "Cesarean Delivery" },
             ]}
-            image="/images/gallery/operation-theatre-1.webp"
-            imageAlt="Operation theatre at AMVI Hospitals"
+            image="/images/gallery/operation-theatre-anaesthesia-workstation.webp"
+            imageAlt="Operation theatre with anaesthesia workstation at AMVI Hospitals"
         />
     )
 }

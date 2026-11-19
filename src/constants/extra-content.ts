@@ -120,7 +120,7 @@ export const extraContent: Record<string, { sections?: ExtraSection[]; faqs?: Fa
                     "Dr. Kamarapu performs laparoscopic surgery for endometriosis, including excision of endometriotic lesions, removal of ovarian chocolate cysts, and release of pelvic adhesions to restore normal pelvic anatomy.",
                     "She has extensive experience managing complex and recurrent endometriosis cases, including deep infiltrating endometriosis, infertility associated with endometriosis, and patients with previous surgical or IVF failures.",
                     "Known for her ethical, patient-centred approach, she offers transparent counselling, realistic expectations, and customised treatment plans that may include medical therapy, laparoscopic surgery, or assisted reproductive techniques such as IVF.",
-                    "In addition to her role at AMVI Hospital, Dr. Shaivalini Kamarapu is also a Consultant at Rainbow Hospitals, Apollo Hospitals, and Ankura Hospitals, making her a trusted specialist for endometriosis treatment in Hyderabad."
+                    "In addition to her role at AMVI Hospital, Dr. Shaivalini Kamarapu is also a Consultant at Rainbow Hospitals, Apollo Hospitals, and Ankura Hospitals."
                 ]
             }
         ],
@@ -283,7 +283,7 @@ export const extraContent: Record<string, { sections?: ExtraSection[]; faqs?: Fa
                     "Dr. Kamarapu performs minimally invasive fibroid surgeries, including laparoscopic and hysteroscopic myomectomy, focusing on uterus- and fertility-preserving techniques whenever possible.",
                     "She has extensive experience managing complex and recurrent fibroid cases, including large fibroids, multiple fibroids, fibroids affecting fertility or pregnancy outcomes, and patients with previous surgical or IVF failures.",
                     "Known for her ethical and patient-centred approach, she provides transparent counselling, realistic expectations, and customised treatment plans that may include medical therapy, minimally invasive surgery, or assisted reproductive techniques such as IVF when indicated.",
-                    "In addition to her role at AMVI Hospital, Dr. Shaivalini Kamarapu also serves as a Consultant at Rainbow Hospitals, Apollo Hospitals, and Ankura Hospitals, making her a trusted and sought-after specialist for uterine fibroid treatment in Hyderabad."
+                    "In addition to her role at AMVI Hospital, Dr. Shaivalini Kamarapu also serves as a Consultant at Rainbow Hospitals, Apollo Hospitals, and Ankura Hospitals."
                 ]
             }
         ],

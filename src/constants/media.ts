@@ -53,6 +53,18 @@ export const videoGroups: { heading: string; videos: Video[] }[] = [
 export type GalleryPhoto = { src: string; alt: string; caption: string }
 
 export const galleryPhotos: GalleryPhoto[] = [
+    { src: "/images/gallery/hospital-building-front.webp", alt: "AMVI Hospital building in Hyderabad", caption: "AMVI Hospital building" },
+    { src: "/images/gallery/amvi-fertility-reception.webp", alt: "AMVI Fertility reception at AMVI Hospitals", caption: "AMVI Fertility reception" },
+    { src: "/images/gallery/labour-delivery-room.webp", alt: "Labour and delivery room with delivery bed, ultrasound and newborn warmer at AMVI Hospitals", caption: "Labour and delivery room" },
+    { src: "/images/gallery/labour-delivery-room-2.webp", alt: "Labour and delivery room at AMVI Hospitals", caption: "Labour and delivery room" },
+    { src: "/images/gallery/labour-delivery-room-3.webp", alt: "Delivery bed and newborn warmer in the labour room at AMVI Hospitals", caption: "Labour room" },
+    { src: "/images/gallery/operation-theatre-laparoscopy-tower.webp", alt: "Operation theatre with laparoscopy tower at AMVI Hospitals", caption: "Operation theatre: laparoscopy" },
+    { src: "/images/gallery/operation-theatre-anaesthesia-workstation.webp", alt: "Operation theatre with anaesthesia workstation and instrument trolley at AMVI Hospitals", caption: "Operation theatre" },
+    { src: "/images/gallery/operation-theatre-surgical-lights.webp", alt: "Operation theatre with surgical lights at AMVI Hospitals", caption: "Operation theatre" },
+    { src: "/images/gallery/ivf-lab-workstation-microscope.webp", alt: "IVF laboratory workstation with microscope at AMVI Hospitals", caption: "IVF laboratory" },
+    { src: "/images/gallery/diagnostic-laboratory.webp", alt: "Diagnostic laboratory with blood analysers at AMVI Hospitals", caption: "Diagnostic laboratory" },
+    { src: "/images/gallery/private-room-with-tv.webp", alt: "Private patient room with TV at AMVI Hospitals", caption: "Private room" },
+    { src: "/images/gallery/patient-room-with-sofa.webp", alt: "Patient room with a sofa for family at AMVI Hospitals", caption: "Patient room" },
     { src: "/images/gallery/ultrasound-scan-room.webp", alt: "Ultrasound scanning room at AMVI Hospitals", caption: "Ultrasound and scanning room" },
     { src: "/images/gallery/ivf-lab-laminar-flow-workstation.webp", alt: "Laminar flow workstation in the laboratory at AMVI Hospitals", caption: "Laboratory workstation" },
     { src: "/images/gallery/andrology-lab-centrifuge-microscope.webp", alt: "Microscope and centrifuge in the laboratory at AMVI Hospitals", caption: "Laboratory microscope and centrifuge" },

@@ -23,7 +23,7 @@ export const laparoscopyProcedures: Condition[] = [
     {
         name: "Laparoscopic Hysterectomy",
         description: "Minimally invasive removal of the uterus for fibroids, heavy bleeding, or other benign gynaecological conditions.",
-        image: "/images/gallery/laparoscopic-surgery-theatre.webp",
+        image: "/images/gallery/operation-theatre-laparoscopy-tower.webp",
         href: "/laparoscopy/hysterectomy",
     },
     {
@@ -35,13 +35,13 @@ export const laparoscopyProcedures: Condition[] = [
     {
         name: "Operative Hysteroscopy",
         description: "A camera-guided procedure to diagnose and treat conditions inside the uterine cavity, such as polyps or fibroids.",
-        image: "/images/gallery/operation-theatre-3.webp",
+        image: "/images/gallery/operation-theatre-surgical-lights.webp",
         href: "/laparoscopy/operative-hysteroscopy",
     },
     {
         name: "Diagnostic Laparoscopy",
         description: "A precise, minimally invasive way to investigate unexplained pelvic pain or infertility when other tests haven't found a cause.",
-        image: "/images/gallery/operation-theatre-2.webp",
+        image: "/images/gallery/operation-theatre-laparoscopy-tower.webp",
         href: "/laparoscopy/diagnostic-laparoscopy",
     },
     {

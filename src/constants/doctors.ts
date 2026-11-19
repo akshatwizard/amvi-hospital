@@ -7,7 +7,7 @@ export const leadDoctor: LeadDoctor = {
     designation: "Senior Cosmetic Gynaecologist, Fertility Specialist & Robotic Surgeon",
     tagline: "IVF Specialist & Gynaecologist, Hyderabad",
     experience: "20+",
-    image: "/images/doctor/dr-shaivalini.png",
+    image: "/images/doctor/dr-shaivalini-kamarapu.webp",
     // NMC guidelines (6 Oct 2026): add the medical council registration, e.g.
     // registration: "TSMC Reg. No. 12345",
     // It then appears on her profile and in the "medically reviewed by" line on every

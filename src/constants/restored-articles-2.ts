@@ -378,7 +378,7 @@ export const restoredArticles2: Blog[] = [
         category: "Women's Health",
         date: "April 22, 2026",
         readTime: "6 min read",
-        image: "",
+        image: "/images/gallery/hospital-building-front.webp",
         published: true,
         sections: [
             {

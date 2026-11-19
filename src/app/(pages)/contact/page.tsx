@@ -25,8 +25,8 @@ export default function Contact() {
                 title="Book a consultation"
                 description="Fill out the form and our team will get back to you, or reach either branch directly using the details alongside."
                 breadcrumbs={[{ label: "Home", href: "/" }, { label: "Contact" }]}
-                image="/images/infertility/follicular-monitoring-overview.png"
-                imageAlt="Doctor talking with a pregnant patient during a consultation"
+                image="/images/gallery/amvi-fertility-reception.webp"
+                imageAlt="AMVI Fertility reception at AMVI Hospitals"
             />
             <ContactPage />
         </main>

@@ -10,8 +10,8 @@ export default function NormalDeliveryHero() {
                 { label: "Maternity" },
                 { label: "Normal Delivery" },
             ]}
-            image="/images/gallery/newborn-radiant-warmer.webp"
-            imageAlt="Newborn radiant warmer at AMVI Hospitals"
+            image="/images/gallery/labour-delivery-room.webp"
+            imageAlt="Labour and delivery room at AMVI Hospitals"
         />
     )
 }

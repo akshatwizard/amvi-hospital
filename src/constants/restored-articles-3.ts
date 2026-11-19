@@ -14,7 +14,7 @@ export const restoredArticles3: Blog[] = [
         category: "Fertility",
         date: "May 18, 2026",
         readTime: "7 min read",
-        image: "/images/gallery/ivf-lab-laminar-flow-workstation.webp",
+        image: "/images/gallery/ivf-lab-workstation-microscope.webp",
         published: true,
         sections: [
             {
@@ -343,7 +343,7 @@ export const restoredArticles3: Blog[] = [
         category: "Women's Health",
         date: "November 27, 2025",
         readTime: "6 min read",
-        image: "",
+        image: "/images/gallery/operation-theatre-laparoscopy-tower.webp",
         published: true,
         sections: [
             {
@@ -435,7 +435,7 @@ export const restoredArticles3: Blog[] = [
         category: "Women's Health",
         date: "November 19, 2025",
         readTime: "6 min read",
-        image: "",
+        image: "/images/gallery/operation-theatre-anaesthesia-workstation.webp",
         published: true,
         sections: [
             {

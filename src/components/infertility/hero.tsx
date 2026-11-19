@@ -9,8 +9,8 @@ export default function InfertilityHero() {
                 { label: "Home", href: "/" },
                 { label: "Infertility" },
             ]}
-            image="/images/gallery/ivf-lab-laminar-flow-workstation.webp"
-            imageAlt="IVF laboratory laminar flow workstation at AMVI Hospitals"
+            image="/images/gallery/amvi-fertility-reception.webp"
+            imageAlt="AMVI Fertility reception at AMVI Hospitals"
         />
     )
 }

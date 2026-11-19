@@ -5,7 +5,7 @@ import ClitoralHoodReductionContent from "@/components/clitoral-hood-reduction/c
 export const metadata: Metadata = {
     title: "Clitoral Hood Reduction in Hyderabad | AMVI Hospitals",
     description:
-        "Safe and expert clitoral hood reduction surgery in Hyderabad at AMVI Hospitals, offering advanced cosmetic gynecology care with trusted specialists.",
+        "Clitoral hood reduction surgery in Hyderabad at AMVI Hospitals, part of our cosmetic gynaecology care, with a private consultation first.",
     alternates: { canonical: "/cosmetic-gynecology/clitoral-hood-reduction" },
 };
 

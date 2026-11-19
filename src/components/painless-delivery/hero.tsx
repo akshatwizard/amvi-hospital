@@ -10,8 +10,8 @@ export default function PainlessDeliveryHero() {
                 { label: "Maternity" },
                 { label: "Painless Delivery" },
             ]}
-            image="/images/gallery/recovery-ward.webp"
-            imageAlt="Recovery ward at AMVI Hospitals"
+            image="/images/gallery/labour-delivery-room-3.webp"
+            imageAlt="Labour and delivery room at AMVI Hospitals"
         />
     )
 }

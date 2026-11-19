@@ -10,8 +10,8 @@ export default function ForcepsDeliveryHero() {
                 { label: "Maternity" },
                 { label: "Forceps Delivery" },
             ]}
-            image="/images/gallery/recovery-ward.webp"
-            imageAlt="Recovery ward at AMVI Hospitals"
+            image="/images/gallery/labour-delivery-room-2.webp"
+            imageAlt="Labour and delivery room at AMVI Hospitals"
         />
     )
 }

@@ -10,8 +10,8 @@ export default function HighRiskPregnancyHero() {
                 { label: "Maternity" },
                 { label: "High-Risk Pregnancy" },
             ]}
-            image="/images/gallery/ward-beds.webp"
-            imageAlt="Ward at AMVI Hospitals"
+            image="/images/gallery/private-room-with-tv.webp"
+            imageAlt="Private patient room at AMVI Hospitals"
         />
     )
 }
