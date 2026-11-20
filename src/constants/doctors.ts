@@ -100,15 +100,6 @@ export const doctors: Doctor[] = [
         bio: "Extensive experience in obstetric and gynaecological anaesthesia, including painless epidural analgesia for labour and monitored anaesthesia care for infertility procedures.",
     },
     {
-        id: "dr-sushmitha",
-        speciality: "gynaecology",
-        name: "Dr. Sushmitha",
-        designation: "MBBS, DNB (OBG), Fellowship in Reproductive Medicine — Obstetrics & Gynaecology",
-        experience: "3+",
-        image: "/images/doctor/dr-sushmitha.webp",
-        bio: "She completed her MBBS at RIMS Kadapa and her DNB in Obstetrics & Gynaecology in 2018, followed by a Fellowship in Reproductive Medicine in Bangalore (2019) and a Diploma Fellowship in ART & Reproductive Medicine from Kiel University, Germany. She has worked as an IVF consultant for 3 years and manages fertility problems including PCOS, premature ovarian insufficiency, endometriosis, tubal factors, Müllerian anomalies, poor ovarian reserve, male factor infertility and obesity-related infertility. Her research interests include poor ovarian reserve, unexplained infertility, fertility preservation and premature ovarian failure.",
-    },
-    {
         id: "dr-jampani-ravitheja",
         speciality: "orthopaedics",
         name: "Dr. Jampani Ravitheja",
