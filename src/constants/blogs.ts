@@ -2,6 +2,7 @@ import { restoredArticles } from "./restored-articles"
 import { restoredArticles2 } from "./restored-articles-2"
 import { restoredArticles3 } from "./restored-articles-3"
 import { restoredBlogs } from "./restored-blogs"
+import { newBlogs } from "./new-blogs"
 
 export interface BlogSection {
     heading: string
@@ -33,6 +34,7 @@ export interface Blog {
 // These use themed Unsplash photography as a placeholder — swap in real
 // AMVI photography before launch (see Pre-Launch Action Plan, Images).
 export const blogs: Blog[] = [
+    ...newBlogs,
     ...restoredArticles,
     ...restoredArticles2,
     ...restoredArticles3,

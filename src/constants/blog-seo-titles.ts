@@ -1,6 +1,7 @@
 // Shorter titles for Google results, used when a post's on-page title (kept the
 // same as on the old website) is too long to show in full in search results.
 export const blogSeoTitles: Record<string, string> = {
+    "endometriosis-symptoms-causes-treatment": "Endometriosis: Symptoms, Causes & Treatment",
     "amh-test-ovarian-reserve": "AMH Test and Ovarian Reserve: What Results Mean",
     "thyroid-problems-and-fertility": "How Thyroid Problems Affect Fertility & Pregnancy",
     "egg-freezing-in-hyderabad": "Egg Freezing in Hyderabad: Who, When and How",

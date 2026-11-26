@@ -11,6 +11,27 @@ import { blogs, Blog } from '@/constants/blogs'
 import FaqAccordion from '@/shared/faq-accordion'
 import { reviewerCredentials } from '@/constants/reviewer'
 
+// Post text may use **bold** and [link text](/path); everything else is plain.
+function RichText({ text }: { text: string }) {
+    const parts = text.split(/(\*\*[^*]+\*\*|\[[^\]]+\]\([^)\s]+\))/g)
+    return (
+        <>
+            {parts.map((part, i) => {
+                const bold = part.match(/^\*\*([^*]+)\*\*$/)
+                if (bold) return <strong key={i} className='font-semibold text-plum-ink'>{bold[1]}</strong>
+                const link = part.match(/^\[([^\]]+)\]\(([^)\s]+)\)$/)
+                if (link) {
+                    const cls = 'text-rose-700 underline underline-offset-2 hover:text-rose-800'
+                    return link[2].startsWith('/')
+                        ? <Link key={i} href={link[2]} className={cls}>{link[1]}</Link>
+                        : <a key={i} href={link[2]} target='_blank' rel='noopener noreferrer' className={cls}>{link[1]}</a>
+                }
+                return part
+            })}
+        </>
+    )
+}
+
 export default function BlogPostContent({ blog }: { blog: Blog }) {
     // Only link to posts that are actually live; unpublished slugs return 404.
     const related = blogs.filter((b) => b.published && b.slug !== blog.slug).slice(0, 3)
@@ -39,18 +60,18 @@ export default function BlogPostContent({ blog }: { blog: Blog }) {
                                 <div className='flex flex-col gap-4'>
                                     {section.paragraphs.map((p, j) => (
                                         <Reveal key={j} delay={0.1 + j * 0.08}>
-                                            <p className='text-sm md:text-base text-warm-slate leading-relaxed'>{p}</p>
+                                            <p className='text-sm md:text-base text-warm-slate leading-relaxed'><RichText text={p} /></p>
                                         </Reveal>
                                     ))}
                                     {section.bullets && (
                                         <ul className='flex flex-col gap-2 pl-5 list-disc marker:text-rose-400'>
                                             {section.bullets.map((b) => (
-                                                <li key={b} className='text-sm md:text-base text-warm-slate leading-relaxed'>{b}</li>
+                                                <li key={b} className='text-sm md:text-base text-warm-slate leading-relaxed'><RichText text={b} /></li>
                                             ))}
                                         </ul>
                                     )}
                                     {section.after?.map((p, j) => (
-                                        <p key={`a${j}`} className='text-sm md:text-base text-warm-slate leading-relaxed'>{p}</p>
+                                        <p key={`a${j}`} className='text-sm md:text-base text-warm-slate leading-relaxed'><RichText text={p} /></p>
                                     ))}
                                 </div>
                             </div>
