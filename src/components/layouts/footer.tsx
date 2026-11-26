@@ -103,13 +103,24 @@ export default function Footer() {
                     <p className='text-xs text-rose-100/50'>
                         © {new Date().getFullYear()} AMVI Hospitals. All rights reserved.
                     </p>
-                    <div className='flex items-center gap-5'>
+                    <div className='flex flex-wrap items-center justify-center gap-x-5 gap-y-2'>
                         <Link href="/privacy-policy" className='text-xs text-rose-100/50 hover:text-petal-white transition-colors'>
                             Privacy Policy
                         </Link>
                         <Link href="/terms" className='text-xs text-rose-100/50 hover:text-petal-white transition-colors'>
                             Terms of Use
                         </Link>
+                        <p className='text-xs text-rose-100/50'>
+                            Website by{' '}
+                            <a
+                                href="https://www.wizards.co.in"
+                                target="_blank"
+                                rel="noopener"
+                                className='text-rose-100/80 underline underline-offset-2 hover:text-petal-white transition-colors'
+                            >
+                                Wizards Next LLP
+                            </a>
+                        </p>
                     </div>
                 </div>
             </Wrapper>
