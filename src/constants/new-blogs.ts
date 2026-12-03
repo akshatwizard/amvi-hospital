@@ -6,6 +6,180 @@ import type { Blog } from "./blogs"
 // "best/leading/trusted" claims, success rates, patient numbers or testimonials.
 export const newBlogs: Blog[] = [
     {
+        slug: "fibroid-surgery-types-recovery-cost-pregnancy",
+        title: "Fibroid Surgery: Types, Recovery, Cost and Pregnancy After Surgery",
+        excerpt:
+            "Who needs fibroid surgery, the types of surgery, how laparoscopic surgery works, recovery, what decides the cost in Hyderabad, and pregnancy after surgery.",
+        category: "Women's Health",
+        date: "December 3, 2026",
+        readTime: "10 min read",
+        image: "/images/blog/fibroid-surgery-types-recovery-cost-pregnancy.webp",
+        published: true,
+        sections: [
+            {
+                heading: "When a scan shows fibroids",
+                paragraphs: [
+                    "Many women hear the word “fibroid” for the first time during a routine scan. Some are told to wait and watch. Others are told they may need surgery, and that is when the worry starts. Will it hurt? How long will recovery take? Can I still have a baby? And what will the fibroid surgery cost?",
+                    "This blog answers these questions in simple words. It explains who needs surgery, the different types of fibroid surgery, how laparoscopic fibroid surgery works, and what to expect when you plan a pregnancy afterwards.",
+                ],
+            },
+            {
+                heading: "What are uterine fibroids and when is surgery needed?",
+                paragraphs: [
+                    "Uterine fibroids are growths that form in or around the womb (uterus). They are made of muscle and tissue. Most of them are not cancer, and many women have fibroids without ever knowing it. Fibroids can be as small as a seed or as big as a fruit, and a woman may have just one or several.",
+                    "Here is the good news. If your fibroids do not trouble you, you may not need surgery at all. Your doctor may simply ask you to come for regular check-ups and scans to see if they are growing.",
+                    "Surgery is usually discussed when fibroids cause problems such as:",
+                ],
+                bullets: [
+                    "Heavy periods that soak through pads again and again",
+                    "Bleeding between periods",
+                    "Pain or a heavy feeling in the lower belly",
+                    "Passing urine very often",
+                    "Trouble emptying the bladder fully",
+                    "Difficulty getting pregnant, or repeated miscarriages",
+                ],
+                after: [
+                    "Heavy bleeding over a long time can also lead to weakness and low blood levels, so please do not ignore it. Fibroids can sometimes raise the risk of miscarriage or problems during pregnancy, which is why women planning a baby often talk to their doctor about removing them first.",
+                    "Surgery is not the only path. Some women are helped with medicines that lessen pain and bleeding, and there are other procedures too. Your gynaecologist will look at the size, number and position of your fibroids, your age, and your plans for a family before suggesting what suits you. You can read more about [uterine fibroids](/gynaecology/uterine-fibroids) and the [treatment options for fibroids](/blog/fibroid-treatment-options).",
+                ],
+            },
+            {
+                heading: "Types of fibroid surgery",
+                paragraphs: [
+                    "There are two main types of fibroid surgery. Which one is right for you depends on how big your fibroids are, how many there are, where they sit in the womb, and whether you want children in the future.",
+                    "**Myomectomy.** In this surgery, only the fibroids are removed and the womb is kept. This is the usual choice for women who wish to have a baby later or who simply want to keep their uterus. Fibroids that are removed do not grow back, but new ones can form over time. Read more about [myomectomy](/laparoscopy/myomectomy).",
+                    "A myomectomy can be done in three ways:",
+                ],
+                bullets: [
+                    "**Hysteroscopic myomectomy:** A thin, lighted tube is passed through the vagina into the womb. No cut is made on the belly. It works for small fibroids that grow towards the inside of the womb, and many women go home the same day. See [operative hysteroscopy](/laparoscopy/operative-hysteroscopy).",
+                    "**Laparoscopic myomectomy:** Also called keyhole surgery. A few small cuts are made on the belly, and the fibroids are taken out with a camera and fine instruments.",
+                    "**Abdominal myomectomy:** A larger cut is made on the lower belly. This is often chosen for very large fibroids or when there are many of them. Recovery takes longer, and the scar is bigger.",
+                ],
+                after: [
+                    "**Hysterectomy.** This surgery removes the womb, sometimes with the cervix and, in some cases, the ovaries. It may be advised when fibroids are large or many, symptoms are severe, and a woman does not plan to have children. It is the only treatment that stops fibroids from coming back, but after it a woman cannot carry a pregnancy. This is a big decision, so your doctor will counsel you fully before it is planned. A hysterectomy can also be done through the belly, through the vagina, or by keyhole. Read more about [hysterectomy](/laparoscopy/hysterectomy).",
+                    "**A note on endometrial ablation.** This is not fibroid removal, but you may hear about it. It treats the lining of the womb to reduce heavy bleeding. It does not take out the fibroids, and it is not meant for women who want to get pregnant in the future.",
+                    "If you also have pain during periods and wonder whether it could be something else, you can read our blog on [endometriosis symptoms, causes and treatment](/blog/endometriosis-symptoms-causes-treatment), since both conditions can cause similar complaints.",
+                ],
+            },
+            {
+                heading: "Laparoscopic fibroid surgery: how it works",
+                paragraphs: [
+                    "Laparoscopic fibroid surgery is one of the most common ways to remove fibroids today. It is done under general anaesthesia, which means you will be asleep and will feel no pain during the operation.",
+                    "This is how it usually goes:",
+                ],
+                bullets: [
+                    "**Step 1.** The surgeon makes a few very small cuts on the belly.",
+                    "**Step 2.** A thin tube with a camera, called a laparoscope, is passed in. It shows a clear, enlarged view of the womb on a screen.",
+                    "**Step 3.** Fine instruments are passed through the other small cuts. The surgeon removes the fibroids from the womb wall and then repairs the womb with stitches.",
+                    "**Step 4.** The fibroids are taken out through the small cuts, sometimes after being cut into smaller pieces.",
+                ],
+                after: [
+                    "Why do many women prefer this method? Because the cuts are small, there is usually less pain, less blood loss and a shorter stay in the hospital compared to open surgery. Most women get back to light daily work sooner. The scars are also small, which matters to many women.",
+                    "In some cases, the surgeon may use robotic-assisted keyhole surgery. Here the surgeon sits at a console and controls the instruments with the help of a robotic system. It gives a magnified view and very steady hand movement, which can help in careful work inside the pelvis. Whether this is suitable depends on your case.",
+                    "Laparoscopic surgery is not right for everyone. If fibroids are very large or very many, your doctor may suggest open surgery for safety. The choice is always made after proper tests and a scan.",
+                    "At AMVI Hospitals, you can read more about [robotic and laparoscopic surgery](/laparoscopy) and the wider [gynaecology services](/gynaecology) offered by the team.",
+                ],
+            },
+            {
+                heading: "Risks and recovery after fibroid surgery",
+                paragraphs: [
+                    "Every surgery has some risk, and fibroid surgery is no different. Your doctor will explain these to you before you decide. Possible risks include bleeding, infection, scar tissue forming inside the belly, injury to nearby organs such as the bladder or bowel, and, rarely, the need for a bigger surgery than planned. Fibroids can also come back in some women, and a repeat procedure may be needed later. Keyhole surgery generally carries fewer problems than open surgery.",
+                    "Recovery depends on the type of surgery:",
+                ],
+                bullets: [
+                    "**After hysteroscopy:** Many women go home the same day and return to routine work in a few days.",
+                    "**After laparoscopic surgery:** You may stay in the hospital for a day or so. Most women feel better within a couple of weeks, though your doctor will tell you when to start heavier work.",
+                    "**After open surgery:** The hospital stay is longer, and full recovery can take several weeks.",
+                ],
+                after: [
+                    "Some things help your body heal. Rest well, eat simple and nourishing food, drink enough water, and walk a little every day as advised. Avoid lifting heavy things until your doctor allows it. Please call your doctor if you have fever, strong pain, heavy bleeding, pus from the cut, or trouble passing urine.",
+                ],
+            },
+            {
+                heading: "After fibroid surgery, when can I get pregnant?",
+                paragraphs: [
+                    "This is one of the most common questions women ask, and it is a very fair one.",
+                    "If you have had a myomectomy, you can usually try for a baby in the future, but you will need to wait for the womb to heal fully. Many doctors advise waiting for some months, often around three months or more. The wait can be longer if the fibroids were deep in the womb wall or if the womb needed many stitches. Your surgeon is the best person to tell you the right time, because it depends on how your surgery went.",
+                    "Please keep these points in mind:",
+                ],
+                bullets: [
+                    "Do not try to conceive before your doctor says it is safe. A womb that has not healed well can face problems during pregnancy.",
+                    "Some women who had deeper fibroid surgery may be advised to deliver by caesarean section to protect the womb scar. Your doctor will guide you on this when the time comes.",
+                    "After a hysterectomy, pregnancy is not possible because the womb is removed.",
+                    "After endometrial ablation, pregnancy is not advised, and you should use birth control.",
+                ],
+                after: [
+                    "If you have been trying to conceive for a long time, or you are over thirty-five and have tried for six months, it is wise to meet a fertility specialist. Fibroids are only one possible reason for delay. You can learn about [fertility and infertility care at AMVI Hospitals](/infertility) on the website.",
+                ],
+            },
+            {
+                heading: "Fibroid surgery cost in Hyderabad: what decides the price",
+                paragraphs: [
+                    "Many women search for “fibroid surgery cost” before they even book a visit. The honest answer is that there is no single fixed price, because every patient's case is different. The final cost depends on a few things:",
+                ],
+                bullets: [
+                    "**The type of surgery:** Hysteroscopy, laparoscopic surgery, open surgery and hysterectomy are all priced differently.",
+                    "**The size, number and position of the fibroids:** A complex case takes more time and planning.",
+                    "**The tests you need:** Blood tests, scans and other checks before surgery.",
+                    "**The kind of room and the length of your hospital stay.**",
+                    "**Medicines and follow-up visits.**",
+                    "**Your health condition,** such as low blood levels or other illnesses that need extra care.",
+                ],
+                after: [
+                    "The best way to know the likely cost is to meet the doctor, get your scan reviewed, and ask for a clear estimate once the plan is decided. A good hospital will explain the charges plainly before the surgery, so there are no surprises later. You can [book an appointment](/contact) to discuss your case and ask about costs.",
+                ],
+            },
+            {
+                heading: "When should you see a doctor?",
+                paragraphs: ["Please meet a gynaecologist if you notice:"],
+                bullets: [
+                    "Very heavy or long periods",
+                    "Bleeding between periods",
+                    "Pain or pressure in the lower belly",
+                    "Passing urine often or feeling that the bladder does not empty",
+                    "Trouble getting pregnant, or more than one miscarriage",
+                ],
+                after: ["Fibroids are common and treatable. The earlier you get checked, the more choices you usually have."],
+            },
+            {
+                heading: "Fibroid care at AMVI Hospitals, Hyderabad",
+                paragraphs: [
+                    "At AMVI Hospitals, fibroid surgery is planned and performed by Dr. Shaivalini Kamarapu, a gynaecologist, fertility specialist and robotic surgeon, and her team. If you are looking for a gynaecologist for fibroid surgery in Hyderabad, you can book a consultation at our Puppalaguda or Attapur branch to understand your options in a calm and clear way.",
+                    "Read more [about our doctors](/about/doctors), or visit the [AMVI Hospitals home page](/) to know more about the hospital.",
+                ],
+                after: [
+                    "Disclaimer: This blog is meant for general awareness only. It is not a substitute for medical advice, diagnosis or treatment. The right treatment differs from person to person. Please consult a qualified doctor for advice about your own health.",
+                ],
+            },
+        ],
+        faqs: [
+            {
+                question: "Is fibroid surgery always needed?",
+                answer: "No. If fibroids are small and do not cause problems, your doctor may only advise regular check-ups. Surgery is considered when symptoms are troublesome or when fibroids affect fertility.",
+            },
+            {
+                question: "What is laparoscopic fibroid surgery?",
+                answer: "It is keyhole surgery in which fibroids are removed through a few small cuts on the belly, using a camera and fine instruments. It usually means less pain and a quicker recovery than open surgery.",
+            },
+            {
+                question: "After fibroid surgery, when can I get pregnant?",
+                answer: "This depends on the surgery you had. Many doctors advise waiting for some months so the womb can heal, often three months or more. Your surgeon will give you the right time for your case.",
+            },
+            {
+                question: "Can fibroids come back after surgery?",
+                answer: "Fibroids that are removed do not grow back, but new ones can form later in some women.",
+            },
+            {
+                question: "What decides the fibroid surgery cost?",
+                answer: "The type of surgery, the size and number of fibroids, tests, hospital stay, medicines and your overall health all play a part. A doctor can give you a clear estimate after examining you.",
+            },
+            {
+                question: "Will I still have periods after myomectomy?",
+                answer: "Yes. The womb is kept in a myomectomy, so periods usually continue. After a hysterectomy, periods stop.",
+            },
+        ],
+    },
+    {
         slug: "endometriosis-symptoms-causes-treatment",
         title: "Endometriosis: Meaning, Symptoms, Causes and Treatment Options",
         excerpt:

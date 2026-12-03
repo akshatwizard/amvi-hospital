@@ -1,6 +1,7 @@
 // Shorter titles for Google results, used when a post's on-page title (kept the
 // same as on the old website) is too long to show in full in search results.
 export const blogSeoTitles: Record<string, string> = {
+    "fibroid-surgery-types-recovery-cost-pregnancy": "Fibroid Surgery: Recovery, Cost & Pregnancy",
     "endometriosis-symptoms-causes-treatment": "Endometriosis: Symptoms, Causes & Treatment",
     "amh-test-ovarian-reserve": "AMH Test and Ovarian Reserve: What Results Mean",
     "thyroid-problems-and-fertility": "How Thyroid Problems Affect Fertility & Pregnancy",
