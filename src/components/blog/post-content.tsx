@@ -70,6 +70,30 @@ export default function BlogPostContent({ blog }: { blog: Blog }) {
                                             ))}
                                         </ul>
                                     )}
+                                    {section.table && (
+                                        <div className='overflow-x-auto rounded-2xl border border-rose-100'>
+                                            <table className='w-full text-left text-sm md:text-base'>
+                                                <thead className='bg-rose-50'>
+                                                    <tr>
+                                                        {section.table.headers.map((h) => (
+                                                            <th key={h} scope='col' className='px-3 md:px-4 py-3 font-semibold text-plum-ink align-top'>{h}</th>
+                                                        ))}
+                                                    </tr>
+                                                </thead>
+                                                <tbody>
+                                                    {section.table.rows.map((row, r) => (
+                                                        <tr key={r} className='border-t border-rose-100'>
+                                                            {row.map((cell, c) => (
+                                                                <td key={c} className={`px-3 md:px-4 py-3 align-top leading-relaxed ${c === 0 ? 'font-semibold text-plum-ink w-1/3' : 'text-warm-slate'}`}>
+                                                                    <RichText text={cell} />
+                                                                </td>
+                                                            ))}
+                                                        </tr>
+                                                    ))}
+                                                </tbody>
+                                            </table>
+                                        </div>
+                                    )}
                                     {section.after?.map((p, j) => (
                                         <p key={`a${j}`} className='text-sm md:text-base text-warm-slate leading-relaxed'><RichText text={p} /></p>
                                     ))}

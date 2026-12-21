@@ -6,6 +6,205 @@ import type { Blog } from "./blogs"
 // "best/leading/trusted" claims, success rates, patient numbers or testimonials.
 export const newBlogs: Blog[] = [
     {
+        slug: "high-risk-pregnancy-meaning-types-symptoms-care",
+        title: "High Risk Pregnancy: Meaning, Types, Symptoms and Care",
+        excerpt:
+            "What a high risk pregnancy means, the common types and conditions, preeclampsia, warning signs to watch for, and how doctors care for mother and baby.",
+        category: "Maternity",
+        date: "December 21, 2026",
+        readTime: "10 min read",
+        image: "/images/blog/high-risk-pregnancy-meaning-types-symptoms-care.webp",
+        published: true,
+        sections: [
+            {
+                heading: "Heard the words “high risk”?",
+                paragraphs: [
+                    "The moment a doctor says “your pregnancy is high risk,” many women feel their heart sink. Your mind may jump to the worst. Please take a deep breath. A high risk label does not mean something will go wrong. It only means you and your baby need a little more care and a closer watch.",
+                    "In this blog, we explain high risk pregnancy in simple words. You will read the high risk pregnancy definition, the common types, a simple chart of conditions, the warning signs, what preeclampsia is, and how doctors take care of mothers in such cases.",
+                ],
+            },
+            {
+                heading: "What is a high risk pregnancy? Meaning and definition",
+                paragraphs: [
+                    "Let us start with the basic question: what is high risk pregnancy?",
+                    "Every pregnancy has some risk. But a pregnancy is called high risk when the mother, the baby, or both have a higher chance of facing a problem than most other pregnancies. The cause may be a health condition you already had before pregnancy, a problem that starts during pregnancy, your age, or certain habits.",
+                    "Here are some important points to keep in mind:",
+                ],
+                bullets: [
+                    "A high risk pregnancy is not a sure sign of trouble. Many women with high risk pregnancies have a safe delivery and a healthy baby.",
+                    "Some pregnancies are high risk from the very first day. Others become high risk later, when a new problem shows up.",
+                    "The label helps your doctor plan better. It means more check-ups, more scans, and more attention, so that small problems are caught early.",
+                    "Age plays a part, but it is not the only thing. Women who are older than thirty-five or younger than seventeen are watched more closely. Still, a doctor looks at your whole health picture, not just your age.",
+                ],
+                after: [
+                    "So, the high risk pregnancy definition in plain words is this: it is a pregnancy that needs extra care because of a higher chance of problems for the mother or the baby.",
+                ],
+            },
+            {
+                heading: "Types of high risk pregnancy and common conditions",
+                paragraphs: [
+                    "There is no single type. Doctors usually think of high risk pregnancy in three broad groups.",
+                    "**1. Health problems you had before pregnancy.** These are conditions that were already there before you conceived.",
+                    "**2. Problems that begin during pregnancy.** These show up after the pregnancy starts.",
+                    "**3. Lifestyle and other factors.** These include smoking, alcohol, drug use, or contact with harmful substances, along with very young or older age.",
+                    "Here is a simple high risk pregnancy chart to help you see the list of high risk pregnancy conditions at a glance:",
+                ],
+                table: {
+                    headers: ["Group", "Common conditions"],
+                    rows: [
+                        [
+                            "Health problems before pregnancy",
+                            "Diabetes, high blood pressure, [thyroid problems](/blog/thyroid-problems-and-fertility), kidney disease, fibroids, [polycystic ovary problems (PCOS)](/blog/can-i-get-pregnant-with-pcos), obesity, blood clotting problems, autoimmune diseases such as lupus, and some mental health conditions such as depression",
+                        ],
+                        [
+                            "Problems that start in pregnancy",
+                            "Gestational diabetes, high blood pressure in pregnancy, preeclampsia, a low-lying or loosened placenta, too much or too little water around the baby, a baby with low weight",
+                        ],
+                        [
+                            "Pregnancy with special history",
+                            "[Twins or more babies](/maternity/twins-triplets), earlier early delivery, earlier miscarriage or other trouble in past pregnancies",
+                        ],
+                        ["Lifestyle and age", "Smoking, alcohol, drugs, being older than thirty-five or younger than seventeen"],
+                    ],
+                },
+                after: [
+                    "This is not the full list. Your doctor may call your pregnancy high risk for other reasons too. If you have fibroids, you can read more about them in our blog on [fibroid surgery, recovery and pregnancy after surgery](/blog/fibroid-surgery-types-recovery-cost-pregnancy). And if you have had a long wait to conceive, you may like to know about [fertility care at AMVI Hospitals](/infertility), because pregnancies that come after fertility treatment, especially with twins, are often watched more closely.",
+                ],
+            },
+            {
+                heading: "Preeclampsia: a condition every mother should know",
+                paragraphs: [
+                    "Among all the problems that can happen in pregnancy, preeclampsia is one of the most talked about, and for a good reason.",
+                    "**What is preeclampsia?** It is a condition where a woman's blood pressure rises during pregnancy, usually after the middle of pregnancy. It may also affect other parts of the body, such as the kidneys and the liver. If it is not found and treated, it can become serious for both mother and baby. In its severe form, it can lead to fits, which are called eclampsia.",
+                    "**Signs to watch for:**",
+                ],
+                bullets: [
+                    "Sudden swelling of the face, hands or feet",
+                    "A strong headache that does not go away",
+                    "Blurred vision or seeing spots",
+                    "Pain in the upper belly, mostly on the right side",
+                    "Feeling very sick or vomiting more than usual morning sickness",
+                    "Quick weight gain in a short time",
+                ],
+                after: [
+                    "The tricky part is that many women feel no symptoms at first. This is why every pregnant woman needs her blood pressure checked at each visit. A simple reading in the clinic can catch the problem early.",
+                    "Women who already have high blood pressure, diabetes or kidney problems, women expecting twins, and women who had preeclampsia in an earlier pregnancy are watched more carefully. If your doctor finds the condition early, regular monitoring and medicines may help keep it under control. In some cases, doctors may advise an early delivery to keep the mother and baby safe. This decision is always taken after careful checking.",
+                ],
+            },
+            {
+                heading: "High risk pregnancy symptoms: warning signs you should not ignore",
+                paragraphs: [
+                    "Here is something important. A high risk pregnancy does not always show signs. Some women feel perfectly well. But some signs need quick attention in any pregnancy, whether low risk or high risk.",
+                    "Please speak to your doctor right away if you notice:",
+                ],
+                bullets: [
+                    "Pain in the belly that does not go away",
+                    "Bleeding from the vagina, or more discharge than normal",
+                    "Leaking of water from the vagina",
+                    "Baby moving less or stopping movement",
+                    "Chest pain, a racing heartbeat, or trouble in breathing",
+                    "Dizziness or fainting",
+                    "Strong headache or blurred vision",
+                    "Swelling, redness or pain in the face or legs",
+                    "Fever or chills",
+                    "Very strong tiredness",
+                    "Vomiting that is much worse than normal morning sickness",
+                    "Feeling very low, hopeless, or thinking of harming yourself",
+                ],
+                after: [
+                    "If you feel something is not right, trust that feeling. It is always better to call and ask than to wait and worry. Even after delivery, some problems can appear for a few weeks, so keep paying attention to your health in that time as well.",
+                ],
+            },
+            {
+                heading: "How a high risk pregnancy is checked and managed",
+                paragraphs: [
+                    "The best step you can take is to start prenatal care as soon as you know you are pregnant. If possible, meet your doctor even before you plan a baby. This is called [pre-pregnancy counselling](/maternity/pre-pregnancy-counselling). It helps your doctor check long-term health problems, review your medicines, and tell you what to fix before you conceive.",
+                    "During pregnancy, a high risk pregnancy doctor may plan:",
+                ],
+                bullets: [
+                    "**More frequent visits:** You may need to come more often than in a usual pregnancy.",
+                    "**Blood and urine tests:** These check your health and look for signs of certain conditions in the baby.",
+                    "**More ultrasound scans:** Scans show how the baby is growing and whether the placenta and water around the baby are fine. Women with high risk pregnancies often need more scans than others.",
+                    "**Baby heartbeat and well-being checks:** Special tests may be done to see how the baby is doing.",
+                    "**Blood pressure and sugar checks at home:** Your doctor may ask you to note these at home and bring the readings.",
+                    "**Careful review of medicines:** Some medicines used for long-term illnesses need changes during pregnancy. Please never stop or start any medicine on your own.",
+                    "**Help from other specialists:** If needed, you may be asked to meet a physician, a diabetes doctor or another expert along with your gynaecologist.",
+                ],
+                after: [
+                    "When it comes to delivery, the plan depends on you and your baby's condition. Many women with high risk pregnancies still have a [normal delivery](/maternity/delivery/normal). In some cases, a [caesarean birth](/maternity/delivery/cesarean) or an earlier delivery may be advised if there are signs that waiting is unsafe. Your doctor will explain the reasons clearly.",
+                    "You can read more about [maternity care at AMVI Hospitals](/maternity), which covers pregnancy care from the planning stage through delivery, and about our [high-risk pregnancy care](/maternity/high-risk-pregnancy).",
+                ],
+            },
+            {
+                heading: "Staying calm and healthy during a high risk pregnancy",
+                paragraphs: [
+                    "Fear and worry are natural when you hear the words “high risk.” But stress is also something you can work on. Here are some simple things that may help:",
+                ],
+                bullets: [
+                    "**Go to every visit and scan.** Regular check-ups are one of the best things you can do for a safe pregnancy.",
+                    "**Ask questions.** If you do not understand something, ask again. A good doctor will always explain.",
+                    "**Eat simple, healthy food.** Include fruits, vegetables, pulses, milk products and enough water, unless your doctor has given you a special diet.",
+                    "**Rest well and stay gently active.** Short walks may help, if your doctor agrees.",
+                    "**Say no to smoking, alcohol and drugs.** They can harm the baby.",
+                    "**Take only the medicines your doctor has told you to take.** This includes herbal and over-the-counter ones.",
+                    "**Lean on your family.** Talk to someone close to you about your feelings. Share your fears with your partner, mother or a friend.",
+                    "**Take care of your mind.** Breathing exercises, light prayer or meditation, and doing things you enjoy can calm the mind. If you feel low for many days, tell your doctor.",
+                ],
+                after: [
+                    "Can you still go to work? Many women can continue work and normal routine during a high risk pregnancy. But it depends on your condition, so please check with your doctor.",
+                    "Also, a high risk pregnancy may raise some health risks later in life, such as high blood pressure or sugar. That is why follow-up after delivery matters too. And if you plan another baby, do speak to your doctor first.",
+                ],
+            },
+            {
+                heading: "When should you see a doctor?",
+                paragraphs: ["Please book a visit with a gynaecologist:"],
+                bullets: [
+                    "If you are planning a pregnancy and have a long-term health condition",
+                    "As soon as you know you are pregnant, if you are older than thirty-five, younger than seventeen, or expecting twins",
+                    "If you had a problem in an earlier pregnancy, such as early delivery, preeclampsia or miscarriage",
+                    "If you notice any of the warning signs listed above",
+                ],
+                after: ["Early care gives you more choices and more peace of mind."],
+            },
+            {
+                heading: "High risk pregnancy care at AMVI Hospitals, Hyderabad",
+                paragraphs: [
+                    "At AMVI Hospitals, pregnancy care, including high risk pregnancies, is provided by Dr. Shaivalini Kamarapu, an obstetrician, gynaecologist and fertility specialist, and her team. If you are looking for a high risk pregnancy doctor in Hyderabad, you can book a consultation at our Puppalaguda or Attapur branch to talk about your health, your concerns and your options for pregnancy care.",
+                    "Read more [about our doctors](/about/doctors), explore the [gynaecology services](/gynaecology), [book an appointment](/contact), or visit the [AMVI Hospitals home page](/).",
+                ],
+                after: [
+                    "Disclaimer: This blog is meant for general awareness only. It is not a substitute for medical advice, diagnosis or treatment. The right care differs from person to person. Please consult a qualified doctor for advice about your own health.",
+                ],
+            },
+        ],
+        faqs: [
+            {
+                question: "What is a high risk pregnancy in simple words?",
+                answer: "It is a pregnancy in which the mother, the baby, or both have a higher chance of facing a health problem, so more care and closer watching are needed.",
+            },
+            {
+                question: "What are the common types of high risk pregnancy?",
+                answer: "They can be grouped into health problems before pregnancy, problems that start during pregnancy, and lifestyle or age-related factors. Examples include diabetes, high blood pressure, twins, and preeclampsia.",
+            },
+            {
+                question: "What is preeclampsia?",
+                answer: "It is a condition in which blood pressure rises during pregnancy and may affect organs such as the kidneys. It needs regular checking and care from a doctor.",
+            },
+            {
+                question: "What are the main high risk pregnancy symptoms?",
+                answer: "Pain in the belly that does not settle, bleeding, less baby movement, strong headache, blurred vision, swelling of the face or legs, and trouble breathing need quick attention.",
+            },
+            {
+                question: "Can I have a normal delivery with a high risk pregnancy?",
+                answer: "In many cases, yes. The mode of delivery depends on your health and your baby's condition. Your doctor will guide you.",
+            },
+            {
+                question: "Does a high risk pregnancy always end badly?",
+                answer: "No. Many women with high risk pregnancies have a safe delivery and a healthy baby, with the right care and regular check-ups.",
+            },
+        ],
+    },
+    {
         slug: "adenomyosis-symptoms-causes-treatment",
         title: "Adenomyosis: Meaning, Symptoms, Causes and Treatment Options",
         excerpt:

@@ -8,6 +8,8 @@ export interface BlogSection {
     heading: string
     paragraphs: string[]
     bullets?: string[]
+    // Optional table shown after the bullet list (cells may use **bold** and [links](/path))
+    table?: { headers: string[]; rows: string[][] }
     // Optional closing paragraph shown after the bullet list
     after?: string[]
 }
