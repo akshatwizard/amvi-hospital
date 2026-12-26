@@ -6,6 +6,219 @@ import type { Blog } from "./blogs"
 // "best/leading/trusted" claims, success rates, patient numbers or testimonials.
 export const newBlogs: Blog[] = [
     {
+        slug: "normal-delivery-symptoms-tips-stitches-recovery",
+        title: "Normal Delivery: Symptoms, Tips, Stitches and Recovery",
+        excerpt:
+            "Signs that labour is near, pregnancy exercises and tips, pain relief options, stitches after normal delivery, and how to care for yourself afterwards.",
+        category: "Maternity",
+        date: "December 26, 2026",
+        readTime: "11 min read",
+        image: "/images/blog/normal-delivery-symptoms-tips-stitches-recovery.webp",
+        published: true,
+        sections: [
+            {
+                heading: "Two questions every mother-to-be asks",
+                paragraphs: [
+                    "Every pregnant woman has the same two thoughts as her due date comes closer. “How will I know that labour has started?” and “Will it hurt too much?” Many also quietly worry about stitches and about how their body will feel afterwards.",
+                    "These worries are natural, and you are not alone. In this blog, we explain normal delivery in simple words. You will read about the signs of labour, tips for a smooth delivery, pregnancy exercise for normal delivery, painless normal delivery options, stitches after normal delivery, and how to care for your vagina after normal delivery.",
+                ],
+            },
+            {
+                heading: "What is normal delivery?",
+                paragraphs: [
+                    "Normal delivery, also called vaginal delivery, is when a baby is born through the birth canal without an operation. It is the most natural way of giving birth, and many women choose it when their pregnancy is going well.",
+                    "Labour has three stages:",
+                ],
+                bullets: [
+                    "**First stage:** Contractions begin and the mouth of the womb (cervix) slowly opens.",
+                    "**Second stage:** You push, and the baby is born.",
+                    "**Third stage:** The placenta, which fed the baby in the womb, comes out.",
+                ],
+                after: [
+                    "Why do many women and doctors prefer normal delivery when it is safe? Recovery is usually quicker. There is no surgical cut on the belly, so the risk of problems linked to surgery is lower. Mothers can often hold the baby and start feeding soon after birth. The baby also gets a good start, since pressure in the birth canal helps clear fluid from the baby's lungs.",
+                    "But normal delivery is not right for every woman. Your doctor may advise a [caesarean birth](/maternity/delivery/cesarean) if the baby is lying feet first or sideways, if the placenta covers the mouth of the womb, if you are carrying more than one baby in some cases, if the baby shows signs of stress, or if you have certain health problems. A previous caesarean also needs careful thinking before trying a normal birth. If your pregnancy is considered [high risk](/blog/high-risk-pregnancy-meaning-types-symptoms-care), your doctor will plan the safest way for you.",
+                    "The important thing is that the choice is made with your doctor, based on your health and your baby's health, and never on pressure from anyone. You can read more in our blog comparing [normal delivery and C-section](/blog/normal-delivery-vs-c-section).",
+                ],
+            },
+            {
+                heading: "Normal delivery symptoms: signs that labour is near",
+                paragraphs: [
+                    "Knowing the signs can help you stay calm and reach the hospital on time. Here are the common normal delivery symptoms:",
+                ],
+                bullets: [
+                    "**Regular contractions.** These are tightening pains in the belly or back that come at regular gaps, become stronger over time, and do not go away when you rest or change position. This is the clearest sign.",
+                    "**Water breaking.** A gush or slow leak of fluid from the vagina means the bag of water around the baby has opened. Please go to the hospital even if there are no pains yet.",
+                    "**A bloody, jelly-like discharge.** Called the “show,” it means the cervix has started to open. Labour may begin soon, or it may take a few days.",
+                    "**Lower back pain and pressure.** Many women feel a dull ache in the back and heavy pressure in the lower belly as the baby moves down.",
+                    "**Baby dropping lower.** You may find it easier to breathe, but you may need to pass urine more often.",
+                    "**Loose motions or an upset stomach.** Some women have these before labour.",
+                ],
+                after: [
+                    "Sometimes you may feel false labour, also called practice contractions. These come at uneven gaps, are usually mild, and ease with rest, water or a change of position. Real labour pains grow stronger and closer together.",
+                ],
+            },
+            {
+                heading: "When to call your doctor or go to the hospital",
+                paragraphs: ["Please call your doctor or go to the hospital if:"],
+                bullets: [
+                    "Your water breaks",
+                    "Contractions come regularly and become stronger",
+                    "You have bleeding from the vagina",
+                    "Your baby moves less than usual",
+                    "You have a strong headache, blurred vision or swelling of the face",
+                ],
+                after: ["When in doubt, it is always better to call and ask."],
+            },
+            {
+                heading: "Pregnancy exercise for normal delivery",
+                paragraphs: [
+                    "A strong and flexible body can make labour easier. Exercise cannot promise a normal delivery, but it helps your stamina, your breathing and your mood. Please talk to your doctor before starting any exercise, especially if you have a health problem or a high risk pregnancy.",
+                    "**Safe pregnancy exercises that many doctors suggest:**",
+                ],
+                bullets: [
+                    "**Walking.** A gentle walk every day is simple and useful. Start slowly and increase the time as you feel comfortable.",
+                    "**Pelvic floor exercises.** These strengthen the muscles that support your womb, bladder and bowel. Tighten the muscles you use to stop passing urine, hold for a few seconds, and then relax. Repeat several times through the day. These also help your vagina recover after birth.",
+                    "**Deep breathing.** Slow breaths in through the nose and out through the mouth help you stay calm during contractions.",
+                    "**Butterfly pose.** Sit on the floor with the soles of your feet together and your knees falling out to the sides. It gently opens the hips.",
+                    "**Supported squats.** Holding a sturdy chair or a wall, bend your knees slowly as if sitting down. This can help open the pelvis.",
+                    "**Prenatal yoga.** Classes meant for pregnant women improve flexibility and calm the mind. Please learn from a trained teacher.",
+                ],
+                after: [
+                    "Avoid exercises that need you to lie flat on your back for a long time, jerky movements, heavy lifting, or anything that causes pain or dizziness. Stop and call your doctor if you have bleeding, leaking fluid, or strong pain. You can find more ideas in our blog on [birthing exercises for normal delivery](/blog/birthing-exercises-for-normal-delivery).",
+                ],
+            },
+            {
+                heading: "More normal delivery tips",
+                paragraphs: [],
+                bullets: [
+                    "**Go for every check-up and scan.** Regular visits help your doctor spot problems early.",
+                    "**Eat simple, healthy food.** Include vegetables, fruits, pulses, milk products and enough water.",
+                    "**Learn about labour.** Attend a childbirth class with your partner if you can. Knowing what to expect lowers fear.",
+                    "**Make a simple birth plan.** Share your wishes with your doctor, such as who you want near you, and how you would like to manage pain.",
+                    "**Pack your hospital bag early.** Keep your papers, clothes, sanitary pads and baby items ready.",
+                    "**Keep someone close to you.** Support from a partner, mother or friend makes a real difference.",
+                    "**Rest and sleep well.** You will need your energy.",
+                    "**Stay calm.** Fear tightens the body. Slow breathing, soft music and a positive mind help.",
+                ],
+                after: [
+                    "If you are concerned about conditions that can affect delivery, you may also like to read our blog on [fibroid surgery, recovery and pregnancy after surgery](/blog/fibroid-surgery-types-recovery-cost-pregnancy).",
+                ],
+            },
+            {
+                heading: "Pain relief during normal delivery: your options",
+                paragraphs: [
+                    "Labour pains can be strong, and it is completely fine to want help with them. Pain relief does not mean you feel nothing at all. It means contractions can feel easier to bear, while you stay awake and take part in the birth.",
+                    "**Common ways to ease labour pain:**",
+                ],
+                bullets: [
+                    "**Epidural pain relief.** A trained doctor gives medicine through a thin tube placed in your lower back. It numbs the lower body and lessens pain, while you stay awake. It is one of the most common ways of making labour more comfortable. Your doctor will tell you whether it is suitable for you, and will explain possible side effects.",
+                    "**Gas for inhaling.** In some hospitals, a mix of gas is breathed in through a mask to take the edge off the pain.",
+                    "**Natural comfort methods.** Breathing exercises, massage, a warm shower, changing positions, sitting on a birthing ball, and having a loved one with you all help.",
+                ],
+                after: [
+                    "Which choice suits you depends on your health, how labour is going, and what is available at the hospital. It is wise to discuss pain relief with your doctor during your check-ups, not when you are in the middle of labour. You can read about [painless delivery](/maternity/delivery/painless) and [maternity care at AMVI Hospitals](/maternity), which covers pregnancy care, normal delivery and pain relief options.",
+                ],
+            },
+            {
+                heading: "Normal delivery stitches: what to expect",
+                paragraphs: [
+                    "Many women ask about stitches after normal delivery, and it is good to talk about this openly.",
+                    "**Why are stitches needed?** During birth, the skin and muscle between the vagina and the back passage may tear a little, as the baby comes through. Sometimes the doctor makes a small, planned cut to widen the opening. This is called an episiotomy. It is not done for every woman, but only when needed, for example if the baby needs to be born quickly or the tear looks likely to be bad. The area is numbed with medicine before stitches are placed, so you should not feel pain during stitching.",
+                    "**What kind of stitches are used?** Usually, they are dissolving stitches that melt away on their own as you heal. You do not need to go back to have them taken out.",
+                    "**How long does it take to heal?** Most women feel better in a couple of weeks, though the area may stay a little tender for longer. Healing is different for each woman, and a bigger tear may take more time.",
+                    "**How to care for stitches:**",
+                ],
+                bullets: [
+                    "Wash the area with clean, warm water after passing urine or stool. Gently pat dry from front to back.",
+                    "Change your sanitary pad often.",
+                    "Sit on a soft cushion or lie on your side if sitting hurts.",
+                    "A warm sitz bath, which means sitting in a few inches of warm water, may ease discomfort. A cold pack wrapped in cloth may also help in the first days.",
+                    "Take the pain medicine your doctor has prescribed, and only that.",
+                    "Eat fibre-rich food and drink plenty of water, so that passing stool is easy and you do not strain.",
+                    "When you cough, sneeze or pass stool, hold a clean pad gently against the stitches for support.",
+                ],
+                after: [
+                    "**Call your doctor if you notice** fever, a bad-smelling discharge, increasing pain, redness or swelling around the stitches, pus from the area, or stitches that seem to be opening.",
+                ],
+            },
+            {
+                heading: "Vagina after normal delivery: recovery and care",
+                paragraphs: [
+                    "Your body has done something amazing, and it needs time to heal. Here is what many women notice in the vagina after normal delivery:",
+                ],
+                bullets: [
+                    "**Soreness and swelling.** The area feels stretched, tender or bruised for some days.",
+                    "**Bleeding.** A flow called lochia is normal for several weeks. It starts heavy and red, and slowly turns lighter and paler. Soaking pads very quickly, or passing large clots, is not normal. Please call your doctor.",
+                    "**A looser feeling.** The vagina is stretched during birth, and it feels softer or wider at first. In most women, the muscles regain much of their tone over time, especially with pelvic floor exercises.",
+                    "**Dryness.** If you are breastfeeding, low hormone levels can cause dryness. A doctor-approved lubricant can help.",
+                    "**Passing urine.** A small leak while coughing or laughing is common at first. Pelvic floor exercises help. If it carries on, tell your doctor.",
+                ],
+            },
+            {
+                heading: "Tips for healing after normal delivery",
+                paragraphs: [],
+                bullets: [
+                    "Start gentle pelvic floor exercises once your doctor says it is fine.",
+                    "Rest as much as you can. Let family members help with chores.",
+                    "Eat well, with enough protein, iron and fibre. Drink plenty of water.",
+                    "Walk lightly, and avoid heavy lifting for the first few weeks.",
+                    "Do not put anything inside the vagina, such as tampons, and avoid sex until your doctor says you are healed. Many doctors advise waiting for around six weeks, but this depends on how you heal.",
+                    "Go for your follow-up visit. Use it to ask about birth control, feeding and any worry you have.",
+                ],
+                after: [
+                    "Your emotions also need care. Feeling low or teary in the first days is common. But if sadness, worry or hopelessness lasts longer than two weeks, or if you feel unable to look after yourself or your baby, please speak to your doctor or a family member right away. Help is available.",
+                ],
+            },
+            {
+                heading: "When should you see a doctor?",
+                paragraphs: ["Please meet a gynaecologist:"],
+                bullets: [
+                    "As soon as you know you are pregnant, to begin regular care",
+                    "If you wish to talk about normal delivery, pain relief options or caesarean birth",
+                    "If you have a health problem such as high blood pressure, diabetes or thyroid trouble",
+                    "If you had a caesarean before and wish to plan your next birth",
+                    "If you notice any warning signs in pregnancy or after delivery",
+                ],
+            },
+            {
+                heading: "Normal delivery care at AMVI Hospitals, Hyderabad",
+                paragraphs: [
+                    "At AMVI Hospitals, pregnancy and delivery care is provided by Dr. Shaivalini Kamarapu, an obstetrician, gynaecologist and fertility specialist, and her team. If you are looking for a gynaecologist for normal delivery in Hyderabad, you can book a consultation at our Puppalaguda or Attapur branch to discuss your pregnancy and your birth options calmly and clearly.",
+                    "Read more about [normal delivery at AMVI Hospitals](/maternity/delivery/normal) and [our doctors](/about/doctors), explore the [gynaecology services](/gynaecology), [book an appointment](/contact), or visit the [AMVI Hospitals home page](/).",
+                ],
+                after: [
+                    "Disclaimer: This blog is meant for general awareness only. It is not a substitute for medical advice, diagnosis or treatment. The right care and the way of delivery differ from person to person. Please consult a qualified doctor for advice about your own health.",
+                ],
+            },
+        ],
+        faqs: [
+            {
+                question: "What are the first normal delivery symptoms?",
+                answer: "Regular contractions that get stronger, water breaking, a bloody jelly-like discharge, and back pain with lower belly pressure are common first signs.",
+            },
+            {
+                question: "What pain relief options are there during normal delivery?",
+                answer: "Options include epidural pain relief, inhaled gas, and natural methods such as breathing, massage and changing positions. Your doctor can tell you what suits you.",
+            },
+            {
+                question: "Are stitches always needed in normal delivery?",
+                answer: "Not always. Stitches are placed only when there is a tear or when a small cut was needed. Many are done with dissolving thread.",
+            },
+            {
+                question: "How long do normal delivery stitches take to heal?",
+                answer: "Many women feel better in a couple of weeks, but full healing can take longer. It differs from woman to woman.",
+            },
+            {
+                question: "Which pregnancy exercise for normal delivery is safe?",
+                answer: "Walking, pelvic floor exercises, deep breathing and prenatal yoga are commonly suggested. Please check with your doctor before starting.",
+            },
+            {
+                question: "When can I have sex after normal delivery?",
+                answer: "Many doctors advise waiting till around six weeks and until you feel healed. Your doctor will guide you at your follow-up visit.",
+            },
+        ],
+    },
+    {
         slug: "high-risk-pregnancy-meaning-types-symptoms-care",
         title: "High Risk Pregnancy: Meaning, Types, Symptoms and Care",
         excerpt:

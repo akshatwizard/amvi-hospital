@@ -1,6 +1,7 @@
 // Shorter titles for Google results, used when a post's on-page title (kept the
 // same as on the old website) is too long to show in full in search results.
 export const blogSeoTitles: Record<string, string> = {
+    "normal-delivery-symptoms-tips-stitches-recovery": "Normal Delivery: Symptoms, Tips & Stitches",
     "high-risk-pregnancy-meaning-types-symptoms-care": "High Risk Pregnancy: Types, Symptoms & Care",
     "adenomyosis-symptoms-causes-treatment": "Adenomyosis: Symptoms, Causes & Treatment",
     "fibroid-surgery-types-recovery-cost-pregnancy": "Fibroid Surgery: Recovery, Cost & Pregnancy",
