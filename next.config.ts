@@ -160,6 +160,16 @@ const legacyRedirects: Record<string, string> = {
   "/vaginal-or-labiaplasty-tightening-surgery": "/cosmetic-gynecology/vaginal-tightening",
   "/fertility-maternity-center-near-mehdipatnam-hyderabad": "/location/mehdipatnam",
 
+  // --- Old addresses Google Search Console still reports as missing (Dec 2026) ---
+  "/puppalaguda": "/location/puppalaguda",
+  "/attapur": "/location/attapur",
+  "/gynecology-cancers": "/gynaecology/cancers",
+  "/icsi-treatment": "/infertility/icsi",
+  "/iui-treatment": "/infertility/iui",
+  "/ivf-treatment": "/infertility/ivf",
+  "/pcos-pcod-treatment": "/gynaecology/pcos",
+  "/fertility/fertility-hospital-in-raidurg": "/infertility",
+
   // --- Old articles at the site root (post-sitemap.xml) ---
   "/normal-delivery-vs-c-section": "/blog/normal-delivery-vs-c-section",
   "/what-to-expect-after-ivf-embryo-transfer": "/blog/what-to-expect-after-ivf-embryo-transfer",
@@ -218,6 +228,12 @@ const nextConfig: NextConfig = {
         destination,
         permanent: true,
       })),
+      // Another website links to these pages with a stray closing quote (”) at the end
+      { source: `/${encodeURI("”")}`, destination: "/", permanent: true },
+      { source: `/location/:branch(attapur|puppalaguda)/${encodeURI("”")}`, destination: "/location/:branch", permanent: true },
+      { source: `/about-our-doctors/${encodeURI("”")}`, destination: "/about/doctors", permanent: true },
+      // WordPress feeds of old articles → the article
+      { source: "/:slug/feed", destination: "/:slug", permanent: true },
       // Old location pages: /fertility-maternity-center-near-narsingi → /location/narsingi
       // (areas listed here have a page; any other old area goes to /location)
       {
