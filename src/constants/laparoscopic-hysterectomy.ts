@@ -1,4 +1,4 @@
-import { DiagnosisStep, Testimonial, FaqItem } from "@/types/condition-page"
+import { DiagnosisStep, FaqItem } from "@/types/condition-page"
 
 export const hysterectomyIntro: string[] = [
     "Laparoscopic hysterectomy is a minimally invasive surgical procedure to remove the uterus, performed using high-definition cameras and precision instruments through small abdominal incisions. Compared to traditional open surgery, it offers less pain, minimal blood loss, a faster recovery, and a shorter hospital stay.",
@@ -88,14 +88,6 @@ export const hysterectomyRisks: string[] = [
     "Mild shoulder pain from laparoscopic gas",
     "Hormonal changes or earlier menopause if the ovaries are removed",
     "Emotional adjustment, which is a normal part of recovery for some women",
-]
-
-// Real testimonials from the source page, paraphrased (one mismatched IVF testimonial excluded)
-export const hysterectomyTestimonials: Testimonial[] = [
-    { quote: "Discharged within two days after my laparoscopic hysterectomy at the Attapur centre — quick recovery, minimal pain, and very small scars.", name: "Anjali Reddy" },
-    { quote: "Everything was explained clearly before my surgery at Puppalaguda, which made me feel genuinely confident going in — back to normal activities within weeks.", name: "Kavitha Sharma" },
-    { quote: "The team at the Attapur branch was supportive and professional throughout, and my recovery was faster than I expected.", name: "Sneha Rao" },
-    { quote: "Felt completely cared for at Puppalaguda — the minimally invasive approach helped me recover much faster than I'd worried about.", name: "Priyanka Verma" },
 ]
 
 export const hysterectomyFaqs: FaqItem[] = [

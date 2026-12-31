@@ -19,7 +19,6 @@ export type Branch = {
     personalised: string
     doctorTitle: string
     doctor: string[]
-    testimonials: { quote: string; name: string }[]
     faqs: FaqItem[]
 }
 
@@ -76,7 +75,6 @@ export const branches: Record<Branch["slug"], Branch> = {
             "Dr. Shaivalini Kamarapu has over 20 years of experience in women's health and gynaecology. She treats amenorrhoea, irregular periods, heavy menstrual bleeding, hormonal imbalance, PCOS, fibroids, endometriosis, pelvic pain, PMS, PMDD, premature menopause and high-risk pregnancies, and has strong expertise in fertility evaluation and IVF.",
             "She manages female and male infertility, including ovulation disorders, unexplained infertility, recurrent pregnancy loss and male fertility concerns. Her clinical interests also include prolapse, sexual health, painful intercourse, abnormal vaginal bleeding, sexually transmitted infections and tubectomy.",
         ],
-        testimonials: [],
         faqs: [
             { question: "What healthcare services does AMVI Hospitals offer at the Attapur branch?", answer: "Our Attapur centre provides women's health services including gynaecology, maternity care, fertility treatment (IVF, IUI and ICSI), prenatal and postnatal care, and minimally invasive surgery — all delivered by experienced specialists." },
             { question: "Can I get IVF and other fertility treatments at AMVI Hospitals Attapur?", answer: "Yes. AMVI Hospitals Attapur offers a full range of fertility treatments including IVF, ICSI, IUI and other assisted reproductive techniques, with a personalised plan for each couple." },
@@ -121,13 +119,6 @@ export const branches: Record<Branch["slug"], Branch> = {
         doctor: [
             "Dr. Shaivalini Kamarapu, practising at AMVI Hospital, Puppalaguda, has over 20 years of clinical experience in women's healthcare. She diagnoses and treats conditions including amenorrhoea, painful periods, heavy menstrual bleeding, irregular periods, hormonal imbalance, female sexual dysfunction, fertility problems and high-risk pregnancy.",
             "She has a special clinical interest in fibroids, endometriosis, PCOS, infertility and pelvic organ prolapse, offering personalised, evidence-based care to women at every stage of life.",
-        ],
-        testimonials: [
-            { quote: "I visited AMVI Hospital in Puppalaguda for help with irregular periods and PCOS. The gynaecology team was very thorough and explained my treatment clearly. I also liked how they checked everything under one roof — from hormone tests to ultrasound.", name: "Meera Singh" },
-            { quote: "I had fertility concerns and came here for an infertility assessment and IVF guidance. The staff at AMVI Hospital, Puppalaguda were supportive and patient with all my questions. I felt cared for every step of the way.", name: "Richa Verma" },
-            { quote: "When I needed maternity care, including 3D/4D ultrasound and regular pregnancy check-ups, AMVI Hospital was a great choice. The team made me feel comfortable and confident throughout my pregnancy.", name: "Anu Reddy" },
-            { quote: "I underwent laparoscopic surgery for fibroid removal here, and the recovery was smooth. The doctors walked me through every detail beforehand, and the minimally invasive approach made a big difference.", name: "Nidhi Rao" },
-            { quote: "I came in for a cosmetic gynaecology consultation and was pleasantly surprised by how professional and respectful the team was. The procedure and aftercare were explained kindly, which really eased my nerves.", name: "Shruti Kulkarni" },
         ],
         faqs: [
             { question: "What healthcare services does AMVI Hospital offer in Puppalaguda, Hyderabad?", answer: "AMVI Hospital in Puppalaguda provides comprehensive women's healthcare, including gynaecology, maternity care, fertility treatment and IVF, infertility management, laparoscopic surgery and preventive women's health care." },

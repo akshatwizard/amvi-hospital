@@ -1,5 +1,5 @@
 import { Activity, Repeat, Dna, ShieldAlert, Baby, HeartCrack, Pill, Syringe, Scissors, Salad, Stethoscope, Scan } from "lucide-react"
-import { IconItem, DiagnosisStep, Complication, Testimonial, FaqItem } from "@/types/condition-page"
+import { IconItem, DiagnosisStep, Complication, FaqItem } from "@/types/condition-page"
 
 export const endometriosisIntro: string[] = [
     "Endometriosis is a condition in which tissue similar to the lining of the uterus grows outside the uterus — most often on the ovaries, fallopian tubes, or the tissue lining the pelvis. Like the uterine lining, this tissue thickens and breaks down with each menstrual cycle, but unlike a normal period, it has no way to leave the body, leading to inflammation, scarring, and pain.",
@@ -57,14 +57,6 @@ export const endometriosisTreatments: IconItem[] = [
 
 export const endometriosisLifestyle: string =
     "While lifestyle changes don't cure endometriosis, regular low-impact exercise, an anti-inflammatory diet, stress management, and adequate sleep can help take the edge off symptoms for many women. Heat therapy and pelvic floor physiotherapy are also commonly used alongside medical treatment to manage pain day to day."
-
-export const endometriosisTestimonials: Testimonial[] = [
-    { quote: "One of the best hospitals in Hyderabad — the team at the Attapur centre was supportive throughout, and every step was explained clearly enough to feel confident and comfortable.", name: "Thomas" },
-    { quote: "Visited the Puppalaguda centre for a fertility consultation and came away impressed — knowledgeable, caring doctors and genuinely high medical standards.", name: "Suresh Kumar" },
-    { quote: "Outstanding, patient-focused care for endometriosis treatment, with personalised guidance handled ethically from start to finish.", name: "Pooja Sharma" },
-    { quote: "A smooth, reassuring journey at the Attapur centre — realistic expectations and proper counselling made all the difference.", name: "Rahul Mehta" },
-    { quote: "Chose the Puppalaguda centre after a lot of research and it was the right call — well-equipped, with a genuinely caring staff.", name: "Neha Patel" },
-]
 
 export const endometriosisFaqs: FaqItem[] = [
     { question: "What is the difference between endometriosis and normal period pain?", answer: "Ordinary period pain is usually manageable with over-the-counter medication and doesn't significantly disrupt daily life. Endometriosis pain tends to be more severe, can last beyond the period itself, and often comes with other symptoms like pain during intercourse or bowel movements." },

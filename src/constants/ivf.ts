@@ -1,5 +1,5 @@
 import { Eye, CheckCircle2, Snowflake, FlaskConical, Dna, Globe, RotateCcw, Ban, AlertCircle, Hourglass, User, HelpCircle } from "lucide-react"
-import { IconItem, ProcessStep, Testimonial, FaqItem } from "@/types/condition-page"
+import { IconItem, ProcessStep, FaqItem } from "@/types/condition-page"
 
 export const ivfIntro: string[] = [
     "In Vitro Fertilization (IVF) is an advanced assisted reproductive treatment that helps couples conceive when natural pregnancy is not possible. In this procedure, a woman's eggs are collected and fertilized with sperm in a specialized laboratory. The resulting embryos are then transferred into the uterus to achieve pregnancy.",
@@ -111,14 +111,6 @@ export const ivfRecommendedCases: IconItem[] = [
     { icon: Hourglass, title: "Low Egg Count or Advanced Maternal Age", description: "IVF is advised in cases of low ovarian reserve, reduced egg quality, early menopause, or advanced age to maximise pregnancy chances." },
     { icon: User, title: "Male Factor Infertility", description: "IVF is effective for low sperm count, poor motility, abnormal sperm shape, and severe male infertility such as azoospermia (with surgical sperm retrieval)." },
     { icon: HelpCircle, title: "Unexplained Infertility", description: "IVF is often the preferred treatment when no clear cause of infertility is found, as it ensures fertilisation and allows selection of the best-quality embryos." },
-]
-
-export const ivfTestimonials: Testimonial[] = [
-    { quote: "Our IVF treatment at AMVI Hospitals was a positive experience. Dr. Shaivalini Kamarapu explained the entire IVF process clearly and guided us at every stage.", name: "Anjali Reddy" },
-    { quote: "We chose AMVI Hospitals for IVF treatment, and it was the right decision. Dr. Shaivalini Kamarapu's personalized approach gave us confidence throughout the fertility journey.", name: "Rahul & Sneha Verma" },
-    { quote: "From the first consultation to embryo transfer, the IVF care at AMVI Hospitals was excellent. Dr. Shaivalini Kamarapu was patient, supportive, and very knowledgeable.", name: "Pooja Sharma" },
-    { quote: "IVF treatment was handled professionally with great attention to detail. The staff was kind, and the doctors were very reassuring.", name: "Ritu Agarwal" },
-    { quote: "Choosing this hospital for IVF was the best decision we made. The support and care we received helped us stay positive throughout.", name: "Nikhil & Priya Malhotra" },
 ]
 
 export const ivfFaqs: FaqItem[] = [

@@ -1,5 +1,5 @@
 import { CalendarClock, Dna, Scissors, Zap, Activity, Cigarette, Pill, Syringe, FlaskConical, Microscope, Droplet, Snowflake, CircleDot, HeartHandshake } from "lucide-react"
-import { IconItem, DiagnosisStep, Testimonial, FaqItem } from "@/types/condition-page"
+import { IconItem, DiagnosisStep, FaqItem } from "@/types/condition-page"
 
 export const amhIntro: string[] = [
     "Anti-Müllerian Hormone (AMH) is produced by the small developing follicles in a woman's ovaries — follicles that contain immature eggs. The AMH level in blood reflects roughly how many eggs remain in the ovaries, known as ovarian reserve, and it's widely used in fertility evaluation to assess reproductive potential and guide pregnancy planning.",
@@ -77,16 +77,6 @@ export const amhLifestyleTips: string[] = [
     "Get 7–8 hours of sleep a night",
     "Attend every follow-up appointment and avoid self-medicating",
     "Contact your doctor promptly if you notice unusual pain or bleeding during treatment",
-]
-
-// Real testimonials from amvihospitals.com/low-amh, paraphrased
-export const amhTestimonials: Testimonial[] = [
-    { quote: "Diagnosed with low AMH at 32 and felt anxious about fertility — the team guided me clearly through every step, and I'm now happily pregnant.", name: "Priyanka Reddy" },
-    { quote: "After two failed attempts elsewhere, a personalised IVF plan and real transparency throughout made all the difference.", name: "Swathi N" },
-    { quote: "Very low AMH levels made pregnancy feel impossible, but the right treatment and support led to a successful conception.", name: "Anusha K" },
-    { quote: "Honest counselling and realistic expectations throughout — the treatment plan was built specifically around my condition, and it worked.", name: "Meghana Rao" },
-    { quote: "A careful evaluation of my ovarian reserve led to the right IVF approach — genuinely commendable experience with low AMH cases.", name: "Deepika S" },
-    { quote: "Every step from diagnosis to treatment was handled with care and clarity, and I felt hopeful throughout the whole journey.", name: "Lakshmi Priya" },
 ]
 
 export const amhFaqs: FaqItem[] = [

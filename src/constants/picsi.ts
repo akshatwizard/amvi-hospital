@@ -1,5 +1,5 @@
 import { FlaskConical, Microscope, Target } from "lucide-react"
-import { IconItem, DiagnosisStep, Testimonial, FaqItem } from "@/types/condition-page"
+import { IconItem, DiagnosisStep, FaqItem } from "@/types/condition-page"
 
 export const picsiIntro: string[] = [
     "PICSI (Physiological Intracytoplasmic Sperm Injection) is an advanced fertility technique designed to improve IVF success by selecting healthier, more mature sperm. It closely mimics natural fertilisation by allowing sperm to bind to hyaluronan — the same substance naturally found around a human egg.",
@@ -42,15 +42,6 @@ export const picsiComparison: IconItem[] = [
 
 export const picsiSuccessNote: string =
     "Some clinical research suggests PICSI can improve embryo quality and reduce miscarriage risk in select cases — particularly where male factor infertility or high sperm DNA fragmentation is involved — by favouring sperm with more intact DNA. Evidence on how much it improves outcomes across all patients is still evolving, so whether it's likely to help in your specific case is best discussed directly with your fertility specialist."
-
-// Real testimonials from amvihospitals.com/physiological-intracytoplasmic-sperm-injection, paraphrased
-export const picsiTestimonials: Testimonial[] = [
-    { quote: "Chose PICSI at the Attapur centre and found the whole process genuinely reassuring — every step was explained clearly and patiently.", name: "Anjali R" },
-    { quote: "Our PICSI treatment at the Puppalaguda branch was handled with real care, with transparent counselling tailored to our specific situation.", name: "Suresh & Kavya M" },
-    { quote: "Felt well supported throughout PICSI at the Attapur centre — everything was explained calmly and professionally.", name: "Neha P." },
-    { quote: "After a previous IVF failure, we tried PICSI at Puppalaguda, and the personalised approach gave us real renewed confidence.", name: "Rahul & Sneha K" },
-    { quote: "A smooth, well-organised PICSI experience at Attapur, with the team patiently answering every question we had.", name: "Pooja S" },
-]
 
 export const picsiFaqs: FaqItem[] = [
     { question: "What scientific support exists for PICSI?", answer: "Research suggests PICSI can enhance embryo quality and improve pregnancy outcomes in some cases by selecting sperm with better maturity and genetic stability, particularly in male infertility cases." },

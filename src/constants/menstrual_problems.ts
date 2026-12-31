@@ -1,5 +1,5 @@
 import { CalendarX, Zap, Droplets, CalendarClock, CalendarDays, Droplet, TrendingDown, CloudRain, ClipboardList, Pill, Scissors } from "lucide-react"
-import { IconItem, DiagnosisStep, Testimonial, FaqItem } from "@/types/condition-page"
+import { IconItem, DiagnosisStep, FaqItem } from "@/types/condition-page"
 
 export const menstrualIntro: string[] = [
     "Menstrual problems cover a range of abnormalities in the menstrual cycle — irregular timing, unusual bleeding patterns, and the physical or emotional symptoms that come with them. They can show up at any stage of reproductive life, from adolescence through to menopause, and vary widely in severity and frequency.",
@@ -67,14 +67,6 @@ export const menstrualLifestyle: string[] = [
     "Track your cycle using an app or diary",
     "Limit alcohol and smoking exposure",
     "Keep up with regular reproductive health check-ups",
-]
-
-// Real testimonials from amvihospitals.com/menstrual-problems, paraphrased
-export const menstrualTestimonials: Testimonial[] = [
-    { quote: "Years of irregular periods were properly diagnosed and treated here — my cycle is regular now and I feel noticeably healthier.", name: "Priya Sharma" },
-    { quote: "Severe pain and heavy bleeding were explained clearly and treated effectively, with care and support I was genuinely satisfied with.", name: "Anjali Verma" },
-    { quote: "Personalised, professional treatment for a hormonal imbalance helped me recover quickly — I'd recommend it for menstrual problems in Hyderabad.", name: "Sneha Reddy" },
-    { quote: "Excellent diagnosis and treatment from a highly experienced, supportive gynaecology team.", name: "Neha Patel" },
 ]
 
 export const menstrualFaqs: FaqItem[] = [

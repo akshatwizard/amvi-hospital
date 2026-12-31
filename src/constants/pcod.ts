@@ -1,5 +1,5 @@
 import { Activity, Droplet, Dna, CalendarX, Utensils, Flame, Pill, Syringe, FlaskConical, CalendarCheck, HeartHandshake, Sparkles } from "lucide-react"
-import { IconItem, DiagnosisStep, Complication, Testimonial, FaqItem } from "@/types/condition-page"
+import { IconItem, DiagnosisStep, Complication, FaqItem } from "@/types/condition-page"
 
 export const pcodIntro: string[] = [
     "Polycystic Ovarian Disease (PCOD) is a common hormonal condition that affects women during their reproductive years, usually between the ages of 12 and 45. It occurs when the ovaries produce higher-than-normal levels of male hormones, leading to hormonal imbalance. This imbalance can interfere with the normal release of eggs, causing irregular or missed menstrual periods.",
@@ -59,15 +59,6 @@ export const pcodTreatments: IconItem[] = [
 
 export const pcodLifestyle: string =
     "Lifestyle changes play a major role in managing PCOD naturally. Maintaining a healthy diet, regular physical activity, stress management, and adequate sleep can significantly improve hormonal balance. Even modest weight loss helps regulate periods, improve ovulation, and reduce PCOD symptoms effectively."
-
-export const pcodTestimonials: Testimonial[] = [
-    { quote: "I visited AMVI Hospital in Hyderabad for PCOD treatment after suffering from irregular periods for a long time. The doctors explained my condition very clearly and guided me properly. I saw good improvement within a few months.", name: "Sravani Reddy" },
-    { quote: "My sister was treated for PCOD at AMVI Hospital, Hyderabad. The care and attention given by the doctors were excellent. Her cycles have become regular and her health has improved.", name: "Lakshmi Narayana" },
-    { quote: "I had a severe hormonal imbalance due to PCOD and was very stressed. After starting treatment at AMVI Hospital in Hyderabad, I noticed positive changes. The doctors are very supportive and patient.", name: "Anusha Rao" },
-    { quote: "AMVI Hospital helped me manage my PCOD problem effectively. The diagnosis was accurate and the treatment plan was personalized. I am very satisfied with the care provided.", name: "Kavya Srinivas" },
-    { quote: "I was worried about fertility issues because of PCOD. At AMVI Hospital, Hyderabad, the doctors guided me step by step and gave me confidence. The environment is very comfortable and supportive.", name: "Divya Chaitanya" },
-    { quote: "My experience at AMVI Hospital was very good. The doctors listened carefully and explained everything related to PCOD treatment. My symptoms have reduced significantly.", name: "Haritha Naidu" },
-]
 
 export const pcodFaqs: FaqItem[] = [
     { question: "What is PCOD and how is it different from PCOS?", answer: "PCOD (Polycystic Ovarian Disease) is a hormonal condition in which the ovaries release immature or partially mature eggs, leading to cyst formation. PCOS is a more severe metabolic disorder. PCOD is more common and usually manageable with timely treatment and lifestyle changes." },

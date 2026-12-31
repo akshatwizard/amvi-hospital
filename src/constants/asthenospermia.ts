@@ -1,5 +1,5 @@
 import { FlaskConical, ScanLine, Activity, Dna, Pill, Syringe, Scissors, Leaf, MessageCircle, Compass } from "lucide-react"
-import { IconItem, Testimonial, FaqItem } from "@/types/condition-page"
+import { IconItem, FaqItem } from "@/types/condition-page"
 
 export const asthenoIntro: string[] = [
     "Asthenospermia — also called asthenozoospermia, or low sperm motility — is a condition in which sperm have a reduced ability to move effectively. Since proper movement is essential for reaching and fertilising an egg, this can meaningfully affect the chances of natural conception, even when sperm count and shape fall within normal ranges.",
@@ -61,15 +61,6 @@ export const asthenoPrevention: string[] = [
     "Treat conditions like varicocele or hormonal imbalance early",
     "Attend regular medical and fertility check-ups",
     "Consider genetic counselling if there's a family history of male infertility",
-]
-
-// Real testimonials from amvihospitals.com/asthenospermia, paraphrased
-export const asthenoTestimonials: Testimonial[] = [
-    { quote: "Consulted the Attapur centre for low sperm motility and got a clear diagnosis with a treatment plan explained in real detail — highly satisfied.", name: "Ramesh Verma" },
-    { quote: "One of the best fertility hospitals in Hyderabad — the team guided us patiently after repeated treatment failures elsewhere.", name: "Imran" },
-    { quote: "Chose the Attapur centre for a male infertility evaluation, and the advanced semen testing plus counselling gave us real confidence.", name: "Anil R" },
-    { quote: "Excellent experience at the Puppalaguda branch — my low sperm motility issue was handled professionally with the right treatment options.", name: "Sameer Mehta" },
-    { quote: "Ethical advice, transparent communication, and genuinely personalised treatment made a big difference for us.", name: "Vikas" },
 ]
 
 export const asthenoFaqs: FaqItem[] = [

@@ -1,5 +1,5 @@
 import { AlertCircle, HeartPulse, Zap, Scale, AlertTriangle, Waves } from "lucide-react"
-import { IconItem, TreatmentOption, Testimonial, FaqItem } from "@/types/condition-page"
+import { IconItem, TreatmentOption, FaqItem } from "@/types/condition-page"
 
 export const pcosIntro: string[] = [
     "PCOS (Polycystic Ovary Syndrome) is a hormonal disorder where the ovaries produce excess androgens (male hormones), disrupting normal ovulation. Women with PCOS often have multiple small follicles (cysts) on the ovaries — visible on an ultrasound scan.",
@@ -97,15 +97,6 @@ export const pcosTreatments: TreatmentOption[] = [
         description: "PCOS is a long-term condition that requires ongoing care, focused on improving quality of life, reproductive health, and overall wellness.",
         stats: ["Regular monitoring of hormonal and metabolic health", "Prevention of diabetes, hypertension, and cardiovascular disease", "Support for mental and emotional well-being"],
     },
-]
-
-export const pcosTestimonials: Testimonial[] = [
-    { quote: "AMVI Hospital is truly one of the best hospitals in Hyderabad. I visited the Attapur center for PCOS treatment and received excellent care. The doctors were patient, knowledgeable, and very supportive.", name: "Anita Reddy" },
-    { quote: "I had a wonderful experience at AMVI Fertility and Maternity Center in Puppalaguda. From diagnosis to treatment, everything was explained clearly. The staff is very caring and professional.", name: "Swathi Rao" },
-    { quote: "After consulting multiple hospitals in Hyderabad, AMVI Hospital gave me the confidence I needed. The fertility treatment was well planned and stress-free.", name: "Priya Sharma" },
-    { quote: "AMVI Fertility and Maternity Center in Attapur provides outstanding care. The doctors focus on personalized treatment and genuinely care about patient well-being.", name: "Kiranmayi Naidu" },
-    { quote: "AMVI Hospital stands out as one of the best fertility hospitals in Hyderabad. The treatment approach is ethical, transparent, and very effective.", name: "Lakshmi Chaitanya" },
-    { quote: "I visited the Puppalaguda branch of AMVI Hospital for fertility consultation. The environment was comfortable, and the medical team was extremely supportive throughout my journey.", name: "Bhavya Srinivas" },
 ]
 
 export const pcosFaqs: FaqItem[] = [

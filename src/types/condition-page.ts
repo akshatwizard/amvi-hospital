@@ -16,11 +16,6 @@ export interface Complication {
     description: string
 }
 
-export interface Testimonial {
-    quote: string
-    name: string
-}
-
 export interface FaqItem {
     question: string
     answer: string

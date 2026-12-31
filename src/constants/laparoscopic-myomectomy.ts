@@ -1,4 +1,4 @@
-import { DiagnosisStep, Testimonial } from "@/types/condition-page"
+import { DiagnosisStep } from "@/types/condition-page"
 
 export const myomectomyIntro: string[] = [
     "Laparoscopic myomectomy is a minimally invasive surgery to remove fibroids — non-cancerous growths that can cause heavy periods, pelvic pain, infertility, or a feeling of pressure in the lower abdomen — while leaving the uterus intact.",
@@ -59,13 +59,3 @@ export const myomectomyRecovery = [
 
 export const myomectomyRiskNote: string =
     "Laparoscopic myomectomy is generally safe when performed by experienced surgeons. Minor risks like infection, bleeding, or an anaesthesia reaction can occur but are uncommon. In rare cases — where fibroids are extremely large or numerous — conversion to open surgery may become necessary; thorough pre-surgical evaluation helps minimise that likelihood."
-
-// Real testimonials from the source page, paraphrased
-export const myomectomyTestimonials: Testimonial[] = [
-    { quote: "My fibroid removal surgery was smooth and recovery was quick — the care at both branches was excellent throughout.", name: "Priyanka Reddy" },
-    { quote: "After years of heavy bleeding, everything about the surgery was explained clearly at the Attapur centre, which gave me real confidence going in.", name: "Swetha Narayan" },
-    { quote: "My laparoscopic myomectomy at the Puppalaguda branch was successful, and my periods are finally back to normal.", name: "Kavya Srinivas" },
-    { quote: "I was worried about open surgery, but the laparoscopic approach turned out painless and safe, with a highly skilled surgical team.", name: "Deepika Rao" },
-    { quote: "The fibroid removal surgery preserved my uterus, and I'm now planning pregnancy with real confidence.", name: "Harini Chowdary" },
-    { quote: "One of the best places for fibroid surgery in Hyderabad — my recovery was fast and smooth.", name: "Meghana Reddy" },
-]

@@ -1,5 +1,5 @@
 import { UserRound, Stethoscope, Pill, Microscope, RotateCcw, HeartPulse } from "lucide-react"
-import { NamedGroup, ComparisonTable, DiagnosisStep, IconItem, Testimonial, FaqItem } from "@/types/condition-page"
+import { NamedGroup, ComparisonTable, DiagnosisStep, IconItem, FaqItem } from "@/types/condition-page"
 
 export const iuiIntro: string[] = [
     "Intrauterine Insemination (IUI) is a fertility treatment in which specially prepared, healthy sperm are placed directly into a woman's uterus at the time of ovulation, when the egg is released. The aim of this procedure is to increase the chances of pregnancy by bringing the sperm closer to the egg.",
@@ -140,14 +140,6 @@ export const iuiEffectivenessFactors: IconItem[] = [
     { icon: Microscope, title: "Sperm Quality", description: "Good sperm count, motility, and normal shape increase the chances of pregnancy." },
     { icon: RotateCcw, title: "Number of IUI Cycles", description: "Some couples may need multiple IUI cycles to achieve successful results." },
     { icon: HeartPulse, title: "Overall Health & Lifestyle", description: "Factors such as body weight, stress, diet, and lifestyle habits also affect IUI success." },
-]
-
-export const iuiTestimonials: Testimonial[] = [
-    { quote: "We struggled with infertility for over a year before finding AMVI Hospitals. The IUI treatment was smooth, affordable, and the doctors explained every step clearly. Thanks to the expert fertility team, we're now proud parents!", name: "Priya & Rohan" },
-    { quote: "From consultation to the day of the procedure, the AMVI fertility specialists made us feel confident and supported. The intrauterine insemination procedure was quick and comfortable. Today we're expecting our first baby.", name: "Aditi Sharma" },
-    { quote: "We chose AMVI Hospital for IUI because of their trusted reputation as a top fertility clinic. The team was compassionate, attentive, and dedicated. Our IUI cycle was successful, and we couldn't be more grateful.", name: "Sneha & Adil" },
-    { quote: "After trying for months, we finally saw results with IUI at AMVI Hospitals. The doctors monitored us carefully, answered all our questions, and gave us hope when we needed it most.", name: "Meera Patel" },
-    { quote: "AMVI Hospital made a difficult journey feel easy and hopeful. The intrauterine insemination success we experienced here is something we'll always cherish. The fertility team was supportive, experienced, and truly caring.", name: "Neha & Karan" },
 ]
 
 export const iuiFaqs: FaqItem[] = [

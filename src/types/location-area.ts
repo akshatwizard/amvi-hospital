@@ -6,6 +6,5 @@ export interface LocationArea {
     intro: string
     nearbyLocalities: string[]
     highlightServices: string[]
-    testimonial: { quote: string; name: string }
     faqs: { question: string; answer: string }[]
 }

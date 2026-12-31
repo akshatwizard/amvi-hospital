@@ -1,5 +1,5 @@
 import { ArrowUpFromLine, CircleDot, Layers, Activity, Dna, TrendingUp, Scale, CalendarClock, Users, AlertTriangle, HeartPulse, Baby, Stethoscope, ClipboardCheck, Pill, Scissors, XCircle, Syringe, Zap } from "lucide-react"
-import { IconItem, DiagnosisStep, Testimonial, FaqItem } from "@/types/condition-page"
+import { IconItem, DiagnosisStep, FaqItem } from "@/types/condition-page"
 
 export const fibroidsIntro: string[] = [
     "Fibroids are common, non-cancerous growths that develop from the muscle layer of the uterus — also known as leiomyomas or myomas. They aren't linked to uterine cancer and almost never turn cancerous. A woman may have a single fibroid or several, ranging from very small to quite large.",
@@ -68,16 +68,6 @@ export const fibroidsTreatments: IconItem[] = [
     { icon: XCircle, title: "Hysterectomy", description: "Complete removal of the uterus, offering a permanent solution — usually considered for women who've completed their family, after all alternatives have been evaluated." },
     { icon: Syringe, title: "Uterine artery embolization", description: "A non-surgical procedure that injects tiny particles into the uterine arteries under X-ray guidance, cutting blood supply so fibroids shrink over time. May affect fertility, so careful counselling is needed first." },
     { icon: Zap, title: "MRI-guided focused ultrasound", description: "A non-invasive technique that uses focused ultrasound energy, guided by MRI, to heat and treat fibroid tissue while sparing surrounding organs. Suitable only for select fibroid types and may need multiple sessions." },
-]
-
-// Real testimonials from amvihospitals.com/uterine-fibroids-treatment-hospital, paraphrased
-export const fibroidsTestimonials: Testimonial[] = [
-    { quote: "Every treatment option was explained clearly, which made choosing the right path for my fibroid care straightforward — truly one of Hyderabad's better hospitals for it.", name: "Shalini Rao" },
-    { quote: "An accurate diagnosis and a personalised treatment plan at the Attapur centre, backed by a genuinely professional and supportive team.", name: "Kiran Deshpande" },
-    { quote: "Fibroid symptoms that were disrupting daily life found real relief here — patient, knowledgeable doctors at the Puppalaguda branch.", name: "Meenal Joshi" },
-    { quote: "My wife's fibroid treatment focused on preserving fertility, which mattered enormously to us, and the results have been excellent.", name: "Rakesh Agarwal" },
-    { quote: "A minimally invasive approach to fibroid treatment meant a quick recovery — genuinely recommend the Attapur centre for safe, effective care.", name: "Anusha Menon" },
-    { quote: "After checking multiple hospitals, the Puppalaguda centre stood out for a smooth, transparent, reassuring fibroid treatment experience.", name: "Deepak Khanna" },
 ]
 
 export const fibroidsFaqs: FaqItem[] = [

@@ -1,5 +1,5 @@
 import { HeartPulse, Brain, Shuffle, Activity, Leaf, Pill, Disc, Wrench, MessageCircle, Sparkles, Scissors } from "lucide-react"
-import { IconItem, DiagnosisStep, Testimonial, FaqItem } from "@/types/condition-page"
+import { IconItem, DiagnosisStep, FaqItem } from "@/types/condition-page"
 
 export const edIntro: string[] = [
     "Erectile Dysfunction (ED) is a common male sexual health condition in which a man is unable to achieve or maintain an erection firm enough for satisfactory intercourse. Occasional difficulty from stress, fatigue, or anxiety is normal — but frequent or ongoing problems can point to an underlying medical or hormonal issue worth a proper evaluation.",
@@ -84,16 +84,6 @@ export const edPrevention: string[] = [
     "Communicate openly with your partner",
     "Attend regular health check-ups",
     "Be cautious with medications that may affect sexual function",
-]
-
-// Real testimonials from amvihospitals.com/erectile-dysfunction, paraphrased
-export const edTestimonials: Testimonial[] = [
-    { quote: "Regained real confidence here — the doctors explained everything clearly and treated the whole visit with genuine privacy.", name: "Rahul S" },
-    { quote: "Years of suffering silently ended with a proper diagnosis and treatment plan — extremely satisfied with the care and support.", name: "Suresh" },
-    { quote: "Professional doctors, polite staff, and felt comfortable from the very first visit.", name: "Anil R" },
-    { quote: "Treated with respect and understanding throughout, and my condition has genuinely improved a lot.", name: "Vikram Reddy" },
-    { quote: "Chose the Attapur centre after reading reviews online, and the results were excellent.", name: "Ramesh" },
-    { quote: "A clean hospital with experienced doctors and honest treatment throughout.", name: "Karthik" },
 ]
 
 export const edFaqs: FaqItem[] = [
