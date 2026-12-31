@@ -9,7 +9,7 @@ import LaparoscopyFaq from "@/components/laparoscopy-hub/faq";
 export const metadata: Metadata = {
     title: "Laparoscopic Surgery in Hyderabad | AMVI Hospitals",
     description:
-        "Minimally invasive laparoscopic surgery in Hyderabad at AMVI Hospitals — hysterectomy, myomectomy, fibroid and ovarian cyst treatment. Faster recovery, smaller scars. Puppalaguda & Attapur.",
+        "Laparoscopic surgery in Hyderabad at AMVI Hospitals: hysterectomy, myomectomy, fibroid and ovarian cyst treatment with smaller cuts and faster recovery.",
     alternates: { canonical: "/laparoscopy" },
 };
 

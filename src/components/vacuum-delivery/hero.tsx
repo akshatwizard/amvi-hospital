@@ -7,7 +7,7 @@ export default function VacuumDeliveryHero() {
             title="Vacuum Delivery — Assisted Vaginal Birth"
             breadcrumbs={[
                 { label: "Home", href: "/" },
-                { label: "Maternity" },
+                { label: "Maternity", href: "/maternity" },
                 { label: "Vacuum Delivery" },
             ]}
             image="/images/gallery/labour-delivery-room-2.webp"

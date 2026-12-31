@@ -8,7 +8,7 @@ import CosmeticGynecologyFaq from "@/components/cosmetic-gynecology-hub/faq";
 export const metadata: Metadata = {
     title: "Cosmetic Gynecology in Hyderabad | AMVI Hospitals",
     description:
-        "Confidential cosmetic gynaecology in Hyderabad at AMVI Hospitals — vaginal reconstruction, labiaplasty, hymenoplasty and more, led by a specialist-certified surgeon. Puppalaguda & Attapur.",
+        "Confidential cosmetic gynaecology in Hyderabad: vaginal reconstruction, labiaplasty, hymenoplasty and more at AMVI Hospitals, Puppalaguda and Attapur.",
     alternates: { canonical: "/cosmetic-gynecology" },
 };
 

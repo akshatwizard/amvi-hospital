@@ -7,7 +7,7 @@ export default function InfertilityAssessmentHero() {
             title="Infertility Assessment — Comprehensive Fertility Evaluation"
             breadcrumbs={[
                 { label: "Home", href: "/" },
-                { label: "Infertility" },
+                { label: "Infertility", href: "/infertility" },
                 { label: "Infertility Assessment" },
             ]}
             image="/images/gallery/laboratory-analysers.webp"

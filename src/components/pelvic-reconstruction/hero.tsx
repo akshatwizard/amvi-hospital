@@ -7,7 +7,7 @@ export default function PelvicReconstructionHero() {
             title="Pelvic Reconstruction Surgery — Restoring Pelvic Health"
             breadcrumbs={[
                 { label: "Home", href: "/" },
-                { label: "Urogynecology" },
+                { label: "Urogynecology", href: "/gynaecology/uro" },
                 { label: "Pelvic Reconstruction" },
             ]}
             image="/images/gallery/operation-theatre-1.webp"

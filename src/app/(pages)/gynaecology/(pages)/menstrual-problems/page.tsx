@@ -5,7 +5,7 @@ import MenstrualProblemsContent from "@/components/menstrual-problems/content";
 export const metadata: Metadata = {
     title: "Menstrual Problems Treatment in Hyderabad | AMVI Hospitals",
     description:
-        "Expert care for irregular periods, heavy bleeding, and other menstrual disorders in Hyderabad — diagnosis and treatment led by Dr. Shaivalini Kamarapu at AMVI Hospitals.",
+        "Care for irregular periods, heavy bleeding and other menstrual problems in Hyderabad, with diagnosis and treatment led by Dr. Shaivalini Kamarapu.",
     alternates: { canonical: "/gynaecology/menstrual-problems" },
 };
 

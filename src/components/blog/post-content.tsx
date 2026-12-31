@@ -32,9 +32,21 @@ function RichText({ text }: { text: string }) {
     )
 }
 
+// Three posts on the same subject, starting from the one after this post and
+// wrapping round, so every article is linked from others in its category.
+function relatedPosts(blog: Blog) {
+    const live = blogs.filter((b) => b.published)
+    const after = live.findIndex((b) => b.slug === blog.slug) + 1
+    const others = [...live.slice(after), ...live.slice(0, after - 1)]
+    return [
+        ...others.filter((b) => b.category === blog.category),
+        ...others.filter((b) => b.category !== blog.category),
+    ].slice(0, 3)
+}
+
 export default function BlogPostContent({ blog }: { blog: Blog }) {
     // Only link to posts that are actually live; unpublished slugs return 404.
-    const related = blogs.filter((b) => b.published && b.slug !== blog.slug).slice(0, 3)
+    const related = relatedPosts(blog)
 
     return (
         <>

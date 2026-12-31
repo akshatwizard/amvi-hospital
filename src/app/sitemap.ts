@@ -4,10 +4,10 @@ import { staticRoutes } from "@/lib/routes"
 import { locationAreas } from "@/constants/location-areas"
 import { publishedBlogs } from "@/constants/blogs"
 
+// No lastModified on fixed pages: stamping every page with the build date
+// teaches Google to ignore the dates. Blog posts carry their real date.
 // Served at /sitemap.xml — submit this URL in Google Search Console.
 export default function sitemap(): MetadataRoute.Sitemap {
-    const now = new Date()
-
     const priorityFor = (path: string) => {
         if (path === "/") return 1
         // Top-level speciality hubs
@@ -17,14 +17,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
     const pages: MetadataRoute.Sitemap = staticRoutes.map((path) => ({
         url: `${SITE_URL}${path === "/" ? "" : path}`,
-        lastModified: now,
         changeFrequency: "monthly",
         priority: priorityFor(path),
     }))
 
     const areas: MetadataRoute.Sitemap = locationAreas.map((area) => ({
         url: `${SITE_URL}/location/${area.slug}`,
-        lastModified: now,
         changeFrequency: "monthly",
         priority: 0.6,
     }))
@@ -33,7 +31,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         const date = new Date(blog.date)
         return {
             url: `${SITE_URL}/blog/${blog.slug}`,
-            lastModified: isNaN(date.getTime()) ? now : date,
+            ...(isNaN(date.getTime()) ? {} : { lastModified: date }),
             changeFrequency: "yearly",
             priority: 0.5,
         }

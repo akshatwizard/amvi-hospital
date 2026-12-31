@@ -6,9 +6,9 @@ import GynaecologySymptoms from "@/components/gynaecology/symptoms";
 import AppointmentSteps from "@/components/gynaecology/appointment-steps";
 
 export const metadata: Metadata = {
-    title: "Gynaecology Services & Women's Health Care | AMVI Hospital",
+    title: "Gynaecologist & Women's Care in Hyderabad | AMVI Hospitals",
     description:
-        "AMVI Hospitals offers comprehensive gynaecology services in Hyderabad, led by Dr. Shaivalini Kamarapu — PCOS, endometriosis, menstrual problems, uterine fibroids and more.",
+        "Gynaecology care in Hyderabad led by Dr. Shaivalini Kamarapu: PCOS, endometriosis, period problems, fibroids and more at AMVI Hospitals.",
     alternates: { canonical: "/gynaecology" },
 };
 

@@ -7,7 +7,7 @@ export default function CesareanDeliveryHero() {
             title="Cesarean Delivery — C-Section Birth Procedure"
             breadcrumbs={[
                 { label: "Home", href: "/" },
-                { label: "Maternity" },
+                { label: "Maternity", href: "/maternity" },
                 { label: "Cesarean Delivery" },
             ]}
             image="/images/gallery/operation-theatre-anaesthesia-workstation.webp"

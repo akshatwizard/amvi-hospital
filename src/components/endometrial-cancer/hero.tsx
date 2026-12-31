@@ -7,7 +7,7 @@ export default function EndometrialCancerHero() {
             title="Endometrial Cancer Treatment — Expert Gynecologic Oncologists"
             breadcrumbs={[
                 { label: "Home", href: "/" },
-                { label: "Gynecologic Cancers" },
+                { label: "Gynecologic Cancers", href: "/gynaecology/cancers" },
                 { label: "Endometrial Cancer" },
             ]}
             image="/images/gallery/operation-theatre-3.webp"

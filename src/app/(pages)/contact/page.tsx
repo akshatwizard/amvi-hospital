@@ -11,6 +11,7 @@ export const metadata: Metadata = {
         url: "/contact",
         siteName: "AMVI Hospitals",
         type: "website",
+        images: [{ url: "/images/hero/home-hero.png", alt: "AMVI Hospitals, Hyderabad" }],
     },
     alternates: {
         canonical: "/contact",

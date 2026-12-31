@@ -9,7 +9,7 @@ import { videoGroups, YOUTUBE_CHANNEL } from "@/constants/media";
 export const metadata: Metadata = {
     title: "Video Gallery | Fertility & Pregnancy Videos | AMVI Hospitals",
     description:
-        "Watch Dr. Shaivalini Kamarapu and the AMVI Hospitals team explain egg freezing, IVF, sperm health, normal delivery, pregnancy care and women's health, in English and Telugu.",
+        "Videos from Dr. Shaivalini Kamarapu and the AMVI Hospitals team on egg freezing, IVF, normal delivery and women's health, in English and Telugu.",
     alternates: { canonical: "/video-gallery" },
 };
 

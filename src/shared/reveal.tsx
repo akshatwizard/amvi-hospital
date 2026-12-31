@@ -1,6 +1,7 @@
 "use client";
 
 import { motion, useReducedMotion, Variants } from "motion/react";
+import { cn } from "@/lib/utils";
 
 type RevealProps = React.ComponentProps<typeof motion.div> & {
     children: React.ReactNode;
@@ -8,6 +9,8 @@ type RevealProps = React.ComponentProps<typeof motion.div> & {
     delay?: number;
     y?: number;
     duration?: number;
+    /** For content visible on page load: it shows at once instead of waiting for the scripts, which keeps loading fast. */
+    immediate?: boolean;
 };
 
 const variants = (y: number, duration: number, delay: number, reduced: boolean): Variants => ({
@@ -26,8 +29,11 @@ export default function Reveal({
     delay = 0,
     y = 60,
     duration = 0.9,
+    immediate = false,
 }: RevealProps) {
     const reduced = useReducedMotion();
+
+    if (immediate) return <div className={cn("hero-rise", className)}>{children}</div>;
 
     return (
         <motion.div

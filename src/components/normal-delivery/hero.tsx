@@ -7,7 +7,7 @@ export default function NormalDeliveryHero() {
             title="Normal Delivery — Natural Vaginal Childbirth"
             breadcrumbs={[
                 { label: "Home", href: "/" },
-                { label: "Maternity" },
+                { label: "Maternity", href: "/maternity" },
                 { label: "Normal Delivery" },
             ]}
             image="/images/gallery/labour-delivery-room.webp"

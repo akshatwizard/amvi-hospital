@@ -7,7 +7,7 @@ export default function DiagnosticLaparoscopyHero() {
             title="Diagnostic Laparoscopy in Hyderabad"
             breadcrumbs={[
                 { label: "Home", href: "/" },
-                { label: "Laparoscopic Surgery" },
+                { label: "Laparoscopic Surgery", href: "/laparoscopy" },
                 { label: "Diagnostic Laparoscopy" },
             ]}
             image="/images/gallery/operation-theatre-laparoscopy-tower.webp"

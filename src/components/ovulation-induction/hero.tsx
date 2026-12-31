@@ -7,7 +7,7 @@ export default function OvulationInductionHero() {
             title="Ovulation Induction for Irregular Cycles"
             breadcrumbs={[
                 { label: "Home", href: "/" },
-                { label: "Infertility" },
+                { label: "Infertility", href: "/infertility" },
                 { label: "Ovulation Induction" },
             ]}
             image="/images/gallery/ultrasound-scan-room.webp"

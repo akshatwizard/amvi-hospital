@@ -7,7 +7,7 @@ export default function VaginalReconstructionHero() {
             title="Vaginal Reconstruction in Hyderabad"
             breadcrumbs={[
                 { label: "Home", href: "/" },
-                { label: "Cosmetic Gynecology" },
+                { label: "Cosmetic Gynecology", href: "/cosmetic-gynecology" },
                 { label: "Vaginal Reconstruction" },
             ]}
             image="/images/gallery/operation-theatre-1.webp"

@@ -192,6 +192,8 @@ const legacyRedirects: Record<string, string> = {
 const locationAreaSlugs = [
   "gachibowli", "kokapet", "manikonda", "financial-district", "nanakramguda",
   "narsingi", "mehdipatnam", "tolichowki", "rajendranagar", "shaikpet",
+  "langar-houz", "bandlaguda", "manchi-revula", "kismatpur", "neknampur",
+  "golconda", "shamshabad", "vattinagulapalle",
 ];
 
 const nextConfig: NextConfig = {
@@ -237,6 +239,9 @@ const nextConfig: NextConfig = {
       },
       { source: "/fertility-hospital-in-attapur", destination: "/location/attapur", permanent: true },
       { source: "/fertility-hospital-in-puppalaguda", destination: "/location/puppalaguda", permanent: true },
+      // Old spelling of Bandlaguda, and Khajaguda, which the Puppalaguda branch serves
+      { source: "/fertility-hospital-in-bandalguda", destination: "/location/bandlaguda", permanent: true },
+      { source: "/fertility-hospital-in-khajaguda", destination: "/location/puppalaguda", permanent: true },
       { source: "/fertility-hospital-in-:area", destination: "/infertility", permanent: true },
       { source: "/fibroid-treatment-in-:area", destination: "/gynaecology/uterine-fibroids", permanent: true },
       { source: "/hysterectomy-treatment-in-:area", destination: "/laparoscopy/hysterectomy", permanent: true },

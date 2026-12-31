@@ -7,6 +7,8 @@ import { Section, Wrapper } from '@/shared/sections'
 import RevealText from '@/shared/reveal_text'
 import Reveal from '@/shared/reveal'
 import { cn } from '@/lib/utils'
+import JsonLd from '@/shared/json-ld'
+import { SITE_URL } from '@/lib/site'
 import { Breadcrumb } from '@/types/breadcrumb'
 
 type PageHeroProps = {
@@ -20,6 +22,24 @@ type PageHeroProps = {
     className?: string
 }
 
+// Tells Google where the page sits in the site, matching the visible trail.
+// The last item is the current page, so it needs no link.
+function breadcrumbSchema(breadcrumbs: Breadcrumb[]) {
+    const last = breadcrumbs.length - 1
+    return {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        itemListElement: breadcrumbs
+            .filter((crumb, i) => crumb.href || i === last)
+            .map((crumb, i) => ({
+                "@type": "ListItem",
+                position: i + 1,
+                name: crumb.label,
+                ...(crumb.href ? { item: `${SITE_URL}${crumb.href === "/" ? "" : crumb.href}` } : {}),
+            })),
+    }
+}
+
 export default function PageHero({ eyebrow, title, description, breadcrumbs, image, imageAlt, cta, className }: PageHeroProps) {
     const hasImage = !!image
 
@@ -31,6 +51,7 @@ export default function PageHero({ eyebrow, title, description, breadcrumbs, ima
                 className
             )}
         >
+            {breadcrumbs.length > 1 && <JsonLd data={breadcrumbSchema(breadcrumbs)} />}
             {hasImage ? (
                 <>
                     <Image
@@ -70,7 +91,7 @@ export default function PageHero({ eyebrow, title, description, breadcrumbs, ima
                     hasImage && 'md:py-28 lg:min-h-[76vh] md:min-h-[56vh] h-auto flex flex-col justify-center'
                 )}>
                 <Reveal>
-                    <nav className={cn('flex items-center gap-1.5 text-xs mb-3', hasImage ? 'text-rose-100/70' : 'text-warm-slate')}>
+                    <nav aria-label="Breadcrumb" className={cn('flex flex-wrap items-center gap-1.5 text-xs mb-3', hasImage ? 'text-rose-100/70' : 'text-warm-slate')}>
                         {breadcrumbs.map((crumb, i) => (
                             <span key={crumb.label} className='flex items-center gap-1.5'>
                                 {crumb.href ? (
@@ -111,11 +132,11 @@ export default function PageHero({ eyebrow, title, description, breadcrumbs, ima
                         'font-serif text-4xl md:text-5xl lg:text-6xl leading-[1.1] max-w-2xl',
                         hasImage ? 'text-petal-white' : 'text-plum-ink'
                     )}
-                    delay={0.1}
+                    immediate
                 />
 
                 {description && (
-                    <Reveal delay={0.2}>
+                    <Reveal immediate>
                         <p className={cn('mt-5 max-w-lg text-sm md:text-base leading-relaxed', hasImage ? 'text-rose-100/80' : 'text-warm-slate')}>
                             {description}
                         </p>

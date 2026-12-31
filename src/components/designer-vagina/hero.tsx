@@ -7,7 +7,7 @@ export default function DesignerVaginaHero() {
             title="Designer Vagina — Labiaplasty & Hymenoplasty in Hyderabad"
             breadcrumbs={[
                 { label: "Home", href: "/" },
-                { label: "Cosmetic Gynecology" },
+                { label: "Cosmetic Gynecology", href: "/cosmetic-gynecology" },
                 { label: "Designer Vagina" },
             ]}
             image="/images/gallery/patient-room-bed.webp"

@@ -7,7 +7,7 @@ export default function CervicalCancerHero() {
             title="Cervical Cancer Treatment — Expert Gynecologic Oncologists"
             breadcrumbs={[
                 { label: "Home", href: "/" },
-                { label: "Gynecologic Cancers" },
+                { label: "Gynecologic Cancers", href: "/gynaecology/cancers" },
                 { label: "Cervical Cancer" },
             ]}
             image="/images/gallery/operation-theatre-1.webp"

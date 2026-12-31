@@ -5,7 +5,7 @@ import ErectileDysfunctionContent from "@/components/erectile-dysfunction/conten
 export const metadata: Metadata = {
     title: "Erectile Dysfunction Treatment in Hyderabad | AMVI Hospitals",
     description:
-        "Confidential diagnosis and treatment for erectile dysfunction at AMVI Hospitals, Hyderabad — from lifestyle guidance to medication, counselling, and advanced options.",
+        "Confidential erectile dysfunction treatment at AMVI Hospitals, Hyderabad: lifestyle guidance, medication, counselling and advanced options.",
     alternates: { canonical: "/infertility/male/erectile-dysfunction" },
 };
 

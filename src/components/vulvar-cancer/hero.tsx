@@ -7,7 +7,7 @@ export default function VulvarCancerHero() {
             title="Vulvar Cancer Treatment — Gynecologic Oncology Experts"
             breadcrumbs={[
                 { label: "Home", href: "/" },
-                { label: "Gynecologic Cancers" },
+                { label: "Gynecologic Cancers", href: "/gynaecology/cancers" },
                 { label: "Vulvar Cancer" },
             ]}
             image="/images/gallery/operation-theatre-2.webp"

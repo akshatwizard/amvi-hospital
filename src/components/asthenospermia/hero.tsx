@@ -7,7 +7,7 @@ export default function AsthenospermiaHero() {
             title="Asthenospermia (Low Sperm Motility) Treatment"
             breadcrumbs={[
                 { label: "Home", href: "/" },
-                { label: "Infertility" },
+                { label: "Infertility", href: "/infertility" },
                 { label: "Asthenospermia" },
             ]}
             image="/images/gallery/andrology-lab-centrifuge-microscope.webp"

@@ -22,10 +22,10 @@ export default function HomeHero() {
                         as="h1"
                         text="Your journey to parenthood starts here"
                         className='text-4xl md:text-5xl lg:text-6xl text-plum-ink leading-[1.1]'
-                        delay={0.1}
+                        immediate
                     />
 
-                    <Reveal delay={0.3}>
+                    <Reveal immediate>
                         <p className='text-warm-slate text-sm md:text-base max-w-lg'>
                             Fertility assessment, IUI, IVF and ICSI, then pregnancy care and delivery with the same
                             team — led by Dr. Shaivalini Kamarapu, with over 20 years in fertility and reproductive medicine.
@@ -58,13 +58,14 @@ export default function HomeHero() {
                 </div>
 
                 <div className='relative w-full h-full flex items-center justify-center'>
-                    <Reveal delay={0.2} y={40} className='relative w-full'>
+                    <Reveal immediate className='relative w-full'>
                         <Image
                             src="/images/hero/home-hero.png"
                             alt="Fertility consultation at AMVI Hospitals, Hyderabad"
                             width={1080}
                             height={1080}
                             priority
+                            sizes="(min-width: 1280px) 560px, (min-width: 768px) 45vw, 100vw"
                             className='object-cover object-top w-full h-180'
                         />
                     </Reveal>

@@ -8,7 +8,7 @@ import ExtraSections from "@/shared/extra-sections";
 export const metadata: Metadata = {
     title: "Our Doctors | Dr. Shaivalini Kamarapu | AMVI Hospitals",
     description:
-        "Meet Dr. Shaivalini Kamarapu, IVF specialist and gynaecologist, and the full specialist team behind AMVI Hospital's women's health, fertility and maternity care.",
+        "Meet Dr. Shaivalini Kamarapu, IVF specialist and gynaecologist, and the team behind AMVI Hospitals' fertility, maternity and women's health care.",
     alternates: { canonical: "/about/doctors" },
 };
 

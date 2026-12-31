@@ -10,11 +10,15 @@ type RevealTextProps = {
     delay?: number;
     as?: "h1" | "h2" | "h3" | "p" | "span";
     serif?: boolean;
+    /** For page headings: shows at once instead of waiting for the scripts, which keeps loading fast. */
+    immediate?: boolean;
 };
 
-export default function RevealText({ text, className, delay = 0, as: Tag = "span", serif = true }: RevealTextProps) {
+export default function RevealText({ text, className, delay = 0, as: Tag = "span", serif = true, immediate = false }: RevealTextProps) {
     const words = text.split(" ");
     const reduced = useReducedMotion();
+
+    if (immediate) return <Tag className={cn("hero-rise", serif && "font-serif!", className)}>{text}</Tag>;
 
     return (
         <Tag className={className}>

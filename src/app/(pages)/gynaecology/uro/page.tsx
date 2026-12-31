@@ -4,9 +4,9 @@ import UrogynecologyHub from "@/components/urogynecology/hub";
 import ContactBanner from "@/components/home/contact_banner";
 
 export const metadata: Metadata = {
-    title: "Urogynecology & Pelvic Floor Care in Hyderabad | AMVI Hospitals",
+    title: "Urogynecology Care in Hyderabad | AMVI Hospitals",
     description:
-        "Urogynecology care in Hyderabad for prolapse, urinary incontinence and pelvic floor problems: assessment, non-surgical options, pelvic reconstruction and cystoscopy.",
+        "Urogynecology care in Hyderabad for prolapse, urinary incontinence and pelvic floor problems: assessment, non-surgical options and surgery.",
     alternates: { canonical: "/gynaecology/uro" },
 };
 

@@ -5,7 +5,7 @@ import InfertilityContent from "@/components/infertility/content";
 export const metadata: Metadata = {
     title: "Infertility Treatment in Hyderabad | AMVI Hospitals",
     description:
-        "Comprehensive infertility diagnostics and treatment at AMVI Hospitals, Hyderabad — assessment, male and female fertility care, and assisted reproductive techniques.",
+        "Infertility tests and treatment at AMVI Hospitals, Hyderabad: assessment for both partners, male and female fertility care, IUI, IVF and ICSI.",
     alternates: { canonical: "/infertility" },
 };
 

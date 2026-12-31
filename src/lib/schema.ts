@@ -1,4 +1,5 @@
 import { SITE_URL, SITE_NAME } from "@/lib/site"
+import { locations } from "@/constants/locations"
 import { socialLinks } from "@/constants/social"
 
 // schema.org data describing the hospital and its two branches.
@@ -17,6 +18,8 @@ const openingHours = [
     },
 ]
 
+const mapsUrl = (branch: string) => locations.find((l) => l.name === branch)?.mapsUrl
+
 // Values must come from schema.org's MedicalSpecialty list ("Fertility" is not one).
 const medicalSpecialty = ["Gynecologic", "Obstetric", "Surgical", "Pediatric", "Radiography"]
 
@@ -26,7 +29,9 @@ export const hospitalSchema = {
     "@id": `${SITE_URL}/#organization`,
     name: SITE_NAME,
     url: SITE_URL,
+    image: `${SITE_URL}/images/gallery/hospital-building-front.webp`,
     logo: `${SITE_URL}/images/logo/amvi-logo.png`,
+    telephone: "+91-91000-09669",
     email: "amvihospitals@gmail.com",
     // Official social profiles, so Google can link them to the hospital
     sameAs: Object.values(socialLinks).filter(Boolean),
@@ -38,7 +43,8 @@ export const hospitalSchema = {
             "@type": "MedicalClinic",
             "@id": `${SITE_URL}/#branch-puppalaguda`,
             name: `${SITE_NAME} — Puppalaguda`,
-            url: SITE_URL,
+            url: `${SITE_URL}/location/puppalaguda`,
+            hasMap: mapsUrl("Puppalaguda"),
             telephone: "+91-91000-09669",
             medicalSpecialty,
             openingHoursSpecification: openingHours,
@@ -56,7 +62,8 @@ export const hospitalSchema = {
             "@type": "MedicalClinic",
             "@id": `${SITE_URL}/#branch-attapur`,
             name: `${SITE_NAME} — Attapur`,
-            url: SITE_URL,
+            url: `${SITE_URL}/location/attapur`,
+            hasMap: mapsUrl("Attapur"),
             telephone: "+91-80088-42200",
             medicalSpecialty,
             openingHoursSpecification: openingHours,
@@ -71,4 +78,15 @@ export const hospitalSchema = {
             },
         },
     ],
+}
+
+// Homepage only: tells Google the site name to show in results.
+export const websiteSchema = {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": `${SITE_URL}/#website`,
+    name: SITE_NAME,
+    alternateName: "AMVI Hospital",
+    url: SITE_URL,
+    publisher: { "@id": `${SITE_URL}/#organization` },
 }

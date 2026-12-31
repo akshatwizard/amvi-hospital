@@ -12,8 +12,32 @@ import ExtraSections from '@/shared/extra-sections'
 import { extraSections } from '@/constants/extra-content'
 import { extraFaqs } from '@/constants/extra-content'
 import { stats } from '@/constants/stats'
+import { locationAreas } from '@/constants/location-areas'
 import { locations } from '@/constants/locations'
 import { LocationArea } from '@/types/location-area'
+
+// Treatment page for each service named in location-areas.ts
+const serviceLinks: Record<string, string> = {
+    "3D/4D Ultrasound": "/maternity/3d-4d-ultrasound",
+    "Advanced IVF Treatment": "/infertility/ivf",
+    "Cosmetic Gynaecology": "/cosmetic-gynecology",
+    "Fertility Preservation": "/fertility-preservation",
+    "Gynaecology": "/gynaecology",
+    "Health Checkups": "/gynaecology/health-checkup",
+    "High-Risk Pregnancy Care": "/maternity/high-risk-pregnancy",
+    "Infertility Assessment": "/infertility/assessment",
+    "Laparoscopic Surgery": "/laparoscopy",
+    "Maternity & Delivery Care": "/maternity",
+    "PCOS / PCOD Management": "/gynaecology/pcos",
+    "Painless Delivery": "/maternity/delivery/painless",
+}
+
+// Page for a nearby locality: a branch page, an area page, or none.
+function localityHref(name: string) {
+    if (locations.some((l) => l.name === name)) return `/location/${name.toLowerCase()}`
+    const match = locationAreas.find((a) => a.name === name)
+    return match && `/location/${match.slug}`
+}
 
 export default function LocationAreaContent({ area }: { area: LocationArea }) {
     const branch = locations.find((l) => l.name === area.nearestBranch)!
@@ -41,7 +65,8 @@ export default function LocationAreaContent({ area }: { area: LocationArea }) {
                         <Reveal delay={0.2}>
                             <div className='flex flex-col gap-2 mt-6 p-5 rounded-card bg-rose-50/60 border border-rose-100 w-fit'>
                                 <p className='font-serif text-base text-plum-ink flex items-center gap-2'>
-                                    <MapPin size={16} className='text-rose-600' /> Nearest branch: {branch.name}
+                                    <MapPin size={16} className='text-rose-600' /> Nearest branch:{' '}
+                                    <Link href={`/location/${branch.name.toLowerCase()}`} className='text-rose-700 hover:underline'>{branch.name}</Link>
                                 </p>
                                 <p className='text-sm text-warm-slate'>{branch.address}</p>
                                 <Link href={`tel:${branch.phoneHref}`} className='text-sm text-rose-700 flex items-center gap-2 mt-1 hover:underline'>
@@ -75,7 +100,9 @@ export default function LocationAreaContent({ area }: { area: LocationArea }) {
                                         <span className='mt-0.5 shrink-0 size-5 rounded-full bg-rose-100 text-rose-700 flex items-center justify-center'>
                                             <Check size={12} strokeWidth={3} />
                                         </span>
-                                        <p className='text-sm text-plum-ink leading-relaxed'>{service}</p>
+                                        {serviceLinks[service]
+                                            ? <Link href={serviceLinks[service]} className='text-sm text-plum-ink leading-relaxed hover:text-rose-700 hover:underline'>{service}</Link>
+                                            : <p className='text-sm text-plum-ink leading-relaxed'>{service}</p>}
                                     </StaggerItem>
                                 ))}
                             </StaggerContainer>
@@ -90,9 +117,9 @@ export default function LocationAreaContent({ area }: { area: LocationArea }) {
                             <StaggerContainer className='flex flex-wrap gap-2'>
                                 {area.nearbyLocalities.map((loc) => (
                                     <StaggerItem key={loc}>
-                                        <span className='inline-flex text-sm text-rose-700 bg-petal-white border border-rose-100 rounded-full px-4 py-2'>
-                                            {loc}
-                                        </span>
+                                        {localityHref(loc)
+                                            ? <Link href={localityHref(loc)!} className='inline-flex text-sm text-rose-700 bg-petal-white border border-rose-100 rounded-full px-4 py-2 hover:bg-rose-100 transition-colors'>{loc}</Link>
+                                            : <span className='inline-flex text-sm text-rose-700 bg-petal-white border border-rose-100 rounded-full px-4 py-2'>{loc}</span>}
                                     </StaggerItem>
                                 ))}
                             </StaggerContainer>

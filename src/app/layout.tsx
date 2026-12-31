@@ -31,8 +31,8 @@ const jakarta = Plus_Jakarta_Sans({
 export const metadata: Metadata = {
   // Makes every relative canonical/OG URL absolute on the www domain.
   metadataBase: new URL(SITE_URL),
-  title: "AMVI Hospitals Hyderabad | IVF & Fertility Centre, Maternity Care",
-  description: "AMVI Hospitals, Hyderabad — IVF and fertility centre: IVF, ICSI, IUI, egg freezing and PCOS care, with maternity, normal and painless delivery. Puppalaguda & Attapur, open 24/7.",
+  title: "AMVI Hospitals | IVF & Maternity Hospital in Hyderabad",
+  description: "IVF, ICSI, IUI, egg freezing and PCOS care, plus maternity, normal and painless delivery in Hyderabad. Branches at Puppalaguda and Attapur, open 24/7.",
   openGraph: {
     siteName: SITE_NAME,
     locale: "en_IN",
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
-      lang="en"
+      lang="en-IN"
       className={cn("antialiased", fraunces.variable, jakarta.variable, "font-sans", inter.variable)}
     >
       <SmoothScrollProvider>

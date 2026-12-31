@@ -7,7 +7,7 @@ export default function CasaHero() {
             title="Computer Assisted Semen Analysis (CASA)"
             breadcrumbs={[
                 { label: "Home", href: "/" },
-                { label: "Infertility" },
+                { label: "Infertility", href: "/infertility" },
                 { label: "CASA" },
             ]}
             image="/images/gallery/andrology-lab-centrifuge-microscope.webp"

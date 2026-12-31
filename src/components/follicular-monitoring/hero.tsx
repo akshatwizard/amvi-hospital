@@ -7,7 +7,7 @@ export default function FollicularMonitoringHero() {
             title="Follicular Monitoring & Ovulation Tracking"
             breadcrumbs={[
                 { label: "Home", href: "/" },
-                { label: "Infertility" },
+                { label: "Infertility", href: "/infertility" },
                 { label: "Follicular Monitoring" },
             ]}
             image="/images/gallery/ultrasound-scan-room.webp"

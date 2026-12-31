@@ -7,7 +7,7 @@ export default function CystoscopyHero() {
             title="Cystoscopy Procedure — Diagnostic Urologic Examination"
             breadcrumbs={[
                 { label: "Home", href: "/" },
-                { label: "Urogynecology" },
+                { label: "Urogynecology", href: "/gynaecology/uro" },
                 { label: "Cystoscopy" },
             ]}
             image="/images/gallery/operation-theatre-3.webp"

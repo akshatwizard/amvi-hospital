@@ -5,7 +5,7 @@ import CasaContent from "@/components/casa/content";
 export const metadata: Metadata = {
     title: "CASA Semen Analysis in Hyderabad | AMVI Hospitals",
     description:
-        "Advanced computer assisted semen analysis (CASA) at AMVI Hospitals, Hyderabad — accurate, reproducible male fertility evaluation using digital imaging and analysis.",
+        "Computer assisted semen analysis (CASA) at AMVI Hospitals, Hyderabad: detailed male fertility testing using digital imaging and analysis.",
     alternates: { canonical: "/infertility/casa" },
 };
 

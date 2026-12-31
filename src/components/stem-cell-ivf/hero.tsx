@@ -7,7 +7,7 @@ export default function StemCellIvfHero() {
             title="Stem Cell IVF Treatment — Regenerative Medicine Approach"
             breadcrumbs={[
                 { label: "Home", href: "/" },
-                { label: "Infertility" },
+                { label: "Infertility", href: "/infertility" },
                 { label: "Stem Cell IVF" },
             ]}
             image="/images/gallery/ivf-lab-laminar-flow-workstation.webp"

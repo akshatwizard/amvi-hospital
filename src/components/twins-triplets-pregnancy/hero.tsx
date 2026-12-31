@@ -7,7 +7,7 @@ export default function TwinsTripletsHero() {
             title="Twins or Triplets Pregnancy — Multiple Gestation Care"
             breadcrumbs={[
                 { label: "Home", href: "/" },
-                { label: "Maternity" },
+                { label: "Maternity", href: "/maternity" },
                 { label: "Twins / Triplet Pregnancy" },
             ]}
             image="/images/gallery/patient-room-with-sofa.webp"

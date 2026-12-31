@@ -7,7 +7,7 @@ export default function OShotHero() {
             title="O-Shot® — Orgasm Enhancement & Sexual Wellness"
             breadcrumbs={[
                 { label: "Home", href: "/" },
-                { label: "Cosmetic Gynecology" },
+                { label: "Cosmetic Gynecology", href: "/cosmetic-gynecology" },
                 { label: "O-Shot" },
             ]}
             image="/images/gallery/recovery-ward.webp"

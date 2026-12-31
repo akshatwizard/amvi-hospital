@@ -47,9 +47,9 @@ export const branches: Record<Branch["slug"], Branch> = {
     attapur: {
         slug: "attapur",
         name: "Attapur",
-        title: "Fertility & Maternity Hospital in Attapur, Hyderabad | AMVI Hospitals",
+        title: "IVF & Maternity Hospital in Attapur | AMVI Hospitals",
         description:
-            "AMVI Hospitals Attapur — IVF, fertility treatment, maternity care, laparoscopy and women's healthcare on Rajendra Nagar Road, Attapur. Call +91 80088 42200 to book.",
+            "IVF, fertility, maternity, laparoscopy and women's care at AMVI Hospitals, Rajendra Nagar Road, Attapur. Open 24/7. Call +91 80088 42200.",
         heading: "Fertility & Maternity Centre in Attapur, Hyderabad",
         tagline: "Comprehensive women's health, fertility, gynaecology and maternity care at AMVI Hospital, Attapur.",
         intro: [
@@ -93,9 +93,9 @@ export const branches: Record<Branch["slug"], Branch> = {
     puppalaguda: {
         slug: "puppalaguda",
         name: "Puppalaguda",
-        title: "Fertility & Maternity Hospital in Puppalaguda, Hyderabad | AMVI Hospitals",
+        title: "IVF & Maternity Hospital in Puppalaguda | AMVI Hospitals",
         description:
-            "AMVI Hospitals Puppalaguda — IVF, fertility treatment, maternity care, laparoscopy and women's healthcare near Narsingi, Manikonda and Gachibowli. Call +91 91000 09669 to book.",
+            "IVF, fertility, maternity and women's care at AMVI Hospitals, Puppalaguda, near Narsingi, Manikonda and Gachibowli. Open 24/7. Call +91 91000 09669.",
         heading: "Women's Maternity & Fertility Hospital in Puppalaguda, Hyderabad",
         tagline: "Comprehensive women's health, fertility, gynaecology and maternity care at AMVI Hospital, Puppalaguda.",
         intro: [

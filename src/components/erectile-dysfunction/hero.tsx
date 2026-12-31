@@ -7,7 +7,7 @@ export default function ErectileDysfunctionHero() {
             title="Erectile Dysfunction Treatment in Hyderabad"
             breadcrumbs={[
                 { label: "Home", href: "/" },
-                { label: "Infertility" },
+                { label: "Infertility", href: "/infertility" },
                 { label: "Erectile Dysfunction" },
             ]}
             image="/images/gallery/private-patient-room.webp"

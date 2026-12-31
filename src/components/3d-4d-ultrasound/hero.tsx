@@ -7,7 +7,7 @@ export default function UltrasoundHero() {
             title="3D/4D Ultrasound — Real-Time Imaging of the Fetus"
             breadcrumbs={[
                 { label: "Home", href: "/" },
-                { label: "Maternity" },
+                { label: "Maternity", href: "/maternity" },
                 { label: "3D/4D Ultrasound" },
             ]}
             image="/images/gallery/ultrasound-scan-room.webp"

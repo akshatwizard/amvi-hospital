@@ -7,7 +7,7 @@ export default function PainlessDeliveryHero() {
             title="Painless Delivery — Epidural Analgesia for Labour"
             breadcrumbs={[
                 { label: "Home", href: "/" },
-                { label: "Maternity" },
+                { label: "Maternity", href: "/maternity" },
                 { label: "Painless Delivery" },
             ]}
             image="/images/gallery/labour-delivery-room-3.webp"

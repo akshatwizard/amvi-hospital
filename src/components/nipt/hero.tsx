@@ -7,8 +7,8 @@ export default function NiptHero() {
             title="Non-Invasive Prenatal Testing (NIPT)"
             breadcrumbs={[
                 { label: "Home", href: "/" },
-                { label: "Maternity" },
-                { label: "Chromosome Test" },
+                { label: "Maternity", href: "/maternity" },
+                { label: "Chromosome Test", href: "/maternity" },
                 { label: "NIPT" },
             ]}
             image="/images/gallery/laboratory-analysers.webp"

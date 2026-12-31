@@ -7,7 +7,7 @@ export default function OligospermiaHero() {
             title="Low Sperm Count (Oligospermia) Treatment"
             breadcrumbs={[
                 { label: "Home", href: "/" },
-                { label: "Infertility" },
+                { label: "Infertility", href: "/infertility" },
                 { label: "Oligospermia" },
             ]}
             image="/images/gallery/andrology-lab-centrifuge-microscope.webp"

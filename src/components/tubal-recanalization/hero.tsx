@@ -7,7 +7,7 @@ export default function TubalRecanalizationHero() {
             title="Tubal Recanalization in Hyderabad"
             breadcrumbs={[
                 { label: "Home", href: "/" },
-                { label: "Laparoscopic Surgery" },
+                { label: "Laparoscopic Surgery", href: "/laparoscopy" },
                 { label: "Tubal Recanalization" },
             ]}
             image="/images/gallery/laparoscopic-surgery-theatre.webp"

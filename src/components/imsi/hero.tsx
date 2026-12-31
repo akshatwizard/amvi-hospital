@@ -7,7 +7,7 @@ export default function ImsiHero() {
             title="IMSI Fertility Treatment — Precise Sperm Selection"
             breadcrumbs={[
                 { label: "Home", href: "/" },
-                { label: "Infertility" },
+                { label: "Infertility", href: "/infertility" },
                 { label: "IMSI" },
             ]}
             image="/images/gallery/andrology-lab-centrifuge-microscope.webp"

@@ -7,7 +7,7 @@ export default function HighRiskPregnancyHero() {
             title="High-Risk Pregnancy — Comprehensive Care for Complex Cases"
             breadcrumbs={[
                 { label: "Home", href: "/" },
-                { label: "Maternity" },
+                { label: "Maternity", href: "/maternity" },
                 { label: "High-Risk Pregnancy" },
             ]}
             image="/images/gallery/private-room-with-tv.webp"

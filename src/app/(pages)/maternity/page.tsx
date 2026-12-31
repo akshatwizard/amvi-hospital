@@ -9,7 +9,7 @@ import MaternityFaq from "@/components/maternity-hub/faq";
 export const metadata: Metadata = {
     title: "Maternity & Delivery Care in Hyderabad | AMVI Hospitals",
     description:
-        "Complete maternity care in Hyderabad at AMVI Hospitals — antenatal check-ups, high-risk pregnancy management, 3D/4D scans, normal, painless and cesarean delivery. Puppalaguda & Attapur.",
+        "Maternity care in Hyderabad at AMVI Hospitals: antenatal check-ups, high-risk pregnancy care, 3D/4D scans, and normal, painless and cesarean delivery.",
     alternates: { canonical: "/maternity" },
 };
 

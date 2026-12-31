@@ -7,7 +7,7 @@ export default function IvfHero() {
             title="IVF Treatment in Hyderabad — Advanced Fertility Care"
             breadcrumbs={[
                 { label: "Home", href: "/" },
-                { label: "Infertility" },
+                { label: "Infertility", href: "/infertility" },
                 { label: "IVF" },
             ]}
             image="/images/gallery/ivf-lab-workstation-microscope.webp"

@@ -19,8 +19,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     if (!area) return {};
 
     return {
-        title: `Fertility & Maternity Center near ${area.name}, Hyderabad | AMVI Hospitals`,
-        description: `AMVI Hospitals serves ${area.name} and nearby areas with IVF, maternity, gynaecology and laparoscopic care from our ${area.nearestBranch} branch. Book a consultation today.`,
+        title: `IVF & Maternity Hospital near ${area.name} | AMVI Hospitals`,
+        description: `IVF, maternity, gynaecology and laparoscopic care for ${area.name}, Hyderabad, from the AMVI Hospitals ${area.nearestBranch} branch. Open 24/7.`,
         alternates: { canonical: `/location/${area.slug}` },
     };
 }
@@ -38,7 +38,7 @@ export default async function LocationAreaPage({ params }: Props) {
                 description={`IVF, maternity, gynaecology and laparoscopic care for patients in and around ${area.name}, from our ${area.nearestBranch} branch.`}
                 breadcrumbs={[
                     { label: "Home", href: "/" },
-                    { label: "Location" },
+                    { label: "Location", href: "/location" },
                     { label: area.name },
                 ]}
                 cta={{ label: "Book a consultation", href: "/contact" }}

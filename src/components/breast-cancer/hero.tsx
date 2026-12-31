@@ -7,7 +7,7 @@ export default function BreastCancerHero() {
             title="Breast Cancer Treatment — Comprehensive Breast Care"
             breadcrumbs={[
                 { label: "Home", href: "/" },
-                { label: "Gynecologic Cancers" },
+                { label: "Gynecologic Cancers", href: "/gynaecology/cancers" },
                 { label: "Breast Cancer" },
             ]}
             image="/images/gallery/operation-theatre-2.webp"

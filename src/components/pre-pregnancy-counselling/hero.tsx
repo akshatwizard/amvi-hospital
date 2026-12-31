@@ -7,7 +7,7 @@ export default function PrePregnancyCounsellingHero() {
             title="Pre-Pregnancy Counselling — Plan for a Healthy Pregnancy"
             breadcrumbs={[
                 { label: "Home", href: "/" },
-                { label: "Maternity" },
+                { label: "Maternity", href: "/maternity" },
                 { label: "Pre-Pregnancy Counselling" },
             ]}
             image="/images/gallery/private-patient-room.webp"

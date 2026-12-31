@@ -7,7 +7,7 @@ export default function ObGynUltrasoundHero() {
             title="Obstetrics & Gynecologic (OB-GYN) Ultrasound — Fetal Imaging"
             breadcrumbs={[
                 { label: "Home", href: "/" },
-                { label: "Maternity" },
+                { label: "Maternity", href: "/maternity" },
                 { label: "OB/GYN Ultrasound" },
             ]}
             image="/images/gallery/ultrasound-scan-room.webp"

@@ -5,7 +5,7 @@ import QuadScreenContent from "@/components/quad-screen/content"
 export const metadata: Metadata = {
     title: "Quad Marker Test (Quad Screen) Hyderabad | AMVI Hospitals",
     description:
-        "Quad screen testing at AMVI Hospitals, Hyderabad — second-trimester prenatal screening for chromosomal conditions and certain birth defects under expert obstetric care.",
+        "Quad marker test at AMVI Hospitals, Hyderabad: second-trimester screening for chromosomal conditions and certain birth defects.",
     alternates: {
         canonical: "/maternity/screening/quad-screen",
     },

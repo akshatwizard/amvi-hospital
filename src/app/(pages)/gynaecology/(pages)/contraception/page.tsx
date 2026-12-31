@@ -3,9 +3,9 @@ import ContraceptionHero from "@/components/contraception/hero";
 import ContraceptionContent from "@/components/contraception/content";
 
 export const metadata: Metadata = {
-    title: "Contraception & Birth Control Options | AMVI Hospitals",
+    title: "Contraception & Birth Control in Hyderabad | AMVI Hospitals",
     description:
-        "Personalised guidance on birth control methods — pills, IUDs, implants, injections, and permanent options — from Dr. Shaivalini Kamarapu at AMVI Hospitals, Hyderabad.",
+        "Personal guidance on birth control in Hyderabad: pills, IUDs, implants, injections and permanent options, with Dr. Shaivalini Kamarapu at AMVI Hospitals.",
     alternates: { canonical: "/gynaecology/contraception" },
 };
 

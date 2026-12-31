@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import JsonLd from "@/shared/json-ld";
+import { websiteSchema } from "@/lib/schema";
 import HomeHero from "@/components/home/hero";
 import Specialties from "@/components/home/specialties";
 import Highlights from "@/components/home/highlights";
@@ -21,6 +23,7 @@ export const metadata: Metadata = {
 export default function Home() {
   return (
     <main>
+      <JsonLd data={websiteSchema} />
       <HomeHero />
       <Specialties />
       <CareJourney />

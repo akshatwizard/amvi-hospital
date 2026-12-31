@@ -7,7 +7,7 @@ export default function IuiHero() {
             title="IUI Treatment in Hyderabad — Intrauterine Insemination"
             breadcrumbs={[
                 { label: "Home", href: "/" },
-                { label: "Infertility" },
+                { label: "Infertility", href: "/infertility" },
                 { label: "IUI" },
             ]}
             image="/images/gallery/ivf-lab-laminar-flow-workstation.webp"

@@ -32,6 +32,7 @@ export const urogynecologyConditionNav: ConditionNavLink[] = [
 export const infertilityConditionNav: ConditionNavLink[] = [
     { name: "Infertility Assessment", href: "/infertility/assessment" },
     { name: "Genetic Screening", href: "/infertility/genetic-screening" },
+    { name: "PGT (Embryo Testing)", href: "/infertility/pgt" },
     { name: "Follicular Monitoring", href: "/infertility/follicular-monitoring" },
     { name: "Ovulation Induction", href: "/infertility/ovulation-induction" },
     { name: "CASA", href: "/infertility/casa" },
@@ -44,6 +45,7 @@ export const infertilityConditionNav: ConditionNavLink[] = [
     { name: "ICSI", href: "/infertility/icsi" },
     { name: "IMSI", href: "/infertility/imsi" },
     { name: "Stem Cell IVF", href: "/infertility/stem-cell-ivf" },
+    { name: "Stem Cell Therapy", href: "/infertility/stem-cell-therapy" },
     { name: "IUI", href: "/infertility/iui" },
     { name: "PICSI", href: "/infertility/picsi" },
     { name: "IVF Failure", href: "/infertility/ivf-failure" },

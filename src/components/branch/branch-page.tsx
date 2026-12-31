@@ -5,9 +5,7 @@ import { Section, Wrapper } from '@/shared/sections'
 import Reveal from '@/shared/reveal'
 import RevealText from '@/shared/reveal_text'
 import FaqAccordion from '@/shared/faq-accordion'
-import JsonLd from '@/shared/json-ld'
 import ContactBanner from '@/components/home/contact_banner'
-import { SITE_URL } from '@/lib/site'
 import { locations } from '@/constants/locations'
 import { locationAreas } from '@/constants/location-areas'
 import { googleReviewLinks } from '@/constants/social'
@@ -20,15 +18,6 @@ export default function BranchPage({ branch }: { branch: Branch }) {
 
     return (
         <main>
-            <JsonLd data={{
-                "@context": "https://schema.org",
-                "@type": "BreadcrumbList",
-                itemListElement: [
-                    { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
-                    { "@type": "ListItem", position: 2, name: "Locations", item: `${SITE_URL}/location` },
-                    { "@type": "ListItem", position: 3, name: branch.name, item: `${SITE_URL}/location/${branch.slug}` },
-                ],
-            }} />
             <PageHero
                 eyebrow={`AMVI Hospitals ${branch.name}`}
                 title={branch.heading}

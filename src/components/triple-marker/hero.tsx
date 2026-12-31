@@ -7,8 +7,8 @@ export default function TripleMarkerHero() {
             title="Triple Marker Test — Prenatal Screening"
             breadcrumbs={[
                 { label: "Home", href: "/" },
-                { label: "Maternity" },
-                { label: "Chromosome Test" },
+                { label: "Maternity", href: "/maternity" },
+                { label: "Chromosome Test", href: "/maternity" },
                 { label: "Triple Marker Test" },
             ]}
             image="/images/gallery/laboratory-analysers.webp"

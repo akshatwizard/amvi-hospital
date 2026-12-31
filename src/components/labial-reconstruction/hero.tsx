@@ -7,7 +7,7 @@ export default function LabialReconstructionHero() {
             title="Labial Reconstruction in Hyderabad"
             breadcrumbs={[
                 { label: "Home", href: "/" },
-                { label: "Cosmetic Gynecology" },
+                { label: "Cosmetic Gynecology", href: "/cosmetic-gynecology" },
                 { label: "Labial Reconstruction" },
             ]}
             image="/images/gallery/operation-theatre-2.webp"

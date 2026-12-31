@@ -7,7 +7,7 @@ export default function HymenoplastyHero() {
             title="Hymenoplasty in Hyderabad"
             breadcrumbs={[
                 { label: "Home", href: "/" },
-                { label: "Cosmetic Gynecology" },
+                { label: "Cosmetic Gynecology", href: "/cosmetic-gynecology" },
                 { label: "Hymenoplasty" },
             ]}
             image="/images/gallery/operation-theatre-3.webp"

@@ -7,7 +7,7 @@ export default function TummyTuckHero() {
             title="Tummy Tuck Surgery — Abdominoplasty in Hyderabad"
             breadcrumbs={[
                 { label: "Home", href: "/" },
-                { label: "Cosmetic Gynecology" },
+                { label: "Cosmetic Gynecology", href: "/cosmetic-gynecology" },
                 { label: "Tummy Tuck" },
             ]}
             image="/images/blog/what-is-monsplasty.webp"

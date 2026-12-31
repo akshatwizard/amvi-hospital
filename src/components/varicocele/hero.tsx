@@ -7,7 +7,7 @@ export default function VaricoceleHero() {
             title="Varicocele Treatment in Hyderabad"
             breadcrumbs={[
                 { label: "Home", href: "/" },
-                { label: "Infertility" },
+                { label: "Infertility", href: "/infertility" },
                 { label: "Varicocele" },
             ]}
             image="/images/gallery/operation-theatre-2.webp"

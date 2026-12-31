@@ -4,7 +4,7 @@ import { navItems } from '@/constants/menu';
 import { cn } from '@/lib/utils';
 import { Section, Wrapper } from '@/shared/sections'
 import { ChevronDown } from 'lucide-react';
-import { AnimatePresence, motion, useMotionValueEvent, useReducedMotion, useScroll } from 'motion/react';
+import { useMotionValueEvent, useScroll } from 'motion/react';
 import Link from 'next/link';
 import React from 'react'
 
@@ -12,7 +12,6 @@ export default function DesktopNav() {
     const [active, setActive] = React.useState<string | null>(null)
     const { scrollY } = useScroll();
     const [scrolled, setScrolled] = React.useState<boolean | null>(false);
-    const reduced = useReducedMotion()
 
     useMotionValueEvent(scrollY, "change", (current) => {
         if (current > 117) {
@@ -60,15 +59,9 @@ export default function DesktopNav() {
                                     )}
                                 </Link>
 
-                                <AnimatePresence>
-                                    {has_sub_menu && is_active && (
-                                        <motion.div
-                                            initial={reduced ? { opacity: 0 } : { opacity: 0, y: 8 }}
-                                            animate={{ opacity: 1, y: 0 }}
-                                            exit={reduced ? { opacity: 0 } : { opacity: 0, y: 8 }}
-                                            transition={{ duration: 0.18, ease: [0.22, 1, 0.36, 1] }}
-                                            className="absolute top-full left-0 min-w-64 overflow-hidden"
-                                        >
+                                {/* Always in the page (hidden until hover) so Google can follow every menu link. */}
+                                    {has_sub_menu && (
+                                        <div className={cn("absolute top-full left-0 min-w-64 overflow-hidden hero-rise", is_active ? "block" : "hidden")}>
                                             <div className="bg-petal-white border border-rose-100 shadow-soft py-2">
                                                 {item.sub_menu!.map((sub) => (
                                                     <Link
@@ -81,19 +74,11 @@ export default function DesktopNav() {
                                                     </Link>
                                                 ))}
                                             </div>
-                                        </motion.div>
+                                        </div>
                                     )}
-                                </AnimatePresence>
 
-                                <AnimatePresence>
-                                    {has_mega_menu && is_active && (
-                                        <motion.div
-                                            initial={reduced ? { opacity: 0 } : { opacity: 0, y: 8 }}
-                                            animate={{ opacity: 1, y: 0 }}
-                                            exit={reduced ? { opacity: 0 } : { opacity: 0, y: 8 }}
-                                            transition={{ duration: 0.18, ease: [0.22, 1, 0.36, 1] }}
-                                            className="absolute top-full max-w-max"
-                                        >
+                                    {has_mega_menu && (
+                                        <div className={cn("absolute top-full max-w-max hero-rise", is_active ? "block" : "hidden")}>
                                             <div className="max-w-7xl mx-auto bg-petal-white border border-rose-100 shadow-soft p-8">
                                                 <div className="grid grid-cols-[1fr_1fr_1fr_1.2fr] gap-8">
                                                     {item.columns!.map((col) => (
@@ -117,9 +102,8 @@ export default function DesktopNav() {
                                                     ))}
                                                 </div>
                                             </div>
-                                        </motion.div>
+                                        </div>
                                     )}
-                                </AnimatePresence>
                             </div>
                         )
                     })}

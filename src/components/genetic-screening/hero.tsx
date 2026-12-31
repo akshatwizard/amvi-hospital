@@ -7,7 +7,7 @@ export default function GeneticScreeningHero() {
             title="Preimplantation Genetic Screening (PGS)"
             breadcrumbs={[
                 { label: "Home", href: "/" },
-                { label: "Infertility" },
+                { label: "Infertility", href: "/infertility" },
                 { label: "Genetic Screening" },
             ]}
             image="/images/gallery/laboratory-analysers.webp"

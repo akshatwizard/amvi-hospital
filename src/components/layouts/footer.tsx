@@ -17,6 +17,10 @@ const quick_links = [
     { name: "About AMVI", href: "/about" },
     { name: "About the Doctor", href: "/about/doctors" },
     { name: "Blog", href: "/blog" },
+    { name: "Our Locations", href: "/location" },
+    { name: "Patient Guide", href: "/patient-guide" },
+    { name: "Image Gallery", href: "/image-gallery" },
+    { name: "Video Gallery", href: "/video-gallery" },
     { name: "FAQs", href: "/#faq" },
 ]
 
@@ -78,7 +82,7 @@ export default function Footer() {
                     <div className='flex flex-col gap-5'>
                         {locations.map((loc) => (
                             <div key={loc.name} className='flex flex-col gap-1.5'>
-                                <p className='text-sm text-petal-white'>{loc.name}</p>
+                                <Link href={`/location/${loc.name.toLowerCase()}`} className='text-sm text-petal-white hover:underline w-fit'>{loc.name}</Link>
                                 <p className='text-xs text-rose-100/60 leading-relaxed max-w-xs'>{loc.address}</p>
                                 <a
                                     href={`tel:${loc.phoneHref}`}

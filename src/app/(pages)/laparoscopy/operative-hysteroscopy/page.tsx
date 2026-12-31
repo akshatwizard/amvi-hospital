@@ -5,7 +5,7 @@ import OperativeHysteroscopyContent from "@/components/operative-hysteroscopy/co
 export const metadata: Metadata = {
     title: "Operative Hysteroscopy in Hyderabad | AMVI Hospitals",
     description:
-        "Minimally invasive operative hysteroscopy at AMVI Hospitals, Hyderabad — diagnosing and treating fibroids, polyps, adhesions, and abnormal bleeding in a single procedure.",
+        "Operative hysteroscopy at AMVI Hospitals, Hyderabad: finding and treating fibroids, polyps, adhesions and abnormal bleeding in one procedure.",
     alternates: { canonical: "/laparoscopy/operative-hysteroscopy" },
 };
 

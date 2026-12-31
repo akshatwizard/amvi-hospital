@@ -7,8 +7,8 @@ export default function AmniocentesisHero() {
             title="Amniocentesis Test — Prenatal Genetic Testing"
             breadcrumbs={[
                 { label: "Home", href: "/" },
-                { label: "Maternity" },
-                { label: "Chromosome Test" },
+                { label: "Maternity", href: "/maternity" },
+                { label: "Chromosome Test", href: "/maternity" },
                 { label: "Amniocentesis" },
             ]}
             image="/images/gallery/ultrasound-scan-room.webp"

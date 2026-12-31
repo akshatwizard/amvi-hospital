@@ -7,7 +7,7 @@ export default function LaparoscopicMyomectomyHero() {
             title="Laparoscopic Myomectomy in Hyderabad"
             breadcrumbs={[
                 { label: "Home", href: "/" },
-                { label: "Laparoscopic Surgery" },
+                { label: "Laparoscopic Surgery", href: "/laparoscopy" },
                 { label: "Myomectomy" },
             ]}
             image="/images/gallery/operation-theatre-laparoscopy-tower.webp"

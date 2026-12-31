@@ -7,7 +7,7 @@ export default function PicsiHero() {
             title="Physiological Intracytoplasmic Sperm Injection (PICSI)"
             breadcrumbs={[
                 { label: "Home", href: "/" },
-                { label: "Infertility" },
+                { label: "Infertility", href: "/infertility" },
                 { label: "PICSI" },
             ]}
             image="/images/gallery/ivf-lab-laminar-flow-workstation.webp"

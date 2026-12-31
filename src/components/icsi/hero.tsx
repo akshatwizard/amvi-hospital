@@ -7,7 +7,7 @@ export default function IcsiHero() {
             title="ICSI Treatment in Hyderabad — Advanced Solution for Male Infertility"
             breadcrumbs={[
                 { label: "Home", href: "/" },
-                { label: "Infertility" },
+                { label: "Infertility", href: "/infertility" },
                 { label: "ICSI" },
             ]}
             image="/images/gallery/ivf-lab-workstation-microscope.webp"

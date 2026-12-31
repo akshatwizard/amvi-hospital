@@ -5,7 +5,7 @@ import LaparoscopicHysterectomyContent from "@/components/laparoscopic-hysterect
 export const metadata: Metadata = {
     title: "Laparoscopic Hysterectomy in Hyderabad | AMVI Hospitals",
     description:
-        "Minimally invasive laparoscopic hysterectomy at AMVI Hospitals, Hyderabad — faster recovery, smaller incisions, and expert surgical care from Dr. Shaivalini Kamarapu.",
+        "Laparoscopic hysterectomy at AMVI Hospitals, Hyderabad: smaller incisions, faster recovery and surgical care from Dr. Shaivalini Kamarapu.",
     alternates: { canonical: "/laparoscopy/hysterectomy" },
 };
 

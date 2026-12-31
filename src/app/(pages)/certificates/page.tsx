@@ -5,9 +5,9 @@ import CertificateGrid from "@/components/certificates/certificate-grid"
 import ContactBanner from "@/components/home/contact_banner"
 
 export const metadata: Metadata = {
-    title: "Certificates & Awards | Dr. Shaivalini Kamarapu | AMVI Hospitals",
+    title: "Dr. Shaivalini Kamarapu: Certificates | AMVI Hospitals",
     description:
-        "Certifications of Dr. Shaivalini Kamarapu, AMVI Hospitals Hyderabad — robotic and endometriosis surgery (Kiel, Germany), advanced laparoscopy fellowship, IVF and clinical embryology, and cosmetic gynaecology.",
+        "Training and certificates of Dr. Shaivalini Kamarapu: robotic and endometriosis surgery (Kiel, Germany), laparoscopy, IVF and cosmetic gynaecology.",
     alternates: { canonical: "/certificates" },
 }
 

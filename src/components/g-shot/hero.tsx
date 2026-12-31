@@ -7,7 +7,7 @@ export default function GShotHero() {
             title="G-Shot® — Non-Surgical Vaginal Rejuvenation"
             breadcrumbs={[
                 { label: "Home", href: "/" },
-                { label: "Cosmetic Gynecology" },
+                { label: "Cosmetic Gynecology", href: "/cosmetic-gynecology" },
                 { label: "G-Shot" },
             ]}
             image="/images/gallery/ward-beds.webp"

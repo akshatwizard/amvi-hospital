@@ -7,7 +7,7 @@ export default function ProlapseHero() {
             title="Prolapse Treatment — Pelvic Organ Prolapse Repair"
             breadcrumbs={[
                 { label: "Home", href: "/" },
-                { label: "Urogynecology" },
+                { label: "Urogynecology", href: "/gynaecology/uro" },
                 { label: "Prolapse" },
             ]}
             image="/images/gallery/operation-theatre-2.webp"

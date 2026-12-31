@@ -5,7 +5,7 @@ import ProlapseContent from "@/components/prolapse/content";
 export const metadata: Metadata = {
     title: "Pelvic Organ Prolapse Treatment Hyderabad | AMVI Hospitals",
     description:
-        "Advanced prolapse treatment in Hyderabad at AMVI Hospitals — types, causes, symptoms and both non-surgical and surgical treatment options for pelvic organ prolapse.",
+        "Pelvic organ prolapse treatment in Hyderabad at AMVI Hospitals: types, causes, symptoms, and non-surgical and surgical treatment options.",
     alternates: { canonical: "/gynaecology/uro/prolapse" },
 };
 

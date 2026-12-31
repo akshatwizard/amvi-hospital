@@ -5,7 +5,7 @@ import NiptContent from "@/components/nipt/content";
 export const metadata: Metadata = {
     title: "NIPT (Non-Invasive Prenatal Test) Hyderabad | AMVI Hospitals",
     description:
-        "Non-invasive prenatal testing (NIPT) at AMVI Hospitals, Hyderabad — highly accurate prenatal screening for common chromosomal conditions under expert obstetric care.",
+        "Non-invasive prenatal testing (NIPT) at AMVI Hospitals, Hyderabad: a blood test that screens for common chromosomal conditions in pregnancy.",
     alternates: { canonical: "/maternity/screening/nipt" },
 };
 

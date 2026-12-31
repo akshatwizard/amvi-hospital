@@ -7,7 +7,7 @@ export default function IvfFailureHero() {
             title="IVF Failure — Understanding & Next Steps"
             breadcrumbs={[
                 { label: "Home", href: "/" },
-                { label: "Infertility" },
+                { label: "Infertility", href: "/infertility" },
                 { label: "IVF Failure" },
             ]}
             image="/images/gallery/ivf-lab-laminar-flow-workstation.webp"

@@ -7,7 +7,7 @@ export default function LaparoscopicHysterectomyHero() {
             title="Laparoscopic Hysterectomy in Hyderabad"
             breadcrumbs={[
                 { label: "Home", href: "/" },
-                { label: "Laparoscopic Surgery" },
+                { label: "Laparoscopic Surgery", href: "/laparoscopy" },
                 { label: "Hysterectomy" },
             ]}
             image="/images/gallery/operation-theatre-laparoscopy-tower.webp"

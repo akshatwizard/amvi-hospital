@@ -5,7 +5,7 @@ import BlogPostContent from "@/components/blog/post-content";
 import { blogs, blogImage } from "@/constants/blogs";
 import { blogSeoTitles } from "@/constants/blog-seo-titles";
 import JsonLd from "@/shared/json-ld";
-import { SITE_URL } from "@/lib/site";
+import { SITE_URL, SITE_NAME } from "@/lib/site";
 
 type Props = {
     params: Promise<{ slug: string }>;
@@ -24,11 +24,25 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     const blog = blogs.find((b) => b.slug === slug && b.published);
     if (!blog) return {};
 
+    const title = blogSeoTitles[blog.slug] ?? blog.title
+    const image = blogImage(blog)
+    const published = new Date(blog.date)
+
     return {
         // Short search title where the on-page title (from the old website) is long
-        title: `${blogSeoTitles[blog.slug] ?? blog.title} | AMVI Hospitals`,
+        title: title.length > 45 ? title : `${title} | AMVI Hospitals`,
         description: blog.excerpt,
         alternates: { canonical: `/blog/${blog.slug}` },
+        openGraph: {
+            title,
+            description: blog.excerpt,
+            url: `/blog/${blog.slug}`,
+            siteName: SITE_NAME,
+            locale: "en_IN",
+            type: "article",
+            ...(isNaN(published.getTime()) ? {} : { publishedTime: published.toISOString() }),
+            images: [{ url: image ?? "/images/hero/home-hero.png", alt: blog.title }],
+        },
     };
 }
 

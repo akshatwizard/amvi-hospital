@@ -5,9 +5,7 @@ import PageHero from '@/shared/page-hero'
 import { Section, Wrapper } from '@/shared/sections'
 import RevealText from '@/shared/reveal_text'
 import FaqAccordion from '@/shared/faq-accordion'
-import JsonLd from '@/shared/json-ld'
 import ContactBanner from '@/components/home/contact_banner'
-import { SITE_URL } from '@/lib/site'
 import type { FaqItem } from '@/types/condition-page'
 
 // Shared layout for treatment pages added in Batch 8 (endometriosis surgery,
@@ -51,19 +49,8 @@ function Bullets({ items }: { items: string[] }) {
 }
 
 export default function TreatmentPage({ content: c }: { content: TreatmentContent }) {
-    const breadcrumbSchema = {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        itemListElement: c.breadcrumbs.map((b, i) => ({
-            "@type": "ListItem",
-            position: i + 1,
-            name: b.label,
-            ...(b.href || i === c.breadcrumbs.length - 1 ? { item: `${SITE_URL}${b.href ?? c.path}` } : {}),
-        })),
-    }
     return (
         <main>
-            <JsonLd data={breadcrumbSchema} />
             <PageHero
                 eyebrow={c.eyebrow}
                 title={c.title}

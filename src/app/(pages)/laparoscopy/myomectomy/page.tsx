@@ -5,7 +5,7 @@ import LaparoscopicMyomectomyContent from "@/components/laparoscopic-myomectomy/
 export const metadata: Metadata = {
     title: "Laparoscopic Myomectomy in Hyderabad | AMVI Hospitals",
     description:
-        "Fertility-preserving fibroid removal at AMVI Hospitals, Hyderabad — minimally invasive laparoscopic myomectomy with faster recovery, led by Dr. Shaivalini Kamarapu.",
+        "Laparoscopic myomectomy at AMVI Hospitals, Hyderabad: fibroid removal that keeps the womb, with faster recovery, led by Dr. Shaivalini Kamarapu.",
     alternates: { canonical: "/laparoscopy/myomectomy" },
 };
 

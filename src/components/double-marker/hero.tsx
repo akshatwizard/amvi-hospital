@@ -7,8 +7,8 @@ export default function DoubleMarkerHero() {
             title="Double Marker Test — Early Pregnancy Screening"
             breadcrumbs={[
                 { label: "Home", href: "/" },
-                { label: "Maternity" },
-                { label: "Chromosome Test" },
+                { label: "Maternity", href: "/maternity" },
+                { label: "Chromosome Test", href: "/maternity" },
                 { label: "Double Marker Test" },
             ]}
             image="/images/gallery/laboratory-analysers.webp"

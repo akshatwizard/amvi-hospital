@@ -7,7 +7,7 @@ export default function AzoospermiaHero() {
             title="Azoospermia (Zero Sperm Count) Treatment"
             breadcrumbs={[
                 { label: "Home", href: "/" },
-                { label: "Infertility" },
+                { label: "Infertility", href: "/infertility" },
                 { label: "Azoospermia" },
             ]}
             image="/images/gallery/andrology-lab-centrifuge-microscope.webp"

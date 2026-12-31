@@ -7,7 +7,7 @@ export default function VaginalTighteningHero() {
             title="Vaginal Tightening Surgery in Hyderabad"
             breadcrumbs={[
                 { label: "Home", href: "/" },
-                { label: "Cosmetic Gynecology" },
+                { label: "Cosmetic Gynecology", href: "/cosmetic-gynecology" },
                 { label: "Vaginal Tightening Surgery" },
             ]}
             image="/images/gallery/laparoscopic-surgery-theatre.webp"

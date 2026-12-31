@@ -5,7 +5,7 @@ import PelvicReconstructionContent from "@/components/pelvic-reconstruction/cont
 export const metadata: Metadata = {
     title: "Pelvic Reconstruction Surgery in Hyderabad | AMVI Hospitals",
     description:
-        "Advanced pelvic reconstruction surgery in Hyderabad at AMVI Hospitals — non-surgical and surgical treatment options, robotic and traditional approaches, and recovery guidance.",
+        "Pelvic reconstruction surgery in Hyderabad at AMVI Hospitals: non-surgical and surgical options, robotic and traditional approaches, and recovery.",
     alternates: { canonical: "/gynaecology/uro/pelvic-reconstruction" },
 };
 

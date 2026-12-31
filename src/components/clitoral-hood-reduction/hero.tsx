@@ -7,7 +7,7 @@ export default function ClitoralHoodReductionHero() {
             title="Clitoral Hood Reduction in Hyderabad"
             breadcrumbs={[
                 { label: "Home", href: "/" },
-                { label: "Cosmetic Gynecology" },
+                { label: "Cosmetic Gynecology", href: "/cosmetic-gynecology" },
                 { label: "Clitoral Hood Reduction" },
             ]}
             image="/images/gallery/private-patient-room.webp"
