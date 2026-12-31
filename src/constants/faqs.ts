@@ -45,7 +45,7 @@ export const faqs = [
     },
     {
         question: "Does she specialise in IVF?",
-        answer: "Yes — IVF and reproductive medicine are her main focus. She has personally overseen more than 1,000 IVF cycles, alongside IUI, ICSI, ovulation induction and embryo freezing.",
+        answer: "Yes — IVF and reproductive medicine are her main focus. She also provides IUI, ICSI, ovulation induction and embryo freezing.",
     },
     {
         question: "Which branch can I see her at?",

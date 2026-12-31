@@ -632,7 +632,7 @@ export const extraContent: Record<string, { sections?: ExtraSection[]; faqs?: Fa
             },
             {
                 "question": "Is normal delivery and painless delivery available near Narsingi at AMVI?",
-                "answer": "Yes. AMVI Hospitals offers both normal delivery and painless delivery (epidural analgesia). Our maternity team provides complete antenatal care from the first trimester, 3D/4D ultrasound, fetal medicine, high-risk pregnancy management, and postnatal care. Dr. Shaivalini has handled more than 5,000 deliveries."
+                "answer": "Yes. AMVI Hospitals offers both normal delivery and painless delivery (epidural analgesia). Our maternity team provides complete antenatal care from the first trimester, 3D/4D ultrasound, fetal medicine, high-risk pregnancy management, and postnatal care."
             },
             {
                 "question": "How do I book an appointment at AMVI Hospitals from Narsingi?",
@@ -664,7 +664,7 @@ export const extraContent: Record<string, { sections?: ExtraSection[]; faqs?: Fa
             },
             {
                 "question": "Is normal delivery and painless delivery available at AMVI Hospitals near Rajendranagar?",
-                "answer": "Yes. AMVI Hospitals offers both normal delivery and painless delivery (using epidural analgesia). Our maternity team provides complete antenatal care, 3D/4D ultrasound, fetal medicine, high-risk pregnancy management, and postnatal care. Dr. Shaivalini has handled more than 5,000 deliveries."
+                "answer": "Yes. AMVI Hospitals offers both normal delivery and painless delivery (using epidural analgesia). Our maternity team provides complete antenatal care, 3D/4D ultrasound, fetal medicine, high-risk pregnancy management, and postnatal care."
             },
             {
                 "question": "How do I book an appointment at AMVI Hospitals from Rajendranagar?",
@@ -692,7 +692,7 @@ export const extraContent: Record<string, { sections?: ExtraSection[]; faqs?: Fa
             },
             {
                 "question": "Is normal delivery and painless delivery available at AMVI Hospitals near Manikonda?",
-                "answer": "Yes. AMVI Hospitals offers both normal delivery and painless delivery (using epidural analgesia). Our maternity team provides complete antenatal care, 3D/4D ultrasound, fetal medicine, high-risk pregnancy management, and postnatal care. Dr. Shaivalini has handled more than 5,000 deliveries."
+                "answer": "Yes. AMVI Hospitals offers both normal delivery and painless delivery (using epidural analgesia). Our maternity team provides complete antenatal care, 3D/4D ultrasound, fetal medicine, high-risk pregnancy management, and postnatal care."
             },
             {
                 "question": "How do I book an appointment at AMVI Hospitals from Manikonda?",
@@ -716,7 +716,7 @@ export const extraContent: Record<string, { sections?: ExtraSection[]; faqs?: Fa
             },
             {
                 "question": "Is normal delivery and painless delivery available near Mehdipatnam?",
-                "answer": "Yes. AMVI Hospitals offers both normal delivery and painless delivery (using epidural analgesia). Our maternity team provides complete antenatal care, 3D/4D ultrasound, fetal medicine, high-risk pregnancy management, and postnatal care. Dr. Shaivalini has handled more than 5,000 deliveries."
+                "answer": "Yes. AMVI Hospitals offers both normal delivery and painless delivery (using epidural analgesia). Our maternity team provides complete antenatal care, 3D/4D ultrasound, fetal medicine, high-risk pregnancy management, and postnatal care."
             },
             {
                 "question": "Is laparoscopic surgery available near Mehdipatnam at AMVI Hospitals?",
@@ -740,7 +740,7 @@ export const extraContent: Record<string, { sections?: ExtraSection[]; faqs?: Fa
             },
             {
                 "question": "Is normal delivery and painless delivery available at AMVI Hospitals near Gachibowli?",
-                "answer": "Yes. AMVI Hospitals offers both normal delivery and painless delivery (using epidural analgesia). Our maternity team provides complete antenatal care, 3D/4D ultrasound, fetal medicine, high-risk pregnancy management, and postnatal care. Dr. Shaivalini has handled more than 5,000 deliveries."
+                "answer": "Yes. AMVI Hospitals offers both normal delivery and painless delivery (using epidural analgesia). Our maternity team provides complete antenatal care, 3D/4D ultrasound, fetal medicine, high-risk pregnancy management, and postnatal care."
             },
             {
                 "question": "How do I book an appointment at AMVI Hospitals from Gachibowli?",

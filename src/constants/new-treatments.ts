@@ -141,7 +141,7 @@ export const roboticSurgery: TreatmentContent = {
         {
             heading: "Your surgeon",
             paragraphs: [
-                "Dr. Shaivalini Kamarapu is an advanced laparoscopic and robotic gynaecological surgeon who has performed more than 100 robotic gynaecological procedures. She holds a Diploma in Advanced Endometriosis Care and Robotic Surgery and is a surgeon member of the Association of Robotic & Innovative Surgeons.",
+                "Dr. Shaivalini Kamarapu is an advanced laparoscopic and robotic gynaecological surgeon. She holds a Diploma in Advanced Endometriosis Care and Robotic Surgery and is a surgeon member of the Association of Robotic & Innovative Surgeons.",
             ],
         },
     ],

@@ -131,7 +131,7 @@ export const iuiMedications: DiagnosisStep[] = [
 ]
 
 export const iuiEffectivenessIntro: string =
-    "On average, the success rate of IUI is around 10–20% per cycle, depending on individual factors."
+    "The chance of pregnancy with IUI is different for every couple. Your doctor will explain what is realistic for you after reviewing your test results. These factors matter most:"
 
 export const iuiEffectivenessFactors: IconItem[] = [
     { icon: UserRound, title: "Age of the Woman", description: "Younger women generally have higher pregnancy success rates with IUI." },
@@ -153,7 +153,7 @@ export const iuiTestimonials: Testimonial[] = [
 export const iuiFaqs: FaqItem[] = [
     { question: "Is IUI treatment painful?", answer: "IUI is a straightforward, generally painless procedure that takes about 10–15 minutes. Most women experience mild cramping similar to period pain during and shortly after the procedure. No anaesthesia is required." },
     { question: "How many IUI cycles should I try before moving to IVF?", answer: "Most fertility specialists recommend trying 3–6 IUI cycles before considering IVF, depending on age and diagnosis. For women over 38 or those with more complex diagnoses, moving to IVF sooner may be advisable. Dr. Shaivalini will guide you based on your specific case." },
-    { question: "What is the success rate of IUI in India?", answer: "IUI success rates in India typically range from 10–20% per cycle, depending on age, cause of infertility and whether ovulation induction was used. Success rates are higher in women under 35 with no other fertility issues." },
+    { question: "What affects the chance of pregnancy with IUI?", answer: "The main factors are the woman's age, the cause of infertility, sperm quality and whether ovulation induction is used. A general figure can be misleading, so your doctor will explain your realistic chances after evaluating both partners." },
     { question: "What is the cost of IUI treatment in Hyderabad?", answer: "IUI treatment cost in Hyderabad depends on whether ovulation induction medications are used and the number of cycles recommended. At AMVI Hospitals, we offer transparent pricing with a full cost breakdown before starting." },
     { question: "Can IUI work for PCOS?", answer: "Yes — IUI combined with ovulation induction is one of the most effective treatments for PCOS-related infertility. Medications stimulate egg development and IUI is timed with ovulation for the best chance of conception." },
 ]

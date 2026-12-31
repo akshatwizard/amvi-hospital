@@ -4,7 +4,7 @@ import { IconItem, ProcessStep, FaqItem } from "@/types/condition-page"
 
 export const laparoscopyIntro: string[] = [
     "Laparoscopic surgery — also called keyhole surgery or minimally invasive surgery — is performed through 2–3 tiny incisions instead of one large cut. A miniature camera gives Dr. Shaivalini Kamarapu a magnified, high-definition view inside the abdomen or pelvis, while specialised instruments work through the other openings.",
-    "At AMVI Hospitals, all laparoscopic procedures are performed by Dr. Shaivalini, who has completed over 1,000 laparoscopic surgeries — from routine diagnostic laparoscopy to complex endometriosis excision and total laparoscopic hysterectomy. It remains one of the safest ways to treat gynaecological conditions, with less pain, a shorter hospital stay, and minimal scarring compared to open surgery.",
+    "At AMVI Hospitals, all laparoscopic procedures are performed by Dr. Shaivalini, from routine diagnostic laparoscopy to complex endometriosis excision and total laparoscopic hysterectomy. It remains one of the safest ways to treat gynaecological conditions, with less pain, a shorter hospital stay, and minimal scarring compared to open surgery.",
 ]
 
 export const laparoscopyProcedures: Condition[] = [
@@ -87,7 +87,7 @@ export const laparoscopyFaqs: FaqItem[] = [
     },
     {
         question: "Is laparoscopic surgery safe?",
-        answer: "Yes — it's one of the safest surgical approaches available for gynaecological conditions when performed by an experienced surgeon. Dr. Shaivalini has completed over 1,000 laparoscopic procedures, and every surgery is carried out in a fully equipped operating theatre with continuous monitoring.",
+        answer: "Yes — it's one of the safest surgical approaches available for gynaecological conditions when performed by an experienced surgeon. Dr. Shaivalini performs the procedures herself, and every surgery is carried out in a fully equipped operating theatre with continuous monitoring.",
     },
     {
         question: "How is laparoscopic surgery different from open surgery?",

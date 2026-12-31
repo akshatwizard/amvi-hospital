@@ -52,7 +52,7 @@ export const pcosPregnancyOptions: { label: string; href?: string }[] = [
 ]
 
 export const pcosPregnancyOutro: string =
-    "At AMVI Hospitals, Dr. Shaivalini Kamarapu has helped many PCOS patients achieve successful pregnancies. The right treatment depends on your individual hormonal profile, age and partner's fertility. Book a consultation to get a personalised fertility plan."
+    "At AMVI Hospitals, Dr. Shaivalini Kamarapu treats women with PCOS who are trying to conceive. The right treatment depends on your individual hormonal profile, age and partner's fertility. Book a consultation to get a personalised fertility plan."
 
 export const pcosDiagnosisIntro: string =
     "PCOS is diagnosed using internationally accepted clinical criteria. A woman is diagnosed with PCOS when at least two out of the following three features are present:"

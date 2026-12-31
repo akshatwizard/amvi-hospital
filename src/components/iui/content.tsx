@@ -42,7 +42,7 @@ export default function IuiContent() {
             <Wrapper className='grid lg:grid-cols-[240px_1fr] gap-12 lg:gap-16'>
                 <ConditionSidebar links={infertilityConditionNav} category='Infertility' />
 
-                <div className='flex flex-col gap-20'>
+                <div className='flex flex-col gap-20 min-w-0'>
                     {/* Author byline + stats */}
                     <div>
                         <Reveal>

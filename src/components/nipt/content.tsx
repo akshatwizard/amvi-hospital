@@ -29,7 +29,7 @@ export default function NiptContent() {
                     category="Chromosome Test"
                 />
 
-                <div className="flex flex-col gap-20">
+                <div className="flex flex-col gap-20 min-w-0">
                     {/* Medical Review + Stats */}
                     <div>
                         <Reveal>
